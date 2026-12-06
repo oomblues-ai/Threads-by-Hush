@@ -1,7 +1,7 @@
 /*
  * Ported from https://github.com/SysAdminDoc/HushTumblr at 364e55a (GPL-3.0),
  * which ported it from https://github.com/SysAdminDoc/HushGram (GPL-3.0), 2026.
- * Modified for HushThreads (Threads), 2026.
+ * Modified for Threads+ (Threads), 2026.
  */
 package app.morphe.util
 

@@ -1,4 +1,4 @@
-![HushThreads. Keep the thread. Cut the noise.](assets/readme-hero.png)
+![Threads+. Keep the thread. Cut the noise.](assets/readme-hero.png)
 
 <p align="center">
   <a href="https://github.com/SysAdminDoc/HushThreads"><img src="https://img.shields.io/badge/version-0.0.19-000000" alt="Version 0.0.19"></a>
@@ -15,12 +15,12 @@
 </p>
 
 <p align="center">
-  <sub><em>If HushThreads makes Threads better for you, a coffee helps me keep testing patches and maintaining them as Threads changes.</em></sub>
+  <sub><em>If Threads+ makes Threads better for you, a coffee helps me keep testing patches and maintaining them as Threads changes.</em></sub>
 </p>
 
-# <img src="assets/icon.png" width="36" alt=""> HushThreads
+# <img src="assets/icon.png" width="36" alt=""> Threads+
 
-HushThreads is a Morphe patch bundle for Android that takes the ads out of Threads and cuts down what the app reports back to Meta. Morphe Manager applies it to the Threads app on your own phone, and the result has a HushThreads page in its settings with switches for nearly everything it does.
+Threads+ is a Morphe patch bundle for Android that takes the ads out of Threads and cuts down what the app reports back to Meta. Morphe Manager applies it to the Threads app on your own phone, and the result has a Threads+ page in its settings with switches for nearly everything it does.
 
 Sponsored posts and suggested-account cards leave your feed before Threads shows them. Shared links lose their tracking tags, and a short `/share/` link becomes the post's own link. Web links open in your browser instead of Threads' own, with its click tracker skipped. You can also save photos and videos, keep your place in the feed, stop autoplay and make dark mode pure black.
 
@@ -28,19 +28,19 @@ The latest release is [v0.0.19](https://github.com/SysAdminDoc/HushThreads/relea
 
 [Add to Morphe](https://morphe.software/add-source?github=SysAdminDoc%2FHushThreads) | [Download a release](https://github.com/SysAdminDoc/HushThreads/releases/latest) | [Browse the patches](#patches)
 
-HushThreads only comes from this repo, github.com/SysAdminDoc/HushThreads, and you add it through Morphe Manager. It's a patch bundle for Android, so it never ships a Windows program or a ready-made APK, and a site offering either one under this name isn't mine.
+Threads+ only comes from this repo, github.com/SysAdminDoc/HushThreads, and you add it through Morphe Manager. It's a patch bundle for Android, so it never ships a Windows program or a ready-made APK, and a site offering either one under this name isn't mine.
 
 ## Install
 
 1. Install [Morphe Manager](https://github.com/MorpheApp/morphe-manager) 2.10.2 or newer.
-2. Add HushThreads as a patch source: https://morphe.software/add-source?github=SysAdminDoc%2FHushThreads
+2. Add Threads+ as a patch source: https://morphe.software/add-source?github=SysAdminDoc%2FHushThreads
 3. Get Threads 457.0.0.57.74 (`com.instagram.barcelona`) for any architecture and screen density in the [table below](#supported-threads-build), on Android 9 or newer. If you're on an older Threads, update it to 457 before you patch.
 4. Uninstall the stock Threads. A patched Threads can't install over Meta's signed copy. If you'd rather keep it, add `Change package name` (and `Change app name`, so you can tell them apart) and the patched one installs beside it as a second app with its own sign-in.
 5. In Morphe Manager, pick that file and patch. The default selection has every patch except the six the [Patches](#patches) section names, so you don't need Expert mode.
 
 To add one of those six, turn on **Settings → Advanced → Expert mode** in Manager before you pick the file. If you saved your own selection in Expert mode before, Manager may keep using it, so look over the list once.
 
-HushThreads patches Threads 457 only. Each release moves to the newest stable Threads and drops the one before, so v0.0.15 is the last release for 451.0.0.51.80, v0.0.16 the last for 452.0.0.50.64, v0.0.17 the last for 454.0.0.54.79 and v0.0.18 the last for 455.0.0.55.72. If a patch can't find what it needs in your build, patching stops with a message naming it, so you don't end up with an app where that patch does nothing.
+Threads+ patches Threads 457 only. Each release moves to the newest stable Threads and drops the one before, so v0.0.15 is the last release for 451.0.0.51.80, v0.0.16 the last for 452.0.0.50.64, v0.0.17 the last for 454.0.0.54.79 and v0.0.18 the last for 455.0.0.55.72. If a patch can't find what it needs in your build, patching stops with a message naming it, so you don't end up with an app where that patch does nothing.
 
 In 2027 Android developer verification reaches every certified phone (it started on 2026-09-30 in Brazil, Indonesia, Singapore and Thailand), and a patched Threads signed with your own key counts as an app from an unverified developer. You can still install it over ADB, or through Android's advanced install flow, which is a one-time setting with a one-day wait.
 
@@ -74,7 +74,7 @@ b8618882aeaf4a80dc2abfe7d8a92ced0e0aa4151b66065fe27ed77165a0b591  threads-457.0.
 2f25a7ec9c9846f59aff143ce8c48ef19af3ee1527513bce07ce838e56a6bdab  threads-457.0.0.57.74-512708510.apkm
 ```
 
-A copy from another site may be packed differently and have another hash. HushThreads matches the Threads version name, so any 457.0.0.57.74 build works. The table lists the ten APKMirror variants checked here. Threads' own armeabi-v7a and x86 builds of 457 install on Android 8, but HushThreads needs Android 9.
+A copy from another site may be packed differently and have another hash. Threads+ matches the Threads version name, so any 457.0.0.57.74 build works. The table lists the ten APKMirror variants checked here. Threads' own armeabi-v7a and x86 builds of 457 install on Android 8, but Threads+ needs Android 9.
 
 ## Keep your signing key
 
@@ -84,58 +84,58 @@ On a new phone, import the key before you patch anything. Reinstalling Manager o
 
 ## Patches
 
-HushThreads has 34 patches. Morphe Manager's default selection has all but six: `Change app name`, `Change package name`, `Change version code`, `Custom launcher icon`, `Remove share targets` and `Trust user-added certificates`. Those six change Threads when you patch and have no switch to undo them. The first two make a second app you install beside Threads, with its own sign-in. Most of the others have a switch in HushThreads settings, and each row below says where it is and how it starts.
+Threads+ has 34 patches. Morphe Manager's default selection has all but six: `Change app name`, `Change package name`, `Change version code`, `Custom launcher icon`, `Remove share targets` and `Trust user-added certificates`. Those six change Threads when you patch and have no switch to undo them. The first two make a second app you install beside Threads, with its own sign-in. Most of the others have a switch in Threads+ settings, and each row below says where it is and how it starts.
 
 | Patch | What it does |
 |---|---|
-| `Block background-return feed refresh` | Keeps your place in your feed when you leave Threads and come back within ten minutes. Pulling down to refresh still loads new posts. Good if you hate losing the post you were reading. Starts off. Turn it on in HushThreads settings > Feed. |
+| `Block background-return feed refresh` | Keeps your place in your feed when you leave Threads and come back within ten minutes. Pulling down to refresh still loads new posts. Good if you hate losing the post you were reading. Starts off. Turn it on in Threads+ settings > Feed. |
 | `Change app name` | Changes the name under the app's icon, so a copy you install beside Threads with Change package name is easy to tell apart. It isn't selected by default. Works as soon as you patch it in, with no switch. |
 | `Change package name` | Gives the patched Threads its own package name, so it installs beside the Threads you already have instead of over it. It's a separate app with its own sign-in. It isn't selected by default. Works as soon as you patch it in, with no switch. |
 | `Change version code` | Raises the version number as high as Android allows, so Google Play won't offer Meta's updates over it. Going back to stock Threads means uninstalling, which deletes its data. It isn't selected by default. Works as soon as you patch it in, with no switch. |
-| `Custom font` | Shows Threads' text in a font file you pick, a .ttf or .otf. Icons keep their own font. Starts off. Turn it on and pick the file in HushThreads settings > Appearance, then restart Threads. |
-| `Custom launcher icon` | Swaps the Threads icon on your home screen for the HushThreads logo, with a one-color version for themed icons, so a patched copy is easy to spot. It isn't selected by default. Works as soon as you patch it in, with no switch. |
-| `Disable analytics` | Stops Threads from sending most of its usage reports to Meta. A few may still get through. Good if you'd rather share less about how you use the app. On by default. Turn it off in HushThreads settings > Privacy. |
-| `Disable screenshot detection` | Threads isn't told when you take a screenshot. It stops watching your photos for new screenshots. Good if you want to screenshot without Threads noticing. Starts off. Turn it on in HushThreads settings > Privacy. |
-| `Disable swipe to Search` | Stops a sideways swipe on your feed from sliding into Search. The Search button still opens Search. Threads only has the swipe on some accounts. Good if you keep landing in Search while you scroll. Starts off. Turn it on in HushThreads settings > Feed. |
-| `Disable video autoplay` | Videos in your feed wait for a tap instead of playing as you scroll. Good for a calmer feed and less data use. Starts off. Turn it on in HushThreads settings > Feed. |
-| `Filter comments` | Leaves out the replies to a post that match words or domains you list, such as the shop link a spam reply ends with, before Threads shows them. A second switch under it also hides any reply with a web link. The replies that stay keep their order. Starts off. Turn it on and add your list in HushThreads settings > Comments. |
-| `Floating tab bar` | Turns the tab bar at the bottom into a rounded, see-through bar that floats over your feed, with a soft shadow and a highlight behind the tab you're on. It slides away as you scroll down and comes back when you scroll up. Its colors follow light mode, dark mode and `Pure black dark mode`. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `Full size profile pictures` | Opens a profile picture full size when you tap it on a profile, so you can zoom in and save it, instead of Threads' small circle. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `Hide ads` | Removes sponsored posts from your feed and from under the posts you open before Threads shows them, so they leave no gap. On by default. Turn it off in HushThreads settings > Feed. |
-| `Hide ghost post bubbles` | Takes the ghost post bubbles off profile pictures, on profiles and in the row at the top of your feed. The pictures and the ghost posts themselves stay. Good for a calmer look. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `Hide interest prompts` | Takes away the "Interested in this post?" card under posts, and "Is this relevant to your search?" in search. Nothing is answered for you, the buttons just aren't there. On by default. Turn it off in HushThreads settings > Feed. |
-| `Hide post buttons` | Takes the like, reply, repost, share and save buttons off posts and replies, each on its own switch. A hidden button's count goes with it. Good if you keep tapping one by mistake. Every button starts out showing. Pick the ones to hide in HushThreads settings > Posts. |
-| `Hide suggested users` | Removes the cards that suggest accounts to follow, in your feed and on profiles, the Follow suggestions row in Search and the suggested threads under a post you open. Normal posts and reposts stay, and so do a post's replies and the rest of a profile or Search. Good if you only want posts in your feed. On by default. Its three switches are in HushThreads settings > Feed. |
-| `Hide the Activity badge` | Takes the red dot or number off the Activity (heart) tab, so new replies and likes don't nag you every time you open Threads. Messages keep their badge, and Activity still lists everything when you open it. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `Hide the Create group button` | Takes the Create group button off the share sheet, so picking two people or more only offers Send separately. You can still start a group from your messages. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `Hide the Instagram button` | Takes the Instagram button off the top of profiles, yours and other people's. The other buttons stay. Good for a tidier profile. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `HushThreads header logo` | Shows the HushThreads logo at the top of your feed instead of the Threads logo. It stays still while the feed refreshes, where Threads' logo spins. Starts off. Turn it on in HushThreads settings > Appearance. |
-| `HushThreads settings` | Adds a HushThreads page to Threads where you turn features on or off, pause HushThreads, back up your settings and read the licenses. Open it from Threads' own settings, or long-press the Threads logo at the top of your feed. Works as soon as you patch it in. Each way in has its own switch under Pause, backup and diagnostics, and the last one that's on stays on. |
-| `Max image quality` | Loads photos at the largest size Threads has, instead of one picked for your screen. Photos look sharper but use more data. Starts off. Turn it on in HushThreads settings > Feed. |
-| `Open links in browser` | Opens links you tap in your regular browser instead of inside Threads, and skips Threads' link tracking. Threads, Instagram and other Meta pages still open in Threads. On by default. Turn it off in HushThreads settings > Privacy. |
-| `Pure black dark mode` | Makes Threads' dark mode truly black instead of dark gray behind your feed and posts. It looks deeper and can save battery on OLED screens. Starts off. Turn it on in HushThreads settings > Appearance. |
+| `Custom font` | Shows Threads' text in a font file you pick, a .ttf or .otf. Icons keep their own font. Starts off. Turn it on and pick the file in Threads+ settings > Appearance, then restart Threads. |
+| `Custom launcher icon` | Swaps the Threads icon on your home screen for the Threads+ logo, with a one-color version for themed icons, so a patched copy is easy to spot. It isn't selected by default. Works as soon as you patch it in, with no switch. |
+| `Disable analytics` | Stops Threads from sending most of its usage reports to Meta. A few may still get through. Good if you'd rather share less about how you use the app. On by default. Turn it off in Threads+ settings > Privacy. |
+| `Disable screenshot detection` | Threads isn't told when you take a screenshot. It stops watching your photos for new screenshots. Good if you want to screenshot without Threads noticing. Starts off. Turn it on in Threads+ settings > Privacy. |
+| `Disable swipe to Search` | Stops a sideways swipe on your feed from sliding into Search. The Search button still opens Search. Threads only has the swipe on some accounts. Good if you keep landing in Search while you scroll. Starts off. Turn it on in Threads+ settings > Feed. |
+| `Disable video autoplay` | Videos in your feed wait for a tap instead of playing as you scroll. Good for a calmer feed and less data use. Starts off. Turn it on in Threads+ settings > Feed. |
+| `Filter comments` | Leaves out the replies to a post that match words or domains you list, such as the shop link a spam reply ends with, before Threads shows them. A second switch under it also hides any reply with a web link. The replies that stay keep their order. Starts off. Turn it on and add your list in Threads+ settings > Comments. |
+| `Floating tab bar` | Turns the tab bar at the bottom into a rounded, see-through bar that floats over your feed, with a soft shadow and a highlight behind the tab you're on. It slides away as you scroll down and comes back when you scroll up. Its colors follow light mode, dark mode and `Pure black dark mode`. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Full size profile pictures` | Opens a profile picture full size when you tap it on a profile, so you can zoom in and save it, instead of Threads' small circle. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Hide ads` | Removes sponsored posts from your feed and from under the posts you open before Threads shows them, so they leave no gap. On by default. Turn it off in Threads+ settings > Feed. |
+| `Hide ghost post bubbles` | Takes the ghost post bubbles off profile pictures, on profiles and in the row at the top of your feed. The pictures and the ghost posts themselves stay. Good for a calmer look. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Hide interest prompts` | Takes away the "Interested in this post?" card under posts, and "Is this relevant to your search?" in search. Nothing is answered for you, the buttons just aren't there. On by default. Turn it off in Threads+ settings > Feed. |
+| `Hide post buttons` | Takes the like, reply, repost, share and save buttons off posts and replies, each on its own switch. A hidden button's count goes with it. Good if you keep tapping one by mistake. Every button starts out showing. Pick the ones to hide in Threads+ settings > Posts. |
+| `Hide suggested users` | Removes the cards that suggest accounts to follow, in your feed and on profiles, the Follow suggestions row in Search and the suggested threads under a post you open. Normal posts and reposts stay, and so do a post's replies and the rest of a profile or Search. Good if you only want posts in your feed. On by default. Its three switches are in Threads+ settings > Feed. |
+| `Hide the Activity badge` | Takes the red dot or number off the Activity (heart) tab, so new replies and likes don't nag you every time you open Threads. Messages keep their badge, and Activity still lists everything when you open it. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Hide the Create group button` | Takes the Create group button off the share sheet, so picking two people or more only offers Send separately. You can still start a group from your messages. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Hide the Instagram button` | Takes the Instagram button off the top of profiles, yours and other people's. The other buttons stay. Good for a tidier profile. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Threads+ header logo` | Shows the Threads+ logo at the top of your feed instead of the Threads logo. It stays still while the feed refreshes, where Threads' logo spins. Starts off. Turn it on in Threads+ settings > Appearance. |
+| `Threads+ settings` | Adds a Threads+ page to Threads where you turn features on or off, pause Threads+, back up your settings and read the licenses. Open it from Threads' own settings, or long-press the Threads logo at the top of your feed. Works as soon as you patch it in. Each way in has its own switch under Pause, backup and diagnostics, and the last one that's on stays on. |
+| `Max image quality` | Loads photos at the largest size Threads has, instead of one picked for your screen. Photos look sharper but use more data. Starts off. Turn it on in Threads+ settings > Feed. |
+| `Open links in browser` | Opens links you tap in your regular browser instead of inside Threads, and skips Threads' link tracking. Threads, Instagram and other Meta pages still open in Threads. On by default. Turn it off in Threads+ settings > Privacy. |
+| `Pure black dark mode` | Makes Threads' dark mode truly black instead of dark gray behind your feed and posts. It looks deeper and can save battery on OLED screens. Starts off. Turn it on in Threads+ settings > Appearance. |
 | `Remove share targets` | Takes Threads out of the share menu in other apps, so it isn't offered when you share a link, photo or video. Sharing from Threads still works. It isn't selected by default. Works as soon as you patch it in, with no switch. |
 | `Remove the advertising ID` | Stops Threads from reading your phone's advertising ID. It gets a string of zeros instead. Good for making your phone harder to track across apps. Works as soon as you patch it in, with no switch. |
 | `Restore screens on re-signed builds` | Fixes Threads screens that fail on a patched app because they check who signed it. Also lets Threads share sign-in with an Instagram signed with this build's key, and makes the share sheet's tiles open patched Meta apps. Works as soon as you patch it in, with no switch. |
-| `Sanitize sharing links` | Removes tracking tags from links you copy or share from Threads, and turns short share links into the post's own link. The link still opens the same post. On by default. Turn it off in HushThreads settings > Privacy. |
-| `Spoof SIM region` | Threads sees a SIM and network from a country you pick, with one of that country's real carriers, instead of your own. Meta can still go by your connection and your account. Starts off. Turn it on in HushThreads settings > Privacy. |
-| `Save photos and videos` | Adds Save to a post's menu, below Copy link. It saves the photo or video to your gallery, every page of a carousel too, and on a text post it saves the video that post links or quotes. Good for keeping posts you like. On by default. Turn it off in HushThreads settings > Downloads. |
-| `Show exact post times` | Posts and replies show the date and time they went up instead of 3h or 2d, in your phone's 12 or 24-hour format. Good if you want to know exactly when something was posted. Starts off. Turn it on in HushThreads settings > Posts. |
+| `Sanitize sharing links` | Removes tracking tags from links you copy or share from Threads, and turns short share links into the post's own link. The link still opens the same post. On by default. Turn it off in Threads+ settings > Privacy. |
+| `Spoof SIM region` | Threads sees a SIM and network from a country you pick, with one of that country's real carriers, instead of your own. Meta can still go by your connection and your account. Starts off. Turn it on in Threads+ settings > Privacy. |
+| `Save photos and videos` | Adds Save to a post's menu, below Copy link. It saves the photo or video to your gallery, every page of a carousel too, and on a text post it saves the video that post links or quotes. Good for keeping posts you like. On by default. Turn it off in Threads+ settings > Downloads. |
+| `Show exact post times` | Posts and replies show the date and time they went up instead of 3h or 2d, in your phone's 12 or 24-hour format. Good if you want to know exactly when something was posted. Starts off. Turn it on in Threads+ settings > Posts. |
 | `Trust user-added certificates` | Lets Threads accept security certificates you installed yourself, such as for a work network or a debugging proxy. Meta's own checks stay, so a proxy can't read most traffic. It isn't selected by default. Works as soon as you patch it in, with no switch. |
 
-The switches in the Appearance section and the post button switches under Posts take effect after you restart Threads, except `Full size profile pictures` and `Hide the Create group button`, which apply the next time you open a picture or the share sheet. A green Tap to apply changes bar shows at the bottom of HushThreads settings when you flip one. Tap it and Threads restarts and opens HushThreads settings again on the page you were on.
+The switches in the Appearance section and the post button switches under Posts take effect after you restart Threads, except `Full size profile pictures` and `Hide the Create group button`, which apply the next time you open a picture or the share sheet. A green Tap to apply changes bar shows at the bottom of Threads+ settings when you flip one. Tap it and Threads restarts and opens Threads+ settings again on the page you were on.
 
 ## Settings
 
-In Threads, open your profile, tap the settings button at the top and tap HushThreads, just above More settings. You can also long-press the Threads icon on your home screen and tap HushThreads, or open Threads' App info page and tap Additional settings in the app (Samsung phones call it Configure in Threads). A long press on the Threads logo at the top of your feed opens it too, even while HushThreads is paused. The logo ignores taps and holds while the feed is loading or refreshing, so wait for it to settle. With TalkBack on, the logo reads as "Threads".
+In Threads, open your profile, tap the settings button at the top and tap Threads+, just above More settings. You can also long-press the Threads icon on your home screen and tap Threads+, or open Threads' App info page and tap Additional settings in the app (Samsung phones call it Configure in Threads). A long press on the Threads logo at the top of your feed opens it too, even while Threads+ is paused. The logo ignores taps and holds while the feed is loading or refreshing, so wait for it to settle. With TalkBack on, the logo reads as "Threads".
 
 Don't want all of those? Under Pause, backup and diagnostics, `Settings shortcut on the app icon`, `Settings row in Threads' settings` and `Open settings from the logo` each take one away. The last one that's on can't be turned off, so you always have a way back in, and App info works whichever ones you keep.
 
 **Pause** at the top of the home page turns every feature off at once and keeps your choices. Settings can be saved to a file and restored, and a diagnostic report can be exported for bug reports. Reports keep counts, not your posts or links, and they leave out file paths. Look one over before you share it anyway.
 
-If Threads crashes within a minute of starting three times in a row, HushThreads pauses itself and says why at the top of its settings. Your switches stay saved. Tap Resume and restart Threads to turn it back on. A crash in that first minute is kept, so the next diagnostic report you export shows what crashed and which switches were on. Threads has a crash guard of its own. Five quick crashes inside four hours make it delete its data, which signs you out and clears HushThreads' settings. Safe mode usually gets there first, but it can't help when the crash comes from one of the patches without a switch. If Threads keeps crashing, patch again without them.
+If Threads crashes within a minute of starting three times in a row, Threads+ pauses itself and says why at the top of its settings. Your switches stay saved. Tap Resume and restart Threads to turn it back on. A crash in that first minute is kept, so the next diagnostic report you export shows what crashed and which switches were on. Threads has a crash guard of its own. Five quick crashes inside four hours make it delete its data, which signs you out and clears Threads+' settings. Safe mode usually gets there first, but it can't help when the crash comes from one of the patches without a switch. If Threads keeps crashing, patch again without them.
 
-<p><img src="assets/settings-overview.png" width="320" alt="HushThreads settings with Pause, the About your account notice, search, and the first category cards: Privacy, then Feed and Comments under Content"><img src="assets/settings-privacy.png" width="320" alt="The Privacy page with its category chips, the shared link, browser and analytics switches, and a red Meta can see this line under the ones Meta can notice"></p>
+<p><img src="assets/settings-overview.png" width="320" alt="Threads+ settings with Pause, the About your account notice, search, and the first category cards: Privacy, then Feed and Comments under Content"><img src="assets/settings-privacy.png" width="320" alt="The Privacy page with its category chips, the shared link, browser and analytics switches, and a red Meta can see this line under the ones Meta can notice"></p>
 
 ## Signing in
 
@@ -146,8 +146,8 @@ If you also patch Instagram with [HushGram](https://github.com/SysAdminDoc/HushG
 ## Help
 
 - **Threads says your password is wrong when it isn't.** Reset your Instagram password and sign in with the new one. That fixed it in [issue #3](https://github.com/SysAdminDoc/HushThreads/issues/3).
-- **A feature you used stopped after updating from v0.0.12 or older.** `Block background-return feed refresh`, `Disable screenshot detection`, `Disable video autoplay`, `Max image quality` and `Pure black dark mode` joined the default selection in v0.0.13 with their switches off. Turn yours back on in HushThreads settings.
-- **Instagram says "Sorry, we weren't able to load that website" when you tap a Threads post.** That message is Instagram's, not a patch you're missing. The regular Instagram app only hands posts over to a Threads signed by Meta, and a patched Threads carries your Morphe Manager key instead. Patch Instagram with [HushGram](https://github.com/SysAdminDoc/HushGram) in the same Morphe Manager, so both carry one key, and Instagram sends Threads posts and profiles to HushThreads. Opening the post from inside Threads works either way, and the Links section in HushThreads settings says all this when it finds Meta's Instagram on your phone. Reported in [issue #8](https://github.com/SysAdminDoc/HushThreads/issues/8).
+- **A feature you used stopped after updating from v0.0.12 or older.** `Block background-return feed refresh`, `Disable screenshot detection`, `Disable video autoplay`, `Max image quality` and `Pure black dark mode` joined the default selection in v0.0.13 with their switches off. Turn yours back on in Threads+ settings.
+- **Instagram says "Sorry, we weren't able to load that website" when you tap a Threads post.** That message is Instagram's, not a patch you're missing. The regular Instagram app only hands posts over to a Threads signed by Meta, and a patched Threads carries your Morphe Manager key instead. Patch Instagram with [HushGram](https://github.com/SysAdminDoc/HushGram) in the same Morphe Manager, so both carry one key, and Instagram sends Threads posts and profiles to Threads+. Opening the post from inside Threads works either way, and the Links section in Threads+ settings says all this when it finds Meta's Instagram on your phone. Reported in [issue #8](https://github.com/SysAdminDoc/HushThreads/issues/8).
 - **Android won't install the patched app.** Uninstall the stock Threads first. An update to your patched Threads needs the same signing key as the copy on your phone.
 - **Android says `INSTALL_FAILED_NO_MATCHING_ABIS`.** The Threads file you patched was built for a different processor. Get the variant in the [table above](#supported-threads-build) that matches your phone's CPU (most phones are arm64-v8a) and patch it again.
 - **Patching stops with a patch's name.** That usually means your Threads isn't the supported build. Check the Threads version name against the [table above](#supported-threads-build).
@@ -155,18 +155,18 @@ If you also patch Instagram with [HushGram](https://github.com/SysAdminDoc/HushG
 
 ## Your Threads account
 
-Assume Meta can tell. A patched Threads is signed with your key instead of Meta's, and Threads checks that signature in places. Meta could also notice the analytics uploads that stop arriving. HushThreads doesn't post, like, follow or message for you, and it doesn't change how you sign in. Your feed still comes from Meta's servers, ads included, and the ads are removed on your phone after they arrive.
+Assume Meta can tell. A patched Threads is signed with your key instead of Meta's, and Threads checks that signature in places. Meta could also notice the analytics uploads that stop arriving. Threads+ doesn't post, like, follow or message for you, and it doesn't change how you sign in. Your feed still comes from Meta's servers, ads included, and the ads are removed on your phone after they arrive.
 
-Meta's terms ask for its permission before anyone modifies its apps. I haven't heard of an account suspended over a patched Threads, but this is a young project, so that doesn't prove much. Threads runs on your Instagram account, so a Threads ban can reach it, and in one report from October 2026 a ban took the linked Instagram and Facebook accounts too. Turn on two-factor authentication before you patch. If you'd rather not risk the account you care about, try HushThreads with a spare account first.
+Meta's terms ask for its permission before anyone modifies its apps. I haven't heard of an account suspended over a patched Threads, but this is a young project, so that doesn't prove much. Threads runs on your Instagram account, so a Threads ban can reach it, and in one report from October 2026 a ban took the linked Instagram and Facebook accounts too. Turn on two-factor authentication before you patch. If you'd rather not risk the account you care about, try Threads+ with a spare account first.
 
 ## Privacy
 
-HushThreads doesn't collect anything and has no server. The patched app goes online on HushThreads' behalf for two things only.
+Threads+ doesn't collect anything and has no server. The patched app goes online on Threads+' behalf for two things only.
 
-- **A save you ask for.** Tap Save in a post's menu and HushThreads fetches that post's photos or videos over HTTPS from Meta's media servers (`cdninstagram.com`, `fbcdn.net` and `fbsbx.com`), where Threads loads them from too. Any other address is refused. The request carries no cookie or password, even through a proxy, and any cookie the server sends back is dropped.
-- **The release check**, which is off until you turn it on. Then it asks `api.github.com` for the latest release at most once a day when Threads starts, and again when you tap Check now. The request sends `HushThreads/<version>` as its User-Agent and carries no cookies and nothing about you or your phone. GitHub sees your IP address, as any site you visit does.
+- **A save you ask for.** Tap Save in a post's menu and Threads+ fetches that post's photos or videos over HTTPS from Meta's media servers (`cdninstagram.com`, `fbcdn.net` and `fbsbx.com`), where Threads loads them from too. Any other address is refused. The request carries no cookie or password, even through a proxy, and any cookie the server sends back is dropped.
+- **The release check**, which is off until you turn it on. Then it asks `api.github.com` for the latest release at most once a day when Threads starts, and again when you tap Check now. The request sends `Threads+/<version>` as its User-Agent and carries no cookies and nothing about you or your phone. GitHub sees your IP address, as any site you visit does.
 
-The About section and the Licenses window link to `github.com`, `gitlab.com` and `www.gnu.org`. Support HushThreads at the bottom of the settings home page links to `ko-fi.com`, and the help page under If your account gets suspended is on `help.instagram.com`. Those open in your browser, and only when you tap one.
+The About section and the Licenses window link to `github.com`, `gitlab.com` and `www.gnu.org`. Support Threads+ at the bottom of the settings home page links to `ko-fi.com`, and the help page under If your account gets suspended is on `help.instagram.com`. Those open in your browser, and only when you tap one.
 
 `Disable analytics` points the analytics uploads it recognizes at `127.0.0.1`, on a port nothing listens on, so they fail on the phone. Other telemetry isn't covered. `Open links in browser` hands Android only the real address behind Threads' click tracker, with tags like `fbclid` removed. Links to Threads, Instagram, Facebook, Messenger and Meta stay in Threads, because sign-in and Accounts Center need its session. Ads go through the same check, from the link button or a swipe up in the photo viewer, and so do the links on a lead form.
 
@@ -178,13 +178,13 @@ Only trust a bundle from this repo's [Releases](https://github.com/SysAdminDoc/H
 d2ea9f291e71aaebaeb5ab0d91ff054185eabd14077c74c206afd67554c83005  patches-0.0.18.mpp
 ```
 
-On Windows, run `Get-FileHash -Algorithm SHA256 .\patches-0.0.18.mpp`. Inside the patched app, the About section in HushThreads settings shows the bundle's payload hash and the source it was built from.
+On Windows, run `Get-FileHash -Algorithm SHA256 .\patches-0.0.18.mpp`. Inside the patched app, the About section in Threads+ settings shows the bundle's payload hash and the source it was built from.
 
 Releases from v0.0.17 on are signed. Morphe Manager shows the signer when you add or update the source, and it should read `d0d2 eda0 b978 70da`. Manager remembers that key from then on and refuses an update signed by any other, or by none. The full public key is in [`morphe-signing.pub`](morphe-signing.pub).
 
 ## Reporting a problem
 
-Use [Issues](https://github.com/SysAdminDoc/HushThreads/issues) for bugs and [Discussions](https://github.com/SysAdminDoc/HushThreads/discussions) for questions. Include your Threads version and version code, your Morphe Manager and HushThreads versions, how you installed it, and what you expected to happen. A diagnostic report from HushThreads' settings helps a lot. A report closes once you confirm the fix works, or after a few quiet days once I've asked you something or shipped a fix.
+Use [Issues](https://github.com/SysAdminDoc/HushThreads/issues) for bugs and [Discussions](https://github.com/SysAdminDoc/HushThreads/discussions) for questions. Include your Threads version and version code, your Morphe Manager and Threads+ versions, how you installed it, and what you expected to happen. A diagnostic report from Threads+' settings helps a lot. A report closes once you confirm the fix works, or after a few quiet days once I've asked you something or shipped a fix.
 
 ## Building and checking
 
@@ -219,7 +219,7 @@ Where things live:
 
 ## Where the patches come from
 
-HushThreads' build, settings, diagnostics and safety checks came from [Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) at `c15d4f79`. That code carries the notices from [Hushfeed](https://github.com/SysAdminDoc/hushfeed), [Andrew Liang's patches](https://github.com/andrewliang25/morphe-patches), [FroggoMorphePatches](https://github.com/SapitoSucio/FroggoMorphePatches) and the Morphe/ReVanced chain recorded in [NOTICE](NOTICE) and [provenance.json](provenance.json).
+Threads+' build, settings, diagnostics and safety checks came from [Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) at `c15d4f79`. That code carries the notices from [Hushfeed](https://github.com/SysAdminDoc/hushfeed), [Andrew Liang's patches](https://github.com/andrewliang25/morphe-patches), [FroggoMorphePatches](https://github.com/SapitoSucio/FroggoMorphePatches) and the Morphe/ReVanced chain recorded in [NOTICE](NOTICE) and [provenance.json](provenance.json).
 
 The Threads patches are written here, and no outside Threads code is used. Hide ads hooks the feed-cache merge point that [zeldrisho](https://github.com/zeldrisho/morphe-patches) identified, with its own implementation. [sources/threads-sources.json](sources/threads-sources.json) records the 12 other Threads patch sources that were looked at and what each one allows.
 
@@ -227,4 +227,4 @@ Copied code keeps its copyright, author, license and source notices, and gets a 
 
 ## License
 
-[GPL-3.0](LICENSE), with the Morphe section 7 notices carried in [NOTICE](NOTICE). HushThreads has no connection to Meta or to the Morphe project, and neither endorses it. Threads, Instagram and Meta are trademarks of Meta Platforms, Inc.
+[GPL-3.0](LICENSE), with the Morphe section 7 notices carried in [NOTICE](NOTICE). Threads+ has no connection to Meta or to the Morphe project, and neither endorses it. Threads, Instagram and Meta are trademarks of Meta Platforms, Inc.

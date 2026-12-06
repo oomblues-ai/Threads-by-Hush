@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Split out of RestoreTrustPatch.kt. The FBNS signer read itself was found by measuring #6 on
  * re-signed stock 450 (2026-10-06).
@@ -24,7 +24,7 @@ private const val FBNS_SIGNERS = "Lapp/morphe/extension/hushthreads/misc/Threads
     "fbnsSigners(Landroid/content/pm/PackageInfo;[Landroid/content/pm/Signature;)[Landroid/content/pm/Signature;"
 
 /**
- * Part of every build, with no name to deselect it by: the settings patch, which every HushThreads
+ * Part of every build, with no name to deselect it by: the settings patch, which every Threads+
  * patch depends on, depends on this one. Re-signing alone is what makes FBNS reject Threads and leak
  * a thread each time the app comes back (#6), whatever else is patched in, so no selection may leave
  * it out. A Threads build it can't be placed in stops the whole run rather than ship without it.

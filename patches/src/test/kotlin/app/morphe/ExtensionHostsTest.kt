@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Copyright 2026 Hushfeed contributors
@@ -114,7 +114,7 @@ class ExtensionHostsTest {
         /**
          * The hosts the README's Privacy section names. 127.0.0.1 is where Disable analytics sends
          * Threads' event logs: the phone itself, on a port nothing listens on. ko-fi.com is the
-         * Support HushThreads row's page and help.instagram.com the appeal help under If your
+         * Support Threads+ row's page and help.instagram.com the appeal help under If your
          * account gets suspended, each opened in a browser only on a tap.
          */
         val ALLOWED_HOSTS = setOf(

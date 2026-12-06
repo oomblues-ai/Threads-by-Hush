@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -51,7 +51,7 @@ import app.morphe.extension.shared.Utils;
  * carries a token this process made up, and a broadcast without it is ignored.
  *
  * <p>With Threads' notifications off, or this channel switched off, a save shows a toast at each
- * end and no notification, and the first toast says where to cancel it. HushThreads's settings are
+ * end and no notification, and the first toast says where to cancel it. Threads+'s settings are
  * to list every running save under Downloads, with what it's doing and a Cancel of its own
  * ({@link #running}, {@link #watch}), so a save can be stopped either way. The latest carousel's
  * counts stay in memory for the settings to show in full. No media identity or address is kept.
@@ -246,7 +246,7 @@ public final class SaveControl {
                 // The person switched this channel off in Threads' notification settings.
                 return null;
             }
-            String name = L10n.t(application, "HushThreads saves");
+            String name = L10n.t(application, "Threads+ saves");
             if (channel == null || !name.contentEquals(channel.getName())) {
                 // Creating it again renames it in the phone's current language and changes
                 // nothing the person set for it.

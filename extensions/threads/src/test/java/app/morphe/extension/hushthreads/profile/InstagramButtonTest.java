@@ -78,7 +78,7 @@ public class InstagramButtonTest {
         assertTrue(InstagramButton.show(true));
         assertTrue(Settings.HIDE_INSTAGRAM_BUTTON.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(InstagramButton.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(InstagramButton.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

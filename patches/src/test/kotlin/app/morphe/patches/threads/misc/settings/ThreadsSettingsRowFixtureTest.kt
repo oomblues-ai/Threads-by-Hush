@@ -48,7 +48,7 @@ import java.util.logging.Level
 import java.util.logging.LogRecord
 
 /**
- * The HushThreads row in Threads' own settings, on each declared build: the More settings case of
+ * The Threads+ row in Threads' own settings, on each declared build: the More settings case of
  * Threads' settings list asks the extension for the row just before it goes to draw its own, the
  * extension's stub calls Threads' settings row the way that case does, and its click is a Function0.
  */
@@ -196,7 +196,7 @@ class ThreadsSettingsRowFixtureTest {
     }
 
     /**
-     * Every patch depends on the settings patch, and HushThreads opens from its launcher shortcut
+     * Every patch depends on the settings patch, and Threads+ opens from its launcher shortcut
      * and App info without the row, so a build the row doesn't fit still gets the settings patch,
      * with a warning in the patch log naming why the row was left out, and no part of the row.
      */
@@ -224,10 +224,10 @@ class ThreadsSettingsRowFixtureTest {
         // These stand-ins carry no Threads logo either, so the logo's long press warns too.
         assertEquals(warnings.toString(), 2, warnings.size)
         val row = warnings.single { it.contains("Threads' settings row") }
-        assertTrue(row, row.contains("HushThreads row is left out"))
+        assertTrue(row, row.contains("Threads+ row is left out"))
         assertTrue(warnings.toString(), warnings.any { it.contains("long press on the Threads logo is left out") })
         val onCreate = context.mutableClassDefBy(THREADS_APPLICATION).methods.single { it.name == "onCreate" }.body()
-        assertTrue("the application still starts HushThreads", onCreate.any { it.method()?.name == "onApplicationCreate" })
+        assertTrue("the application still starts Threads+", onCreate.any { it.method()?.name == "onApplicationCreate" })
         val stub = context.mutableClassDefBy(SETTINGS_ROW).methods.single { it.name == "showRow" }.body()
         assertEquals("the row's stub is left empty", listOf(Opcode.RETURN_VOID), stub.map { it.opcode })
         assertEquals("the screen leaves out the row's switch", 0, context.inBuildAnswer(SETTINGS_ROW))

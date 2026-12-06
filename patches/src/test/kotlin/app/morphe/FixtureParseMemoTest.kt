@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 5b7bce1f (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook

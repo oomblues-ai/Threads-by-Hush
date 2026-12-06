@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushPinterest at 44fb9338 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushPinterest contributors
  * https://github.com/SysAdminDoc/HushPinterest
@@ -27,7 +27,7 @@ import app.morphe.extension.shared.settings.Setting;
 import app.morphe.extension.shared.settings.preference.ReportProblem;
 
 /**
- * HushThreads' half of Report a problem: the repository, its bug form's field ids
+ * Threads+' half of Report a problem: the repository, its bug form's field ids
  * (.github/ISSUE_TEMPLATE/bug_report.yml) and the names that go in the versions line.
  * {@link ReportProblem} builds the address.
  */
@@ -68,7 +68,7 @@ final class ReportProblemForm {
 
     /** The new bug report's address, with this install's facts and [screen]'s switches filled in. */
     static String issueUrl(PreferenceGroup screen) {
-        return ReportProblem.issueUrl(FORM, ReportProblem.facts("HushThreads", "Threads", switchesOn(screen)));
+        return ReportProblem.issueUrl(FORM, ReportProblem.facts("Threads+", "Threads", switchesOn(screen)));
     }
 
     /** Opens the report in a browser, in a task of its own, or says no app here can. */

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Forked from:
  * https://github.com/SysAdminDoc/hushfeed/blob/bcc57ee555f4346c4eb1cbdae9f6ca8a3fa6fef4/extensions/tiktok/src/test/java/app/morphe/extension/tiktok/settings/SettingsBackupTest.java
@@ -109,7 +109,7 @@ public class SettingsBackupTest {
                     + "changes, so a file someone shared could turn it on unseen. It's switched on from the "
                     + "phone's own screen.");
 
-    /** HushThreads's own state and its diagnostics. None of them is ever in a file. */
+    /** Threads+'s own state and its diagnostics. None of them is ever in a file. */
     private static List<Setting<?>> neverInAFile() {
         return Arrays.asList(BaseSettings.PAUSED, BaseSettings.SAFE_MODE, BaseSettings.DEBUG,
                 BaseSettings.DEBUG_LOG_FILTERS, BaseSettings.DEBUG_STACKTRACE, BaseSettings.DEBUG_TOAST_ON_ERROR,
@@ -206,7 +206,7 @@ public class SettingsBackupTest {
         List<Setting<?>> own = declaredSettings(BaseSettings.class);
         assertTrue("the scan of BaseSettings found nothing", own.size() >= neverInAFile().size());
         for (Setting<?> setting : own) {
-            assertFalse(setting.key + " is HushThreads's own and is on the list", SettingsBackup.ALLOWLIST.contains(setting));
+            assertFalse(setting.key + " is Threads+'s own and is on the list", SettingsBackup.ALLOWLIST.contains(setting));
         }
         for (Setting<?> setting : neverInAFile()) {
             assertFalse(setting.key + " is on the list", SettingsBackup.ALLOWLIST.contains(setting));
@@ -514,7 +514,7 @@ public class SettingsBackupTest {
         JSONObject newer = new JSONObject(SettingsBackup.create()).put("schema", SettingsBackup.SCHEMA + 1);
         assertEquals(SettingsBackup.Reason.SCHEMA, reasonFor(newer.toString()));
         assertEquals(SettingsBackup.Reason.SCHEMA, reasonFor(new JSONObject(SettingsBackup.create()).put("schema", 99).toString()));
-        // Anything else where the version goes was never written by HushThreads.
+        // Anything else where the version goes was never written by Threads+.
         String good = SettingsBackup.create();
         for (String version : new String[]{"0", "-1", "\"1\"", "1.0", "1.5", "4294967297", "null", "true", "[1]"}) {
             String bad = good.replace("\"schema\": 1", "\"schema\": " + version);
@@ -569,7 +569,7 @@ public class SettingsBackupTest {
         assertEquals(1, snapshot.changes().size());
         assertEquals(1, SettingsBackup.apply(snapshot));
         assertFalse(Settings.DISABLE_ANALYTICS.savedValue());
-        assertFalse("a file paused HushThreads", BaseSettings.PAUSED.savedValue());
+        assertFalse("a file paused Threads+", BaseSettings.PAUSED.savedValue());
         assertFalse("a file turned on debug logging", BaseSettings.DEBUG.savedValue());
     }
 
@@ -713,7 +713,7 @@ public class SettingsBackupTest {
             AlertDialog preview = shownPreview();
             assertEquals("Import settings", String.valueOf(shadowOf(preview).getTitle()));
             assertEquals("2 switches will change.\n\n1 item in that file isn't a setting this version of "
-                    + "HushThreads knows, so it'll be left out.", String.valueOf(shadowOf(preview).getMessage()));
+                    + "Threads+ knows, so it'll be left out.", String.valueOf(shadowOf(preview).getMessage()));
             assertEquals("the preview wrote something", before, store());
             assertEquals("Import", String.valueOf(preview.getButton(AlertDialog.BUTTON_POSITIVE).getText()));
             assertEquals("Cancel", String.valueOf(preview.getButton(AlertDialog.BUTTON_NEGATIVE).getText()));
@@ -1318,14 +1318,14 @@ public class SettingsBackupTest {
 
     // ---- The app holding the file ------------------------------------------------------------
 
-    private static final String EXPORT_TIMEOUT = "The app holding the settings file is taking too long, so HushThreads "
+    private static final String EXPORT_TIMEOUT = "The app holding the settings file is taking too long, so Threads+ "
             + "stopped waiting. That app may still finish saving it, so check the file before you rely on it.";
     private static final String IMPORT_TIMEOUT =
-            "The app holding that file is taking too long, so HushThreads stopped waiting. Nothing was changed.";
+            "The app holding that file is taking too long, so Threads+ stopped waiting. Nothing was changed.";
     private static final String STALLED = "The app holding the last settings file still hasn't answered. Try again later.";
     private static final String MISMATCH =
             "The settings file was saved, but it doesn't read back as what was written. Save it again as a new file.";
-    private static final String UNCHECKED = "Settings exported. The app holding the file wouldn't let HushThreads "
+    private static final String UNCHECKED = "Settings exported. The app holding the file wouldn't let Threads+ "
             + "read it back, so it wasn't checked.";
 
     /**
@@ -1399,7 +1399,7 @@ public class SettingsBackupTest {
 
     /**
      * An app that never answers: after the wait the rows come back, the cancel reaches the app and
-     * the message says only that HushThreads stopped waiting. While the app still holds a worker
+     * the message says only that Threads+ stopped waiting. While the app still holds a worker
      * nothing new starts, and its late answer shows no preview and says nothing.
      */
     @Test

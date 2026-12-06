@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Forked from MorpheApp/morphe-patches (GPL-3.0), by way of
@@ -137,7 +137,7 @@ public abstract class Setting<T> {
 
     /**
      * The preferences file every setting is saved to. A constant, so code that runs before
-     * HushThreads has a context can name the file without loading this class.
+     * Threads+ has a context can name the file without loading this class.
      */
     public static final String PREFERENCES_NAME = "morphe_prefs";
 
@@ -208,15 +208,15 @@ public abstract class Setting<T> {
     protected volatile T value;
 
     /**
-     * Pause HushThreads, decided once when the process starts (see {@link HushThreadsPause}). While it
+     * Pause Threads+, decided once when the process starts (see {@link HushThreadsPause}). While it
      * is on, every setting that changes Threads answers the value that leaves Threads as it ships.
      */
     private static volatile boolean pausedForProcess;
 
-    /** HushThreads's own state rather than a change to Threads: it keeps its value while paused. */
+    /** Threads+'s own state rather than a change to Threads: it keeps its value while paused. */
     private volatile boolean keptWhenPaused;
 
-    /** Whether this process runs with HushThreads paused. */
+    /** Whether this process runs with Threads+ paused. */
     public static boolean isPaused() {
         return pausedForProcess;
     }
@@ -226,8 +226,8 @@ public abstract class Setting<T> {
     }
 
     /**
-     * Marks settings that hold HushThreads's own state (a remembered position, an observed list, a
-     * counter, a diagnostics option) so they keep answering their value while HushThreads is paused.
+     * Marks settings that hold Threads+'s own state (a remembered position, an observed list, a
+     * counter, a diagnostics option) so they keep answering their value while Threads+ is paused.
      * Every other setting answers {@link #pausedValue()} then.
      */
     public static void keepWhenPaused(Setting<?>... settings) {
@@ -449,7 +449,7 @@ public abstract class Setting<T> {
     }
 
     /**
-     * What the setting says now, which is what every hook reads. While HushThreads is paused, a
+     * What the setting says now, which is what every hook reads. While Threads+ is paused, a
      * setting that changes Threads answers {@link #pausedValue()}; the saved value is untouched.
      */
     @NonNull

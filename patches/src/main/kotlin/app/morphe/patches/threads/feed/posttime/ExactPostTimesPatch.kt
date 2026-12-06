@@ -73,7 +73,7 @@ val exactPostTimesPatch = bytecodePatch(
     name = PATCH,
     description = "Posts and replies show the date and time they went up instead of 3h or 2d, in your " +
         "phone's 12 or 24-hour format. Good if you want to know exactly when something was posted. " +
-        "Starts off. Turn it on in HushThreads settings > Posts.",
+        "Starts off. Turn it on in Threads+ settings > Posts.",
 ) {
     category("Interface")
     dependsOn(settingsPatch)

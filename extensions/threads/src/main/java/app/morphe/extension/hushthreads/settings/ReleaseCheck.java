@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -46,7 +46,7 @@ import app.morphe.extension.shared.settings.StringSetting;
 import app.morphe.extension.shared.settings.preference.LogBufferManager;
 
 /**
- * Asks GitHub whether a newer HushThreads release is out, once the person has turned that on.
+ * Asks GitHub whether a newer Threads+ release is out, once the person has turned that on.
  *
  * <p>A sideloaded Threads gets no update check, and Morphe Manager looks at its sources only when
  * it's opened, so a new release reached nobody who didn't go looking. This is the only request the
@@ -57,7 +57,7 @@ import app.morphe.extension.shared.settings.preference.LogBufferManager;
  *
  * <p>The request is one GET of the latest release, over HTTPS to api.github.com and nowhere else:
  * no user name in the address, short timeouts, a cap on the answer, no cookie, and a plain
- * User-Agent naming HushThreads and its version. A redirect is followed only while it stays on
+ * User-Agent naming Threads+ and its version. A redirect is followed only while it stays on
  * that host. Of the answer, only the release's version and the Threads build its notes say it
  * targets are kept. The time of each try is kept before the request goes out, so one that fails,
  * or a Threads closed in the middle of one, waits its day like any other instead of trying again
@@ -176,7 +176,7 @@ public final class ReleaseCheck {
     }
 
     /**
-     * What the last try found, kept in the settings store. It's HushThreads's own state, like the
+     * What the last try found, kept in the settings store. It's Threads+'s own state, like the
      * crash count: it keeps its value while paused and never goes in a settings file. A class of
      * its own, so nothing here loads a setting before the context is set.
      */
@@ -383,7 +383,7 @@ public final class ReleaseCheck {
 
     /**
      * Everything the request says besides its address. GitHub asks every client for a User-Agent;
-     * this one names HushThreads and its version and nothing about the phone or the person.
+     * this one names Threads+ and its version and nothing about the phone or the person.
      */
     static Map<String, String> headers(@Nullable String version) {
         Map<String, String> headers = new LinkedHashMap<>();
@@ -393,11 +393,11 @@ public final class ReleaseCheck {
         return headers;
     }
 
-    /** "HushThreads/0.1.8", or "HushThreads" with no version. Only a version's own characters get in. */
+    /** "Threads+/0.1.8", or "Threads+" with no version. Only a version's own characters get in. */
     static String userAgent(@Nullable String version) {
         String clean = version == null ? "" : version.replaceAll("[^0-9A-Za-z.-]", "");
         if (clean.length() > 32) clean = clean.substring(0, 32);
-        return clean.isEmpty() ? "HushThreads" : "HushThreads/" + clean;
+        return clean.isEmpty() ? "Threads+" : "Threads+/" + clean;
     }
 
     /**
@@ -559,7 +559,7 @@ public final class ReleaseCheck {
     /**
      * A newer release than [running], and the Threads build the latest release targets when it
      * isn't [threads], or null when neither holds. Compared when shown, so the line goes once
-     * HushThreads has been updated, with no new try.
+     * Threads+ has been updated, with no new try.
      */
     @Nullable
     static String statusLine(@Nullable String newest, @Nullable String target, @Nullable String running,
@@ -569,11 +569,11 @@ public final class ReleaseCheck {
         boolean otherTarget = againstThreads != null && againstThreads != 0;
         Integer againstRunning = compare(newest, running);
         if (againstRunning != null && againstRunning > 0) {
-            String out = L10n.f("HushThreads %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
+            String out = L10n.f("Threads+ %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
             return otherTarget ? out + " " + L10n.f("It targets Threads %1$s.", L10n.isolate(target)) : out;
         }
         if (!otherTarget) return null;
-        return L10n.f("HushThreads %1$s targets Threads %2$s.", L10n.isolate(newest), L10n.isolate(target));
+        return L10n.f("Threads+ %1$s targets Threads %2$s.", L10n.isolate(newest), L10n.isolate(target));
     }
 
     /** What the Check now row says: a try on its way, the last one's answer, or what a tap does. */
@@ -601,18 +601,18 @@ public final class ReleaseCheck {
             case OK:
                 if (newest == null || newest.isEmpty()) return idleSummary();
                 Integer order = compare(newest, running);
-                if (order == null) return L10n.f("The newest HushThreads release is %1$s.", L10n.isolate(newest));
+                if (order == null) return L10n.f("The newest Threads+ release is %1$s.", L10n.isolate(newest));
                 if (order > 0) {
-                    return L10n.f("HushThreads %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
+                    return L10n.f("Threads+ %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
                 }
-                return L10n.t("You have the newest HushThreads release.");
+                return L10n.t("You have the newest Threads+ release.");
             case TIMEOUT:
             case OFFLINE:
                 return L10n.t("Couldn't reach GitHub. Try again later.");
             case RATE_LIMITED:
                 return L10n.t("GitHub is turning away checks from this network for now. Try again later.");
             default:
-                return L10n.t("GitHub sent back something HushThreads couldn't read. Try again later.");
+                return L10n.t("GitHub sent back something Threads+ couldn't read. Try again later.");
         }
     }
 

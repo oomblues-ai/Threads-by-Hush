@@ -5,7 +5,7 @@
 package app.morphe.patches.threads.misc.icon
 
 /**
- * HushThreads' logo as vector paths, traced from assets/icon.png on a 108 by 108 viewport, the size
+ * Threads+' logo as vector paths, traced from assets/icon.png on a 108 by 108 viewport, the size
  * of an adaptive icon's layer. The H reaches 32.5 units from the middle at most, inside the 66 unit
  * circle no launcher shape cuts into, and the ribbon less than that.
  */

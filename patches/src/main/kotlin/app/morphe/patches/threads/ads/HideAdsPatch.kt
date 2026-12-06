@@ -82,7 +82,7 @@ internal const val FEED_ITEM_TYPE = "feedItemType"
 val hideAdsPatch = bytecodePatch(
     name = PATCH,
     description = "Removes sponsored posts from your feed and from under the posts you open before Threads shows" +
-        " them, so they leave no gap. On by default. Turn it off in HushThreads settings > Feed.",
+        " them, so they leave no gap. On by default. Turn it off in Threads+ settings > Feed.",
     default = true,
 ) {
     category("Ads")

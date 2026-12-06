@@ -85,7 +85,7 @@ val disableSwipeToSearchPatch = bytecodePatch(
     name = PATCH,
     description = "Stops a sideways swipe on your feed from sliding into Search. The Search button still opens " +
         "Search. Threads only has the swipe on some accounts. Good if you keep landing in Search while you scroll. " +
-        "Starts off. Turn it on in HushThreads settings > Feed.",
+        "Starts off. Turn it on in Threads+ settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

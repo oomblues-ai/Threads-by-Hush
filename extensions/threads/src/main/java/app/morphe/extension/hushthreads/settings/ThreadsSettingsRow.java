@@ -11,13 +11,13 @@ import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
 
 /**
- * The HushThreads row the settings patch adds to Threads' own settings, just above More settings.
+ * The Threads+ row the settings patch adds to Threads' own settings, just above More settings.
  * Threads draws it with the row it draws Accounts Center with, so it scales with the font size and
  * reads to TalkBack like the rows around it.
  */
 @SuppressWarnings("unused")
 public final class ThreadsSettingsRow {
-    static final String TITLE = "HushThreads";
+    static final String TITLE = "Threads+";
 
     /**
      * Threads' own icons for the row, first choice first. Drawable names survive Threads' build,

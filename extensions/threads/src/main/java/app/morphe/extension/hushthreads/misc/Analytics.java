@@ -29,7 +29,7 @@ public final class Analytics {
 
     /**
      * Injected where Threads has built an analytics upload address. Answers {@link #NOWHERE}, or
-     * the address as it came while the switch is off, HushThreads is paused or the settings aren't
+     * the address as it came while the switch is off, Threads+ is paused or the settings aren't
      * ready yet. Never throws.
      */
     public static String endpoint(String url) {

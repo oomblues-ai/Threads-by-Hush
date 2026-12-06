@@ -121,7 +121,7 @@ public class PostSaveTest {
         assertFalse("the switch is off", PostSave.canSave(photo));
         Settings.SAVE_MEDIA.save(true);
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
-        assertFalse("HushThreads is paused", PostSave.canSave(photo));
+        assertFalse("Threads+ is paused", PostSave.canSave(photo));
         PauseForTests.resume();
         assertTrue(PostSave.canSave(photo));
 

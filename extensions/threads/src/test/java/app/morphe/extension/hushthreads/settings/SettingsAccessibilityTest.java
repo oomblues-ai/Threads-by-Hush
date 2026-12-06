@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -221,7 +221,7 @@ public class SettingsAccessibilityTest {
 
         // The bar names the app, as on the other Hush packages, and never repeats a Settings eyebrow.
         View title = dialog.getView().findViewWithTag("hushthreads_page_title");
-        assertEquals("HushThreads", String.valueOf(((TextView) title).getText()));
+        assertEquals("Threads+", String.valueOf(((TextView) title).getText()));
         assertTrue("the screen's title isn't a heading", node(title).isHeading());
         assertTrue("Back and the title share one toolbar", back.getParent() == title.getParent());
         List<View> views = new ArrayList<>();

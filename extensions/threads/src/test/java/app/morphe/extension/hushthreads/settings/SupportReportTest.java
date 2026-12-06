@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -72,7 +72,7 @@ import app.morphe.extension.shared.settings.preference.LogBufferManagerExportTes
  * Bug reports used to come without a report: with nothing logged and no hook missing anything, the
  * export said there was nothing to report and told the reader to turn on Debug logging. A report
  * asked for now always carries the facts a maintainer asks for first: the app's package, version
- * code, Android API and user, ABI, HushThreads's version, whether it's paused, which patches
+ * code, Android API and user, ABI, Threads+'s version, whether it's paused, which patches
  * the build carries and what each hook has counted. Debug logging stays off here, both exports
  * are read, and nothing is sent anywhere.
  */
@@ -152,7 +152,7 @@ public class SupportReportTest {
         assertTrue("no API level or profile: " + report, report.contains(
                 "\nandroid: API " + Build.VERSION.SDK_INT + " (" + Build.VERSION.RELEASE + "), user "));
         assertTrue("no ABI: " + report, report.contains("\nabi: app "));
-        assertTrue("no HushThreads bundle version: " + report, report.contains("\nhushthreads_bundle: "));
+        assertTrue("no Threads+ bundle version: " + report, report.contains("\nhushthreads_bundle: "));
         assertFalse("bundle mislabeled as Manager: " + report, report.contains("\nmorphe: "));
         assertTrue(report, report.contains("\npatch_build: unknown\n"));
         for (String fact : new String[]{"installing_package", "initiating_package", "originating_package",

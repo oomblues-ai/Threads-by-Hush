@@ -72,7 +72,7 @@ public class VideoAutoplayTest {
         assertFalse(VideoAutoplay.play(false));
         assertTrue(Settings.DISABLE_VIDEO_AUTOPLAY.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(VideoAutoplay.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(VideoAutoplay.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.
@@ -103,7 +103,7 @@ public class VideoAutoplayTest {
         assertTrue(VideoAutoplay.skipPrefetch(true));
         assertTrue(Settings.DISABLE_VIDEO_AUTOPLAY.savedValue());
         report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(VideoAutoplay.PREFETCH_LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(VideoAutoplay.PREFETCH_LEFT_TO_THREADS + "Threads+ paused 1"));
     }
 
     /** Threads already skipping the prefetch is no question: it stays a skip with the switch on, and counts nothing. */

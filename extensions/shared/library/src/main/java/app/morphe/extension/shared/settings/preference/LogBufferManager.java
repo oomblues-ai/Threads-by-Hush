@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at a788c516 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Forked from MorpheApp/morphe-patches (GPL-3.0), by way of
@@ -1002,7 +1002,7 @@ public final class LogBufferManager {
         return format.format(new Date());
     }
 
-    /** The stamp every HushThreads export is named with. UTC, so two exports sort together. */
+    /** The stamp every Threads+ export is named with. UTC, so two exports sort together. */
     public static String fileTimestamp() {
         SimpleDateFormat format = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US);
         format.setTimeZone(TimeZone.getTimeZone("UTC"));

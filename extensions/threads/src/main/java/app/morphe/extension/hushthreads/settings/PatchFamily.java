@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -89,7 +89,7 @@ public enum PatchFamily {
     FILTER_COMMENTS(FamilyNames.FILTER_COMMENTS, "filterComments", null,
             Settings.FILTER_COMMENTS, Settings.HIDE_COMMENT_LINKS),
     // A manifest can't be switched at run time: the permission is gone from the APK whether or not
-    // HushThreads is paused.
+    // Threads+ is paused.
     REMOVE_AD_ID(FamilyNames.REMOVE_AD_ID, "removeAdId", "the removed advertising ID permission"),
     RESTORE_TRUST(FamilyNames.RESTORE_TRUST, "restoreTrust", "the re-signed build fix"),
     VERSION_CODE(FamilyNames.VERSION_CODE, "versionCode", "the raised version code"),
@@ -99,7 +99,7 @@ public enum PatchFamily {
     CHANGE_PACKAGE_NAME(FamilyNames.CHANGE_PACKAGE_NAME, "changePackageName", "the new package name"),
     CHANGE_APP_NAME(FamilyNames.CHANGE_APP_NAME, "changeAppName", "the new app name"),
     // The icon is in the APK's resources, which Pause can't change either.
-    CUSTOM_LAUNCHER_ICON(FamilyNames.CUSTOM_LAUNCHER_ICON, "customLauncherIcon", "the HushThreads icon");
+    CUSTOM_LAUNCHER_ICON(FamilyNames.CUSTOM_LAUNCHER_ICON, "customLauncherIcon", "the Threads+ icon");
 
     /** The patch's name in Morphe Manager. */
     public final String patchName;
@@ -108,7 +108,7 @@ public enum PatchFamily {
     final String statusMethod;
 
     /**
-     * What of this patch stays in while HushThreads is paused, or null when nothing does. One
+     * What of this patch stays in while Threads+ is paused, or null when nothing does. One
      * thing, never a plural: alone on the screen it's followed by its patch's name in brackets and
      * "It was set when you patched".
      * It says what stays in, not what the patch is called. The name follows it in brackets, so an
@@ -194,7 +194,7 @@ public enum PatchFamily {
     }
 
     /**
-     * What of these families stays in while HushThreads is paused, as a sentence in the phone's
+     * What of these families stays in while Threads+ is paused, as a sentence in the phone's
      * language, or null when a pause turns every one of them off. The list leads the sentence, so
      * its first letter is raised the way that language does it.
      *

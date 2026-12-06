@@ -62,7 +62,7 @@ internal fun requirePushServiceAlone(document: Document) {
 }
 
 /**
- * Part of every build, with no name to deselect it by: the settings patch, which every HushThreads
+ * Part of every build, with no name to deselect it by: the settings patch, which every Threads+
  * patch depends on, depends on this one. Android stops the push service about a minute after Threads
  * goes to the background and keeps its process, and every start after that leaves the stopped
  * service's threads behind (#6), on stock Threads as much as on a patched one. The extension ends

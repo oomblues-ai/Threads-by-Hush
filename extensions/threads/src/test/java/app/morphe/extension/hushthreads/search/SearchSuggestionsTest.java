@@ -87,7 +87,7 @@ public class SearchSuggestionsTest {
         assertTrue(SearchSuggestions.showCarousel());
         assertTrue(Settings.HIDE_SEARCH_SUGGESTIONS.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(SearchSuggestions.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(SearchSuggestions.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

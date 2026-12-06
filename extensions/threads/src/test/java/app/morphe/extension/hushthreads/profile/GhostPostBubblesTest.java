@@ -84,7 +84,7 @@ public class GhostPostBubblesTest {
         assertTrue(GhostPostBubbles.showTray(true));
         assertTrue(Settings.HIDE_GHOST_POST_BUBBLES.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(GhostPostBubbles.LEFT_TO_THREADS + "HushThreads paused 2"));
+        assertTrue(report, report.contains(GhostPostBubbles.LEFT_TO_THREADS + "Threads+ paused 2"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

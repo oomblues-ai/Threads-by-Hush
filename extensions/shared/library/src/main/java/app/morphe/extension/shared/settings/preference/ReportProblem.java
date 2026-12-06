@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushPinterest at 44fb9338 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushPinterest contributors
  * https://github.com/SysAdminDoc/HushPinterest
@@ -114,7 +114,7 @@ public final class ReportProblem {
                 Build.VERSION.SDK_INT, switchesOn);
     }
 
-    /** "HushThreads 0.0.14 on Threads 451.0.0.51.80 (512108444)". */
+    /** "Threads+ 0.0.14 on Threads 451.0.0.51.80 (512108444)". */
     public static String versionsLine(Facts facts) {
         String code = facts.appVersionCode > 0 ? " (" + facts.appVersionCode + ")" : "";
         return facts.hushName + " " + orUnknown(facts.hushVersion) + " on " + facts.appName + " "

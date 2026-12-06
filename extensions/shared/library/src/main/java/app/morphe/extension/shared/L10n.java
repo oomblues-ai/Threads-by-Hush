@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Forked from:
  * https://github.com/SysAdminDoc/hushfeed/blob/1f1f81a29ffbe8468a41067b22c05a50283ef9c4/extensions/tiktok/src/main/java/app/morphe/extension/tiktok/settings/L10n.java
@@ -10,7 +10,7 @@
  * code there reads the same tables, the pseudo-locales en-XA and ar-XB, list joining and
  * capitalization in the text's own language, and numbers formatted the phone's way.
  *
- * Modified for HushThreads, 2026: Traditional Chinese phones outside Taiwan find the zh-rTW table.
+ * Modified for Threads+, 2026: Traditional Chinese phones outside Taiwan find the zh-rTW table.
  */
 package app.morphe.extension.shared;
 
@@ -27,13 +27,13 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * HushThreads's own text in the language Threads shows: the one picked for Threads, or the
+ * Threads+'s own text in the language Threads shows: the one picked for Threads, or the
  * phone's when none was picked. It's read from the application's configuration, so every string
  * on a screen comes out in one language whichever context builds it.
  *
  * <p>The English string in the code is the lookup key. The translations are generated into
  * {@link L10nTranslations} from extensions/shared/library/src/main/l10n by scripts/gen-l10n.py,
- * so they travel in the extension's own code. HushThreads adds no resources to Threads, and a
+ * so they travel in the extension's own code. Threads+ adds no resources to Threads, and a
  * string resource would have to be merged into Threads' resource table to be read.
  *
  * <p>A language with no table, or a string nobody translated yet, falls back to the English

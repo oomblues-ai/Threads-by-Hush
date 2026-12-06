@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -61,11 +61,11 @@ public class SettingsEntryTest {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
         SettingsEntry.publishShortcutNow(context);
-        org.junit.Assert.assertEquals("HushThreads settings", longLabel(manager));
+        org.junit.Assert.assertEquals("Threads+ settings", longLabel(manager));
 
         RuntimeEnvironment.setQualifiers("+de");
         SettingsEntry.publishShortcutNow(context);
-        org.junit.Assert.assertEquals(app.morphe.extension.shared.L10nTablesForTests.of("de").get("HushThreads settings"),
+        org.junit.Assert.assertEquals(app.morphe.extension.shared.L10nTablesForTests.of("de").get("Threads+ settings"),
                 longLabel(manager));
         org.junit.Assert.assertEquals("one shortcut, relabelled, not two", 1, manager.getDynamicShortcuts().size());
     }
@@ -79,12 +79,12 @@ public class SettingsEntryTest {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
         SettingsEntry.publishShortcutNow(context);
-        org.junit.Assert.assertEquals("HushThreads settings", longLabel(manager));
+        org.junit.Assert.assertEquals("Threads+ settings", longLabel(manager));
 
         RuntimeEnvironment.setQualifiers("+de");
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             app.morphe.extension.shared.Utils.awaitBackgroundTasksForTests();
-            org.junit.Assert.assertEquals(app.morphe.extension.shared.L10nTablesForTests.of("de").get("HushThreads settings"),
+            org.junit.Assert.assertEquals(app.morphe.extension.shared.L10nTablesForTests.of("de").get("Threads+ settings"),
                     longLabel(manager));
             org.junit.Assert.assertEquals(1, manager.getDynamicShortcuts().size());
         }
@@ -99,21 +99,21 @@ public class SettingsEntryTest {
 
     /**
      * Threads pushes its own shortcuts at rank 0, and the platform ranks the newest push first, so
-     * the HushThreads one ended up last. A launcher that shows three or four of them, or two next
-     * to a notification, cut it off. Threads' push still goes through, and then the HushThreads
+     * the Threads+ one ended up last. A launcher that shows three or four of them, or two next
+     * to a notification, cut it off. Threads' push still goes through, and then the Threads+
      * shortcut goes back in front.
      */
     @Test public void threadsOwnPushLeavesTheHushThreadsShortcutFirst() throws Exception {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
         SettingsEntry.publishShortcutNow(context);
-        demote(context, manager, 3, "HushThreads settings");
+        demote(context, manager, 3, "Threads+ settings");
 
         SettingsEntry.pushDynamicShortcut(manager, threadsShortcut(context, "compose"));
         app.morphe.extension.shared.Utils.awaitBackgroundTasksForTests();
 
         assertNotNull("Threads' own push was lost", shortcut(manager, "compose"));
-        org.junit.Assert.assertEquals("the HushThreads shortcut stayed behind Threads' own",
+        org.junit.Assert.assertEquals("the Threads+ shortcut stayed behind Threads' own",
                 0, shortcut(manager, SettingsEntry.SHORTCUT_ID).getRank());
     }
 
@@ -123,7 +123,7 @@ public class SettingsEntryTest {
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
         SettingsEntry.publishShortcutNow(context);
         manager.pushDynamicShortcut(threadsShortcut(context, "search"));
-        demote(context, manager, 1, "HushThreads settings");
+        demote(context, manager, 1, "Threads+ settings");
 
         boolean updated = SettingsEntry.updateShortcuts(manager,
                 java.util.Collections.singletonList(threadsShortcut(context, "search")));
@@ -133,7 +133,7 @@ public class SettingsEntryTest {
         org.junit.Assert.assertEquals(0, shortcut(manager, SettingsEntry.SHORTCUT_ID).getRank());
     }
 
-    /** A call that replaces every dynamic shortcut took the HushThreads one with it. */
+    /** A call that replaces every dynamic shortcut took the Threads+ one with it. */
     @Test public void threadsReplacingItsShortcutsPublishesTheHushThreadsOneAgain() throws Exception {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
@@ -146,9 +146,9 @@ public class SettingsEntryTest {
         assertTrue("Threads' replacement answered false", set);
         assertNotNull("Threads' own shortcut was lost", shortcut(manager, "activity"));
         android.content.pm.ShortcutInfo ours = shortcut(manager, SettingsEntry.SHORTCUT_ID);
-        assertNotNull("the HushThreads shortcut stayed gone", ours);
+        assertNotNull("the Threads+ shortcut stayed gone", ours);
         org.junit.Assert.assertEquals(0, ours.getRank());
-        org.junit.Assert.assertEquals("HushThreads settings", String.valueOf(ours.getLongLabel()));
+        org.junit.Assert.assertEquals("Threads+ settings", String.valueOf(ours.getLongLabel()));
     }
 
     /** Each start checks the place as well as the label, so a shortcut left behind comes back first. */
@@ -156,7 +156,7 @@ public class SettingsEntryTest {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
         SettingsEntry.publishShortcutNow(context);
-        demote(context, manager, 2, "HushThreads settings");
+        demote(context, manager, 2, "Threads+ settings");
 
         SettingsEntry.publishShortcutNow(context);
 
@@ -172,7 +172,7 @@ public class SettingsEntryTest {
     @Test public void movingTheShortcutBackKeepsItsLabel() {
         android.content.Context context = RuntimeEnvironment.getApplication();
         android.content.pm.ShortcutManager manager = context.getSystemService(android.content.pm.ShortcutManager.class);
-        String german = app.morphe.extension.shared.L10nTablesForTests.of("de").get("HushThreads settings");
+        String german = app.morphe.extension.shared.L10nTablesForTests.of("de").get("Threads+ settings");
         demote(context, manager, 3, german);
 
         SettingsEntry.keepFirstNow(context);
@@ -403,7 +403,7 @@ public class SettingsEntryTest {
         BaseSettings.SETTINGS_LOGO_PRESS.save(false);
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         try {
-            assertTrue("the test didn't pause HushThreads", HushThreadsPause.isPaused());
+            assertTrue("the test didn't pause Threads+", HushThreadsPause.isPaused());
             org.junit.Assert.assertFalse("a pause brought the row back", SettingsEntry.rowOn());
             assertNull("a pause brought the long press back", ThreadsLogo.longPress());
         } finally {
@@ -418,11 +418,11 @@ public class SettingsEntryTest {
         return row;
     }
 
-    /** What the platform leaves after Threads' pushes rank ahead of the HushThreads shortcut. */
+    /** What the platform leaves after Threads' pushes rank ahead of the Threads+ shortcut. */
     private static void demote(android.content.Context context, android.content.pm.ShortcutManager manager,
                                int rank, String label) {
         manager.pushDynamicShortcut(new android.content.pm.ShortcutInfo.Builder(context, SettingsEntry.SHORTCUT_ID)
-                .setShortLabel("HushThreads")
+                .setShortLabel("Threads+")
                 .setLongLabel(label)
                 .setIntent(new Intent(Intent.ACTION_VIEW))
                 .setRank(rank)
@@ -479,7 +479,7 @@ public class SettingsEntryTest {
     }
 
     /**
-     * The HushThreads row in Threads' own settings opens the screen over the Threads screen in
+     * The Threads+ row in Threads' own settings opens the screen over the Threads screen in
      * front. Threads calls the row's click as a Kotlin Function0 and drops what it answers.
      */
     @Test public void theRowInThreadsOwnSettingsOpensTheScreen() {
@@ -513,10 +513,10 @@ public class SettingsEntryTest {
     }
 
     @Test public void theLogoLongPressHasATranslatedAccessibilityLabel() {
-        org.junit.Assert.assertEquals("Open HushThreads settings", ThreadsLogo.longClickLabel());
+        org.junit.Assert.assertEquals("Open Threads+ settings", ThreadsLogo.longClickLabel());
         RuntimeEnvironment.setQualifiers("+de");
         org.junit.Assert.assertEquals(app.morphe.extension.shared.L10nTablesForTests.of("de")
-                .get("Open HushThreads settings"), ThreadsLogo.longClickLabel());
+                .get("Open Threads+ settings"), ThreadsLogo.longClickLabel());
     }
 
     /**
@@ -528,11 +528,11 @@ public class SettingsEntryTest {
         assertNull(ThreadsLogo.DESCRIBE.invoke(new Object()));
     }
 
-    /** The screen is where HushThreads is resumed, so the logo opens it while HushThreads is paused. */
+    /** The screen is where Threads+ is resumed, so the logo opens it while Threads+ is paused. */
     @Test public void aLongPressOnTheThreadsLogoOpensTheScreenWhilePaused() {
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         try {
-            assertTrue("the test didn't pause HushThreads", HushThreadsPause.isPaused());
+            assertTrue("the test didn't pause Threads+", HushThreadsPause.isPaused());
             ActivityController<Activity> activity = resumedLauncher();
 
             new ThreadsLogo.LongPress().invoke();

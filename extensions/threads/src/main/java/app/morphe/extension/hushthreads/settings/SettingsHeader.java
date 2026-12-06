@@ -2,7 +2,7 @@
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
  *
- * Modified for Hushfacebook (Facebook), 2026, and from there for HushThreads (Threads), 2026.
+ * Modified for Hushfacebook (Facebook), 2026, and from there for Threads+ (Threads), 2026.
  */
 package app.morphe.extension.hushthreads.settings;
 
@@ -24,7 +24,7 @@ import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
 
 /**
- * The top of the main settings page: HushThreads' logo at the start, with its name in the logo's
+ * The top of the main settings page: Threads+' logo at the start, with its name in the logo's
  * blues and the version line beside it, over the notice, the search and the rows. Nothing on it
  * can be tapped. HushGram's is a row of its list; this list's rows are counted and placed by
  * position, so the row goes straight into the page's {@link HeaderColumn}, which slides it up
@@ -79,7 +79,7 @@ final class SettingsHeader {
 
         TextView name = new TextView(context);
         name.setTag(NAME);
-        name.setText("HushThreads");
+        name.setText("Threads+");
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
         name.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         name.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
@@ -108,7 +108,7 @@ final class SettingsHeader {
     }
 
     /**
-     * HushThreads' logo, which the settings patch writes into res/drawable-nodpi so it ships with
+     * Threads+' logo, which the settings patch writes into res/drawable-nodpi so it ships with
      * every patched build. Without it, the app's own launcher icon, which Icon style may have redrawn,
      * or the patched mark the Built-in changes section wears when the package has none to give.
      */

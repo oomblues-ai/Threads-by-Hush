@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Forked from:
  * https://github.com/SysAdminDoc/hushfeed/blob/bcc57ee555f4346c4eb1cbdae9f6ca8a3fa6fef4/extensions/tiktok/src/main/java/app/morphe/extension/tiktok/settings/SettingsBackup.java
@@ -39,14 +39,14 @@ import app.morphe.extension.shared.settings.Setting;
 import app.morphe.extension.shared.settings.SettingsJson;
 
 /**
- * HushThreads's switches as a file, and back.
+ * Threads+'s switches as a file, and back.
  *
  * <p>Morphe Manager can export the patches that were picked and the signing key. It can't see the
  * switches, which live in Threads' own data, so a reinstall or a new phone started them all over.
  * This writes them to a JSON file the person chooses and reads one back.
  *
  * <p>Only the switches in {@link #ALLOWLIST} go out or come in. Pause, safe mode, the debug
- * settings, the app language and the counters HushThreads keeps for itself stay out, and so do
+ * settings, the app language and the counters Threads+ keeps for itself stay out, and so do
  * the log, the diagnostic data and anything about the person or the phone: a file is a format
  * name, a version number and one true or false per switch. An import applies what it read in one
  * preference commit. A file that is too large, isn't JSON, names something twice, holds a value of
@@ -69,7 +69,7 @@ public final class SettingsBackup {
 
     /**
      * The switches a file carries, and the only settings an import can write: every feature
-     * switch, and nothing of HushThreads's own. A switch added to {@link Settings} stays out
+     * switch, and nothing of Threads+'s own. A switch added to {@link Settings} stays out
      * until someone decides it belongs here, and SettingsBackupTest fails until they do.
      */
     static final List<BooleanSetting> ALLOWLIST = Collections.unmodifiableList(Arrays.asList(
@@ -123,7 +123,7 @@ public final class SettingsBackup {
 
     /**
      * Why a file was refused. Each one reaches the person as its own sentence: a download that
-     * stopped halfway, a file from a newer HushThreads and a photo picked by mistake call for
+     * stopped halfway, a file from a newer Threads+ and a photo picked by mistake call for
      * different things.
      */
     public enum Reason {
@@ -135,9 +135,9 @@ public final class SettingsBackup {
         DAMAGED,
         /** A name given twice in one object, so which of its values was meant can't be told. */
         DUPLICATE,
-        /** JSON, but not a HushThreads settings file, or one whose version isn't a version. */
+        /** JSON, but not a Threads+ settings file, or one whose version isn't a version. */
         FORMAT,
-        /** A settings file from a newer HushThreads, in a shape this build doesn't know. */
+        /** A settings file from a newer Threads+, in a shape this build doesn't know. */
         SCHEMA,
         /** A switch whose value isn't true or false. */
         VALUE,
@@ -297,11 +297,11 @@ public final class SettingsBackup {
             throw new Rejected(Reason.DAMAGED, "Not one JSON object");
         }
         if (!FORMAT.equals(root.opt(FORMAT_NAME))) {
-            throw new Rejected(Reason.FORMAT, "Not a HushThreads settings file");
+            throw new Rejected(Reason.FORMAT, "Not a Threads+ settings file");
         }
         // A version is a whole number this build wrote or a later one. A later one is refused
         // rather than read field by field, which could land half of a file this build doesn't
-        // understand. Anything else in its place was never written by HushThreads.
+        // understand. Anything else in its place was never written by Threads+.
         Object schema = root.opt(SCHEMA_NAME);
         if (!(schema instanceof Integer) || (Integer) schema < 1) {
             throw new Rejected(Reason.FORMAT, "No version number");

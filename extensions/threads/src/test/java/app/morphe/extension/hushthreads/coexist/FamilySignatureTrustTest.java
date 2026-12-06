@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -617,7 +617,7 @@ public class FamilySignatureTrustTest {
 
     /**
      * The Links page's line about Instagram (#8) shows only beside a Meta-signed Instagram, and only
-     * on a re-signed build: Instagram's own launcher refuses this build then, whatever HushThreads does.
+     * on a re-signed build: Instagram's own launcher refuses this build then, whatever Threads+ does.
      */
     @Test
     public void metaInstagramRefusesOnlyAReSignedBuild() throws Exception {

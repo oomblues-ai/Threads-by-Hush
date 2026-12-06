@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -458,7 +458,7 @@ public class SupportedLinksTest {
         String summary = String.valueOf(line.getSummary());
         assertTrue(summary, summary.contains("only opens Threads posts and profiles in a Threads signed by Meta"));
         // The way that works (seen on a phone 2026-11-13): Instagram patched with HushGram on the same key.
-        assertTrue(summary, summary.contains("Patch Instagram with HushGram, signed with the same key as HushThreads"));
+        assertTrue(summary, summary.contains("Patch Instagram with HushGram, signed with the same key as Threads+"));
     }
 
     private static boolean hasTitle(PreferenceGroup group, String title) {

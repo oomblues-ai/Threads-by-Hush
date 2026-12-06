@@ -14,7 +14,7 @@ import org.junit.Test
 /**
  * Every patch is in Morphe Manager's default selection unless it's named here with the reason it
  * stays out, so nobody has to turn on Expert mode to find a feature. A patch that joins the
- * selection changes nothing until its switch in HushThreads settings is turned on, which the
+ * selection changes nothing until its switch in Threads+ settings is turned on, which the
  * extension's PatchFamilyTest holds.
  */
 class DefaultSelectionPolicyTest {
@@ -30,7 +30,7 @@ class DefaultSelectionPolicyTest {
             "of an update to the Threads you have, so it's only for people who want both.",
         "Change app name" to "It renames the app under its icon, which only helps tell a copy made with Change " +
             "package name apart from Threads.",
-        "Custom launcher icon" to "It swaps Threads' icon for HushThreads' logo in the APK's resources, with no " +
+        "Custom launcher icon" to "It swaps Threads' icon for Threads+' logo in the APK's resources, with no " +
             "switch, so getting Threads' own icon back means patching again.",
     )
 

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -104,23 +104,23 @@ public class SettingsScreenStatesTest {
         }
     }
 
-    /** Pause switched on changes the next start, and the card said "HushThreads is on" and no more. */
+    /** Pause switched on changes the next start, and the card said "Threads+ is on" and no more. */
     @Test
     public void theCardSaysPauseTakesHoldAtTheNextStart() {
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             HushThreadsPreferenceFragment page = open(controller.get());
-            Preference card = titled(page.getPreferenceScreen(), L10n.t("HushThreads is on"));
+            Preference card = titled(page.getPreferenceScreen(), L10n.t("Threads+ is on"));
             SwitchPreference pause = (SwitchPreference) page.findPreference(BaseSettings.PAUSED.key);
             assertNotNull(card);
             assertNotNull(pause);
 
             pause.setChecked(true);
             ShadowLooper.idleMainLooper();
-            assertTrue(summary(card), summary(card).endsWith(L10n.t("HushThreads pauses when Threads restarts.")));
+            assertTrue(summary(card), summary(card).endsWith(L10n.t("Threads+ pauses when Threads restarts.")));
 
             pause.setChecked(false);
             ShadowLooper.idleMainLooper();
-            assertFalse(summary(card), summary(card).contains(L10n.t("HushThreads pauses when Threads restarts.")));
+            assertFalse(summary(card), summary(card).contains(L10n.t("Threads+ pauses when Threads restarts.")));
         }
     }
 
@@ -131,13 +131,13 @@ public class SettingsScreenStatesTest {
         BaseSettings.PAUSED.save(true);
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             HushThreadsPreferenceFragment page = open(controller.get());
-            Preference card = titled(page.getPreferenceScreen(), L10n.t("HushThreads is paused"));
+            Preference card = titled(page.getPreferenceScreen(), L10n.t("Threads+ is paused"));
             assertNotNull(card);
             assertTrue(summary(card), summary(card).endsWith(L10n.t("Tap to turn it back on.")));
 
             card.getOnPreferenceClickListener().onPreferenceClick(card);
             ShadowLooper.idleMainLooper();
-            assertEquals(L10n.t("HushThreads turns back on when Threads restarts."), summary(card));
+            assertEquals(L10n.t("Threads+ turns back on when Threads restarts."), summary(card));
 
             ((SwitchPreference) page.findPreference(BaseSettings.PAUSED.key)).setChecked(true);
             ShadowLooper.idleMainLooper();

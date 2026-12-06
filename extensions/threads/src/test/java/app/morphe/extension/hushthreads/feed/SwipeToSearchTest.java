@@ -81,7 +81,7 @@ public class SwipeToSearchTest {
         assertTrue(SwipeToSearch.allow(true));
         assertTrue(Settings.DISABLE_SWIPE_TO_SEARCH.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(SwipeToSearch.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(SwipeToSearch.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

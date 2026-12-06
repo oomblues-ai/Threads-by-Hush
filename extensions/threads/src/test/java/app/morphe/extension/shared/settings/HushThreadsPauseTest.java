@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Copyright 2026 Hushfeed contributors
@@ -40,7 +40,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
-/** Three crashed starts in a row, the crash report, the marker file and the way back, for Pause HushThreads. */
+/** Three crashed starts in a row, the crash report, the marker file and the way back, for Pause Threads+. */
 @RunWith(RobolectricTestRunner.class)
 @Config(sdk = 30)
 public class HushThreadsPauseTest {
@@ -91,7 +91,7 @@ public class HushThreadsPauseTest {
         assertTrue(BaseSettings.SAFE_MODE.savedValue());
         assertEquals("the count starts again once safe mode is on", "0", HushThreadsPause.read(streak));
 
-        // Safe mode holds for every later start until someone turns HushThreads back on.
+        // Safe mode holds for every later start until someone turns Threads+ back on.
         start(null);
         assertEquals(HushThreadsPause.Reason.CRASH_LOOP, HushThreadsPause.reason());
     }

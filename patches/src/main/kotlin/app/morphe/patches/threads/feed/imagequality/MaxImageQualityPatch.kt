@@ -77,7 +77,7 @@ private const val TWENTIETH = 20
 val maxImageQualityPatch = bytecodePatch(
     name = PATCH,
     description = "Loads photos at the largest size Threads has, instead of one picked for your screen. Photos look" +
-        " sharper but use more data. Starts off. Turn it on in HushThreads settings > Feed.",
+        " sharper but use more data. Starts off. Turn it on in Threads+ settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

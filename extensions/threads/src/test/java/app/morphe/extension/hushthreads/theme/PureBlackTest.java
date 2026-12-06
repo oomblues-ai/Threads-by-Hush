@@ -82,7 +82,7 @@ public class PureBlackTest {
         assertEquals(GRAY_COLOR, PureBlack.color(GRAY_COLOR));
         assertTrue(Settings.PURE_BLACK.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(PureBlack.LEFT_TO_THREADS + "HushThreads paused 2"));
+        assertTrue(report, report.contains(PureBlack.LEFT_TO_THREADS + "Threads+ paused 2"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

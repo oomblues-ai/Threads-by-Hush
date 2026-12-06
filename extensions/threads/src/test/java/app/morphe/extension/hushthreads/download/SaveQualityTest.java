@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -305,7 +305,7 @@ public class SaveQualityTest {
         assertSame(DownloadQuality.SMALLEST, MediaSave.quality());
         SettingsContextRule.withoutContext(() ->
                 assertSame(DownloadQuality.BEST, MediaSave.quality()));
-        // And a paused HushThreads answers the default, the way every setting does.
+        // And a paused Threads+ answers the default, the way every setting does.
         app.morphe.extension.shared.settings.PauseForTests.pause(
                 app.morphe.extension.shared.settings.HushThreadsPause.Reason.SWITCH);
         try {

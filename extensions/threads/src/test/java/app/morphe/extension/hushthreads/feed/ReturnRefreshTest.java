@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at d12e61b4 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -287,7 +287,7 @@ public class ReturnRefreshTest {
             for (String label : new String[]{
                     "let Threads refresh: the clock went back 1",
                     "let Threads refresh: switch off 1",
-                    "let Threads refresh: HushThreads paused 1",
+                    "let Threads refresh: Threads+ paused 1",
                     "let Threads refresh: away over ten minutes 2"}) {
                 assertTrue(report + "\nmissing: " + label, report.contains(label));
             }

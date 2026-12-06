@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -293,7 +293,7 @@ public class L10nTest {
 
     /**
      * The catalog reads the phone's languages and never sets one: Threads' own screens keep the
-     * language Threads chose, whatever HushThreads' text comes out in.
+     * language Threads chose, whatever Threads+' text comes out in.
      */
     @Test
     public void readingTheCatalogLeavesThreadsLanguageAlone() {

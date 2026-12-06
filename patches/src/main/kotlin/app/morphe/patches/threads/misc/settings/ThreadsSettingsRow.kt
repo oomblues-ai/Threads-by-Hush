@@ -32,7 +32,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
-private const val PATCH = "HushThreads settings"
+private const val PATCH = "Threads+ settings"
 
 internal const val SETTINGS_ROW = "$EXTENSION_PACKAGE/settings/ThreadsSettingsRow;"
 internal const val SETTINGS_ROW_CLICK = "$EXTENSION_PACKAGE/settings/ThreadsSettingsRow\$Click;"
@@ -70,9 +70,9 @@ internal data class SettingsRowSite(
 )
 
 /**
- * Puts a HushThreads row just above More settings in Threads' own settings. Threads draws it with
+ * Puts a Threads+ row just above More settings in Threads' own settings. Threads draws it with
  * the row it draws Accounts Center with, so it looks, scales and reads to TalkBack like its
- * neighbors, and a tap opens the HushThreads screen through SettingsEntry like the other ways in.
+ * neighbors, and a tap opens the Threads+ screen through SettingsEntry like the other ways in.
  */
 internal fun BytecodePatchContext.addThreadsSettingsRow() {
     val site = settingsRowSite()

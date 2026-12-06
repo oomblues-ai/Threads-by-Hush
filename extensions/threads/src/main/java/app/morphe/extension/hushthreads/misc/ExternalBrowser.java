@@ -4,7 +4,7 @@
  * https://github.com/andrewliang25/morphe-patches/blob/5db2e57e133aede5297c48b419168cf30fd89953/extensions/extension/src/main/java/app/andrewliang/extension/ExternalBrowser.java
  * Copyright 2026 Andrew Liang (GPL-3.0).
  *
- * Modified for HushThreads (Threads), 2026.
+ * Modified for Threads+ (Threads), 2026.
  */
 package app.morphe.extension.hushthreads.misc;
 
@@ -203,7 +203,7 @@ public final class ExternalBrowser {
     }
 
     /**
-     * The HushThreads switch. Off, unreadable, or asked before the settings are ready, the link
+     * The Threads+ switch. Off, unreadable, or asked before the settings are ready, the link
      * stays in Threads.
      */
     private static boolean switchedOn() {

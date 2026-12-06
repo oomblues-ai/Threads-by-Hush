@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -152,7 +152,7 @@ public class SaveTextL10nTest {
             toasts.add(new MediaSave.BatchResult(10, 10, 12, 0, true).message(context));
             toasts.add(new MediaSave.BatchResult(30, 1, 1, 30, false).message(context));
             toasts.add(new MediaSave.BatchResult(1, 1, 30, 0, false, false, true).message(context));
-            toasts.add(L10n.t(context, "Saving... To cancel, open Downloads in HushThreads settings."));
+            toasts.add(L10n.t(context, "Saving... To cancel, open Downloads in Threads+ settings."));
             toasts.add(L10n.f(context, "Not saved: a carousel can have at most %1$d pages", 32));
             toasts.add(L10n.quantity(context, 1, "A save stopped. Reopen the post and save again.",
                     "%1$d saves stopped. Reopen the post and save again."));
@@ -221,13 +221,13 @@ public class SaveTextL10nTest {
     @Test
     @Config(qualifiers = "de")
     public void aChannelNamedInAnotherLanguageIsRenamed() {
-        NotificationChannel old = new NotificationChannel(SaveControl.CHANNEL, "HushThreads saves",
+        NotificationChannel old = new NotificationChannel(SaveControl.CHANNEL, "Threads+ saves",
                 NotificationManager.IMPORTANCE_LOW);
         notifications().createNotificationChannel(old);
 
         SaveControl.begin(context, false).end();
         NotificationChannel renamed = notifications().getNotificationChannel(SaveControl.CHANNEL);
-        assertEquals(L10nTablesForTests.of("de").get("HushThreads saves"), String.valueOf(renamed.getName()));
+        assertEquals(L10nTablesForTests.of("de").get("Threads+ saves"), String.valueOf(renamed.getName()));
         assertEquals(NotificationManager.IMPORTANCE_LOW, renamed.getImportance());
     }
 

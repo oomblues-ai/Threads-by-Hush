@@ -623,7 +623,7 @@ val hideSuggestedUsersPatch = bytecodePatch(
     description = "Removes the cards that suggest accounts to follow, in your feed and on profiles, the Follow " +
         "suggestions row in Search and the suggested threads under a post you open. Normal posts and reposts stay, " +
         "and so do a post's replies and the rest of a profile or Search. Good if you only want posts in your feed. " +
-        "On by default. Its three switches are in HushThreads settings > Feed.",
+        "On by default. Its three switches are in Threads+ settings > Feed.",
     default = true,
 ) {
     category("Feed")

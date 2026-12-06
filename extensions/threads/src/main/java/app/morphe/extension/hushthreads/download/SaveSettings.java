@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -14,7 +14,7 @@ import app.morphe.extension.shared.settings.StringSetting;
  * The save's stored choices that aren't switches: the quality, the folder and the video file
  * name. {@link app.morphe.extension.hushthreads.settings.Settings} holds only switches, which is
  * all a settings file carries, so these are kept here, the way the release check keeps its own.
- * A paused Threads makes no HushThreads saves for them to steer.
+ * A paused Threads makes no Threads+ saves for them to steer.
  */
 public final class SaveSettings {
     private SaveSettings() {

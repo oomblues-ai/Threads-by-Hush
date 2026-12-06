@@ -3,7 +3,7 @@
  * https://github.com/SysAdminDoc/HushThreads
  *
  * The literal routing cases are forked from https://github.com/SysAdminDoc/Hushfacebook at
- * c21b570b (GPL-3.0), modified for HushThreads (Threads), 2026.
+ * c21b570b (GPL-3.0), modified for Threads+ (Threads), 2026.
  */
 package app.morphe.patches.threads.coexist
 

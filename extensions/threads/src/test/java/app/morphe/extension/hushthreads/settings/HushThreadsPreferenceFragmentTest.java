@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -94,7 +94,7 @@ public class HushThreadsPreferenceFragmentTest {
         ROW_TITLES.put(PatchFamily.SPOOF_SIM_REGION, "Spoof SIM region");
         ROW_TITLES.put(PatchFamily.SAVE_MEDIA, "Save photos and videos");
         ROW_TITLES.put(PatchFamily.PURE_BLACK, "Pure black dark mode");
-        ROW_TITLES.put(PatchFamily.HEADER_LOGO, "Use the HushThreads logo");
+        ROW_TITLES.put(PatchFamily.HEADER_LOGO, "Use the Threads+ logo");
         ROW_TITLES.put(PatchFamily.CUSTOM_FONT, "Custom font");
         ROW_TITLES.put(PatchFamily.HIDE_INSTAGRAM_BUTTON, "Hide the Instagram button");
         ROW_TITLES.put(PatchFamily.HIDE_CREATE_GROUP_BUTTON, "Hide the Create group button");
@@ -113,7 +113,7 @@ public class HushThreadsPreferenceFragmentTest {
         ROW_TITLES.put(PatchFamily.TRUST_USER_CERTIFICATES, "User certificates trusted");
         ROW_TITLES.put(PatchFamily.CHANGE_PACKAGE_NAME, "Own package name");
         ROW_TITLES.put(PatchFamily.CHANGE_APP_NAME, "Own app name");
-        ROW_TITLES.put(PatchFamily.CUSTOM_LAUNCHER_ICON, "HushThreads icon");
+        ROW_TITLES.put(PatchFamily.CUSTOM_LAUNCHER_ICON, "Threads+ icon");
     }
 
     /** The sections every build has, in the order they're drawn. */
@@ -172,7 +172,7 @@ public class HushThreadsPreferenceFragmentTest {
             }
             assertTrue("Debug logging is drawn above the Pause row", indexOfKey(rows, BaseSettings.DEBUG.key) > pause);
             String pauseSummary = String.valueOf(rows.get(pause).getSummary());
-            assertTrue(pauseSummary, pauseSummary.contains("Turns off every HushThreads switch except Debug logging"));
+            assertTrue(pauseSummary, pauseSummary.contains("Turns off every Threads+ switch except Debug logging"));
             assertTrue(pauseSummary, pauseSummary.contains("What you chose when you patched stays"));
         }
     }
@@ -321,8 +321,8 @@ public class HushThreadsPreferenceFragmentTest {
             assertEquals("Dark mode uses true black instead of dark gray. Turn on dark mode in Threads to see it. "
                 + "Restart Threads to see the change.",
                     String.valueOf(page.findPreference(Settings.PURE_BLACK.key).getSummary()));
-            assertEquals("Use the HushThreads logo", String.valueOf(page.findPreference(Settings.HEADER_LOGO.key).getTitle()));
-            assertEquals("Shows the HushThreads logo at the top of your feed in place of the Threads logo. "
+            assertEquals("Use the Threads+ logo", String.valueOf(page.findPreference(Settings.HEADER_LOGO.key).getTitle()));
+            assertEquals("Shows the Threads+ logo at the top of your feed in place of the Threads logo. "
                 + "It doesn't spin while the feed refreshes. Restart Threads to see the change.",
                     String.valueOf(page.findPreference(Settings.HEADER_LOGO.key).getSummary()));
             assertEquals("Custom font", String.valueOf(page.findPreference(Settings.CUSTOM_FONT.key).getTitle()));
@@ -441,7 +441,7 @@ public class HushThreadsPreferenceFragmentTest {
         // sentence keeps the path in the order it was written.
         String pkg = RuntimeEnvironment.getApplication().getPackageName();
         assertTrue(HushThreadsPreferenceFragment.pausedSummary(HushThreadsPause.Reason.MARKER_FILE, pkg)
-                .contains("in " + L10n.isolate("Android/data/" + pkg + "/files") + " paused HushThreads"));
+                .contains("in " + L10n.isolate("Android/data/" + pkg + "/files") + " paused Threads+"));
 
         PauseForTests.pause(HushThreadsPause.Reason.CRASH_LOOP);
         // A crash-loop pause comes from safe mode, which stays on for the next start too. The card
@@ -449,7 +449,7 @@ public class HushThreadsPreferenceFragmentTest {
         BaseSettings.SAFE_MODE.save(true);
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             Preference card = rowsOf(controller).get(0);
-            assertEquals("HushThreads is paused", String.valueOf(card.getTitle()));
+            assertEquals("Threads+ is paused", String.valueOf(card.getTitle()));
             assertEquals(HushThreadsPreferenceFragment.pausedSummary(HushThreadsPause.Reason.CRASH_LOOP, pkg)
                     + " Tap to turn it back on.", String.valueOf(card.getSummary()));
         }
@@ -471,7 +471,7 @@ public class HushThreadsPreferenceFragmentTest {
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             List<Preference> rows = rowsOf(controller);
             Preference card = rows.get(0);
-            assertEquals("HushThreads is on", String.valueOf(card.getTitle()));
+            assertEquals("Threads+ is on", String.valueOf(card.getTitle()));
             // The card shows only with something to say; the header and About carry the versions.
             assertNull(card.getSummary());
             Preference version = null;

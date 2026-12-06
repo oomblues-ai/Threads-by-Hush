@@ -40,8 +40,8 @@ import org.junit.Test
 import java.io.File
 
 /**
- * HushThreads header logo (#26) on each declared build: the lambdas that draw the Threads logo and
- * wordmark ask the extension first thing and return when it drew HushThreads' logo, and the two
+ * Threads+ header logo (#26) on each declared build: the lambdas that draw the Threads logo and
+ * wordmark ask the extension first thing and return when it drew Threads+' logo, and the two
  * stubs reach the canvas and size the way Threads' logo lambda does. The canvas helper is checked
  * by Compose's own error message in it, apart from how the patch finds it.
  */

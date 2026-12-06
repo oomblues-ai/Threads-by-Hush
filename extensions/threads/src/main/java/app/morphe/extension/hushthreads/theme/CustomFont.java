@@ -289,7 +289,7 @@ public final class CustomFont {
     @Nullable
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.CUSTOM_FONT.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.CUSTOM_FONT.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 

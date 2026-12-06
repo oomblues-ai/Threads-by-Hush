@@ -83,7 +83,7 @@ val blockReturnRefreshPatch = bytecodePatch(
     name = PATCH,
     description = "Keeps your place in your feed when you leave Threads and come back within ten minutes. Pulling " +
         "down to refresh still loads new posts. Good if you hate losing the post you were reading. Starts" +
-        " off. Turn it on in HushThreads settings > Feed.",
+        " off. Turn it on in Threads+ settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

@@ -80,7 +80,7 @@ internal object MqttSettingsFingerprint : Fingerprint(
 val disableAnalyticsPatch = bytecodePatch(
     name = PATCH,
     description = "Stops Threads from sending most of its usage reports to Meta. A few may still get through. Good " +
-        "if you'd rather share less about how you use the app. On by default. Turn it off in HushThreads " +
+        "if you'd rather share less about how you use the app. On by default. Turn it off in Threads+ " +
         "settings > Privacy.",
     default = true,
 ) {

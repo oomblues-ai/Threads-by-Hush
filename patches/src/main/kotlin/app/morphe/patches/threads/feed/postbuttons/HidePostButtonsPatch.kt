@@ -63,7 +63,7 @@ val hidePostButtonsPatch = bytecodePatch(
     name = PATCH,
     description = "Takes the like, reply, repost, share and save buttons off posts and replies, each on its own " +
         "switch. A hidden button's count goes with it. Good if you keep tapping one by mistake. Every button " +
-        "starts out showing. Pick the ones to hide in HushThreads settings > Posts.",
+        "starts out showing. Pick the ones to hide in Threads+ settings > Posts.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

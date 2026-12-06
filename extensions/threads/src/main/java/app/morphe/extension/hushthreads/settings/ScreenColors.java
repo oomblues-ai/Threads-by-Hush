@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40e (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -48,7 +48,7 @@ import androidx.annotation.RequiresApi;
 import app.morphe.extension.shared.settings.preference.ImmediateAction;
 
 /**
- * The colours of the HushThreads screen, its rows and its dialogs: a black page with the neutral
+ * The colours of the Threads+ screen, its rows and its dialogs: a black page with the neutral
  * grey cards Threads draws its own dark screens in, and the logo's blue for section titles,
  * switches and actions, whatever the host activity's theme is. Every pair meets WCAG 2.2 AA, which
  * ScreenColorsTest works out.

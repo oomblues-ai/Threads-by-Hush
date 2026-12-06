@@ -2,7 +2,7 @@
  * Copyright 2026 HushThreads contributors
  * https://github.com/SysAdminDoc/HushThreads
  *
- * Checks the switch rows HushThreads took from HushGram's settings screen
+ * Checks the switch rows Threads+ took from HushGram's settings screen
  * (https://github.com/SysAdminDoc/HushGram, GPL-3.0): the ? that holds a description, the sheet it
  * opens with its Off and On pictures, the red ! with "Meta can see this." and the pill switch.
  */

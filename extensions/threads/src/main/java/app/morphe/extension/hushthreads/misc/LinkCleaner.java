@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -78,7 +78,7 @@ public final class LinkCleaner {
 
     /**
      * Injected where Threads reads a post link it hands out when someone copies or shares. Answers the link
-     * without its tracking keys, or as it came while the switch is off, HushThreads is paused or
+     * without its tracking keys, or as it came while the switch is off, Threads+ is paused or
      * the settings aren't ready yet. Never throws.
      */
     public static String sanitizeShared(String url) {
@@ -100,7 +100,7 @@ public final class LinkCleaner {
      * Injected where Threads' share sheet reads the post link it got back, with that post's author
      * ({@code Object} because the patch hands over whatever the author's name read gave, null
      * included) and code. Answers the post's own link in place of a short /share/ one, or the link
-     * as it came while the switch is off, HushThreads is paused or the settings aren't ready yet.
+     * as it came while the switch is off, Threads+ is paused or the settings aren't ready yet.
      * Never throws.
      */
     public static String postLink(String url, Object author, String code) {
@@ -128,7 +128,7 @@ public final class LinkCleaner {
 
     /**
      * Injected just before a share coroutine waits for a post's link, with the coroutine and the
-     * post. Keeps nothing for a null post, or while the switch is off, HushThreads is paused or the
+     * post. Keeps nothing for a null post, or while the switch is off, Threads+ is paused or the
      * settings aren't ready yet. Never throws.
      */
     public static void rememberPost(Object coroutine, Object post) {

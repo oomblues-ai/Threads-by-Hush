@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at f2ba4ca60 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -89,7 +89,7 @@ private fun Document.path(color: String, data: String, evenOdd: Boolean = false)
     }
 
 /**
- * Draws HushThreads' logo into [icon] in place: its blue as the background; the H, the shadow above
+ * Draws Threads+' logo into [icon] in place: its blue as the background; the H, the shadow above
  * the ribbon clipped to the H's bars, and the ribbon as the foreground; and the H with the ribbon cut
  * out as the themed-icon layer, which Android 13 and newer tint with the wallpaper's colors. Each
  * layer is written inline, which AdaptiveIconDrawable reads when a layer names no drawable, so
@@ -140,16 +140,16 @@ private val launcherIconResourcePatch = resourcePatch {
 }
 
 /**
- * Swaps Threads' home screen icon for HushThreads' logo (#26), so a patched copy is easy to tell
+ * Swaps Threads' home screen icon for Threads+' logo (#26), so a patched copy is easy to tell
  * from Meta's. Threads' launcher is its main activity, which shows the application's icon, an
- * adaptive icon on every build HushThreads patches, so redrawing that one icon is all it takes. It's
+ * adaptive icon on every build Threads+ patches, so redrawing that one icon is all it takes. It's
  * written when you patch rather than picked in settings, because Threads has no launcher alias to
- * swap at run time: its own shortcuts and HushThreads' settings shortcut belong to the main activity.
+ * swap at run time: its own shortcuts and Threads+' settings shortcut belong to the main activity.
  */
 @Suppress("unused")
 val customLauncherIconPatch = bytecodePatch(
     name = "Custom launcher icon",
-    description = "Swaps the Threads icon on your home screen for the HushThreads logo, with a one-color version " +
+    description = "Swaps the Threads icon on your home screen for the Threads+ logo, with a one-color version " +
         "for themed icons, so a patched copy is easy to spot. It isn't selected by default. Works as soon as you " +
         "patch it in, with no switch.",
     default = false,

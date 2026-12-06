@@ -179,7 +179,7 @@ public class ProfilePictureTest {
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         assertFalse(ProfilePicture.open(new Object(), "1", callback));
         assertTrue(Settings.FULL_SIZE_PROFILE_PICTURES.savedValue());
-        assertTrue(report(), report().contains(ProfilePicture.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(ProfilePicture.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         PauseForTests.pause(HushThreadsPause.Reason.CRASH_LOOP);

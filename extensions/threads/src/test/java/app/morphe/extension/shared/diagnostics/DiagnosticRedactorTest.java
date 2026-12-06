@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Copyright 2026 Hushfeed contributors
@@ -223,7 +223,7 @@ public class DiagnosticRedactorTest {
                 "at com.instagram.barcelona.mainactivity.BarcelonaActivity.onCreate(BarcelonaActivity.java:12)",
                 "at com.instagram.android.app.Thread.run(Thread.java:1012)",
                 "notthreads.com/page and threads.community/page and myinstagram.company",
-                "HushThreads: hid 3 rows from the feed",
+                "Threads+: hid 3 rows from the feed",
         };
         for (String line : lines) assertEquals(line, DiagnosticRedactor.redact(line));
     }

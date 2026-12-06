@@ -90,7 +90,7 @@ public class ActivityBadgeTest {
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         assertSame(DOT, ActivityBadge.decide(ActivityBadge.ACTIVITY_TAB, NONE, DOT));
         assertTrue(Settings.HIDE_ACTIVITY_BADGE.savedValue());
-        assertTrue(report(), report().contains(ActivityBadge.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(ActivityBadge.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

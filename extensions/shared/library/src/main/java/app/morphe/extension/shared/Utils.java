@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at a788c516 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Forked from MorpheApp/morphe-patches (GPL-3.0), by way of
@@ -544,7 +544,7 @@ public class Utils {
         // Must initially set context to check the app language.
         context = appContext;
 
-        // Before any hook reads a setting: whether this process runs with HushThreads paused, and
+        // Before any hook reads a setting: whether this process runs with Threads+ paused, and
         // the record that lets three crashed starts in a row turn safe mode on.
         HushThreadsPause.onProcessStart(appContext);
         // Only now may a hook read one. See settingsReady().

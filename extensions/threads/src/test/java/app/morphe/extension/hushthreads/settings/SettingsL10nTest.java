@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -72,7 +72,7 @@ public class SettingsL10nTest {
      * the address of Meta's appeal help, which the suspension help row shows under its name.
      */
     private static final Set<String> AS_IS = new LinkedHashSet<>(Arrays.asList(
-            "HushThreads", "github.com/SysAdminDoc/HushThreads", "help.instagram.com/494292066734215"));
+            "Threads+", "github.com/SysAdminDoc/HushThreads", "help.instagram.com/494292066734215"));
 
     @Before
     public void everyPatchIn() {

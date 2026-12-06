@@ -40,7 +40,7 @@ import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
-internal const val HEADER_LOGO_PATCH = "HushThreads header logo"
+internal const val HEADER_LOGO_PATCH = "Threads+ header logo"
 internal const val HEADER_LOGO = "$EXTENSION_PACKAGE/theme/HeaderLogo;"
 
 /** Where Threads keeps its refresh spinners, the Threads logo at the top of the feed among them. */
@@ -78,11 +78,11 @@ internal class CanvasPath(
 internal class LogoDrawing(val lambda: String, val invoke: Method)
 
 /**
- * Draws the HushThreads logo at the top of the feed in place of Threads' own (#26).
+ * Draws the Threads+ logo at the top of the feed in place of Threads' own (#26).
  *
  * Threads draws its logo, which spins while the feed refreshes, with Compose's Canvas, handing it a
  * lambda that draws into the canvas's draw scope. The lambda for the logo, and the one for the
- * wordmark some builds show there, ask the extension first thing whether it drew HushThreads' logo
+ * wordmark some builds show there, ask the extension first thing whether it drew Threads+' logo
  * instead, and return when it did. The extension reaches the Android canvas and the size the way
  * Threads' own logo lambda does, through two stubs this patch writes from that lambda's code.
  *
@@ -94,8 +94,8 @@ internal class LogoDrawing(val lambda: String, val invoke: Method)
 @Suppress("unused")
 val headerLogoPatch = bytecodePatch(
     name = HEADER_LOGO_PATCH,
-    description = "Shows the HushThreads logo at the top of your feed instead of the Threads logo. It stays still " +
-        "while the feed refreshes, where Threads' logo spins. Starts off. Turn it on in HushThreads settings > Appearance.",
+    description = "Shows the Threads+ logo at the top of your feed instead of the Threads logo. It stays still " +
+        "while the feed refreshes, where Threads' logo spins. Starts off. Turn it on in Threads+ settings > Appearance.",
 ) {
     category("Interface")
     dependsOn(settingsPatch)
@@ -139,7 +139,7 @@ val headerLogoPatch = bytecodePatch(
     }
 }
 
-/** Asks the extension first thing, and returns Kotlin's Unit when it drew the HushThreads logo. */
+/** Asks the extension first thing, and returns Kotlin's Unit when it drew the Threads+ logo. */
 internal fun MutableMethod.drawHeaderLogoFirst() = addInstructionsWithLabels(
     0,
     """

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -133,20 +133,20 @@ internal const val SETTINGS_FILE_PICKER_CONFIG_CHANGES =
     "keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|fontScale|density|locale|layoutDirection"
 
 /**
- * Makes the HushThreads screen reachable four ways. From the home screen, a long-press shortcut on
+ * Makes the Threads+ screen reachable four ways. From the home screen, a long-press shortcut on
  * Threads' launcher icon opens Threads with an extra; from Android's App info page for Threads,
  * "Additional settings in the app" opens it with [APPLICATION_PREFERENCES]. Threads' launcher
  * activity reports its intent, and the screen opens over the next Threads activity to resume.
  * Every name used for those is a manifest component or a framework override or call. Inside
- * Threads, a HushThreads row above More settings in Threads' own settings opens it too
+ * Threads, a Threads+ row above More settings in Threads' own settings opens it too
  * ([addThreadsSettingsRow]), found by Compose's notes and the settings list's enum names, and so
  * does a long press on the Threads logo at the top of the home feed ([addLogoLongPress]), found by
- * the refresh reason the logo's tap sends. Neither asks whether HushThreads is paused.
+ * the refresh reason the logo's tap sends. Neither asks whether Threads+ is paused.
  */
 @Suppress("unused")
 val settingsPatch = bytecodePatch(
-    name = "HushThreads settings",
-    description = "Adds a HushThreads page to Threads where you turn features on or off, pause HushThreads, back up" +
+    name = "Threads+ settings",
+    description = "Adds a Threads+ page to Threads where you turn features on or off, pause Threads+, back up" +
         " your settings and read the licenses. Open it from Threads' own settings, or long-press the Threads " +
         "logo at the top of your feed. Works as soon as you patch it in. Each way in has its own switch under " +
         "Pause, backup and diagnostics, and the last one that's on stays on.",
@@ -154,7 +154,7 @@ val settingsPatch = bytecodePatch(
 ) {
     category("Settings")
     // fbnsSignersPatch and pushProcessPatch are the #6 fixes, copyTextPatch the #9 one. Every
-    // HushThreads patch depends on this one, so naming them here puts them in every build.
+    // Threads+ patch depends on this one, so naming them here puts them in every build.
     dependsOn(threadsExtensionPatch, settingsManifestPatch, fbnsSignersPatch, pushProcessPatch, copyTextPatch)
     // The settings header's logo goes into drawable-nodpi. See SettingsLogo.kt.
     dependsOn(settingsLogoPatch)
@@ -191,13 +191,13 @@ val settingsPatch = bytecodePatch(
         // afterwards. Framework names only, which the obfuscator keeps.
         rerouteShortcutCalls()
 
-        // Every patch depends on this one, and HushThreads still opens from its launcher shortcut
+        // Every patch depends on this one, and Threads+ still opens from its launcher shortcut
         // and App info without the row, so a build the row doesn't fit gets the rest of this patch
         // and a warning saying why. The row checks everything before it writes anything.
         try {
             addThreadsSettingsRow()
         } catch (e: PatchException) {
-            patchLog.warning("${e.message} The HushThreads row is left out of Threads' settings; HushThreads still opens from its launcher shortcut and App info.")
+            patchLog.warning("${e.message} The Threads+ row is left out of Threads' settings; Threads+ still opens from its launcher shortcut and App info.")
         }
 
         // The same for the long press on the Threads logo, which also reads everything before it
@@ -205,7 +205,7 @@ val settingsPatch = bytecodePatch(
         try {
             addLogoLongPress()
         } catch (e: PatchException) {
-            patchLog.warning("${e.message} The long press on the Threads logo is left out. HushThreads still opens from the row in Threads' settings, its launcher shortcut and App info.")
+            patchLog.warning("${e.message} The long press on the Threads logo is left out. Threads+ still opens from the row in Threads' settings, its launcher shortcut and App info.")
         }
     }
 }

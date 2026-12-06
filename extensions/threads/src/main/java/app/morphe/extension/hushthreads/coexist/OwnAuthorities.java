@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c21b570b (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -22,7 +22,7 @@ import androidx.annotation.Nullable;
  * app's.
  *
  * <p>Threads fills those tables in from static initialisers, which can run while its content
- * providers start and before HushThreads has a context. So the running package comes from the
+ * providers start and before Threads+ has a context. So the running package comes from the
  * process name, which Android sets before any of the app's code runs. Threads names every process
  * after its package, a colon and a name of its own ({@code com.instagram.barcelona:fbns}). No
  * setting and no log is read here, for the same reason.

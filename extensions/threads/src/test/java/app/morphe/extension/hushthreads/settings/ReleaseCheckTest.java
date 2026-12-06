@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -79,13 +79,13 @@ public class ReleaseCheckTest {
     private static final long DAY = TimeUnit.DAYS.toMillis(1);
 
     /** Release notes in the shape the 0.1.8 release's took on GitHub. */
-    private static final String NOTES_0_1_8 = "HushThreads 0.1.8 fixes the known issue from 0.1.7: Hide ads now "
+    private static final String NOTES_0_1_8 = "Threads+ 0.1.8 fixes the known issue from 0.1.7: Hide ads now "
             + "finds sponsored posts in the Following feed too.\n\nChecked on a signed-in test phone (Galaxy S22, "
             + "Android 16) before release.\n\nAll 6 patches applied without force to Threads 449.0.0.54.82 and "
             + "447.0.0.50.72, with no manifest changes. Local checks passed: 471 extension tests, 171 patch tests and "
             + "both Android lints.\n\nRequires Morphe Manager 1.32.0 or newer.\n";
 
-    private static final String NEWER = "HushThreads " + L10n.isolate("0.2.0") + " is out. Update it in Morphe Manager.";
+    private static final String NEWER = "Threads+ " + L10n.isolate("0.2.0") + " is out. Update it in Morphe Manager.";
 
     private final ReleaseCheck.Transport original = ReleaseCheck.transport;
     private final long originalDeadline = ReleaseCheck.deadlineMs;
@@ -121,7 +121,7 @@ public class ReleaseCheckTest {
 
     @Test
     public void aNewerReleaseIsNamedOnTheCardWithTheThreadsItTargets() {
-        github.then(Reply.release("v0.2.0", "HushThreads v0.2.0 targets Threads 451.0.0.40.70 "
+        github.then(Reply.release("v0.2.0", "Threads+ v0.2.0 targets Threads 451.0.0.40.70 "
                 + "(com.instagram.barcelona), and 449.0.0.54.82 still works.\n\nMore notes."));
         ReleaseCheck.run(NOW);
 
@@ -132,11 +132,11 @@ public class ReleaseCheckTest {
         assertEquals(NEWER + " It targets Threads " + L10n.isolate("451.0.0.40.70") + ".", ReleaseCheck.statusLine());
         assertEquals(NEWER, ReleaseCheck.checkNowSummary());
 
-        // Once HushThreads is 0.2.0 the line goes, with no new try, and only the other Threads stays.
+        // Once Threads+ is 0.2.0 the line goes, with no new try, and only the other Threads stays.
         ReleaseCheck.versionForTests = "0.2.0";
-        assertEquals("HushThreads " + L10n.isolate("0.2.0") + " targets Threads " + L10n.isolate("451.0.0.40.70") + ".",
+        assertEquals("Threads+ " + L10n.isolate("0.2.0") + " targets Threads " + L10n.isolate("451.0.0.40.70") + ".",
                 ReleaseCheck.statusLine());
-        assertEquals("You have the newest HushThreads release.", ReleaseCheck.checkNowSummary());
+        assertEquals("You have the newest Threads+ release.", ReleaseCheck.checkNowSummary());
         ReleaseCheck.threadsForTests = "451.0.0.40.70";
         assertNull(ReleaseCheck.statusLine());
         assertEquals(1, github.asked.size());
@@ -150,7 +150,7 @@ public class ReleaseCheckTest {
         assertEquals("0.1.8", Stored.NEWEST.get());
         assertEquals("the notes' first target sentence, its newest version", "449.0.0.54.82", Stored.TARGET.get());
         assertNull(ReleaseCheck.statusLine());
-        assertEquals("You have the newest HushThreads release.", ReleaseCheck.checkNowSummary());
+        assertEquals("You have the newest Threads+ release.", ReleaseCheck.checkNowSummary());
     }
 
     @Test
@@ -160,7 +160,7 @@ public class ReleaseCheckTest {
 
         assertEquals("0.1.7", Stored.NEWEST.get());
         assertNull("a build newer than the latest release, as a test build is", ReleaseCheck.statusLine());
-        assertEquals("You have the newest HushThreads release.", ReleaseCheck.checkNowSummary());
+        assertEquals("You have the newest Threads+ release.", ReleaseCheck.checkNowSummary());
     }
 
     @Test
@@ -169,7 +169,7 @@ public class ReleaseCheckTest {
         github.then(Reply.release("v0.1.8", NOTES_0_1_8));
         ReleaseCheck.run(NOW);
 
-        assertEquals("HushThreads " + L10n.isolate("0.1.8") + " targets Threads " + L10n.isolate("449.0.0.54.82") + ".",
+        assertEquals("Threads+ " + L10n.isolate("0.1.8") + " targets Threads " + L10n.isolate("449.0.0.54.82") + ".",
                 ReleaseCheck.statusLine());
         // Notes that name no Threads build say nothing about one.
         ReleaseCheckForTests.forget();
@@ -190,7 +190,7 @@ public class ReleaseCheckTest {
         github.then(Reply.release("v0.2.0", null));
         ReleaseCheck.run(NOW);
 
-        assertEquals("The newest HushThreads release is " + L10n.isolate("0.2.0") + ".", ReleaseCheck.checkNowSummary());
+        assertEquals("The newest Threads+ release is " + L10n.isolate("0.2.0") + ".", ReleaseCheck.checkNowSummary());
         assertNull("no newer release it can be sure of", ReleaseCheck.statusLine());
     }
 
@@ -225,7 +225,7 @@ public class ReleaseCheckTest {
         ReleaseCheck.run(NOW + DAY);
         assertEquals("UNREADABLE", Stored.RESULT.get());
         assertEquals("what the last good answer found stays", "0.2.0", Stored.NEWEST.get());
-        assertEquals("GitHub sent back something HushThreads couldn't read. Try again later.", ReleaseCheck.checkNowSummary());
+        assertEquals("GitHub sent back something Threads+ couldn't read. Try again later.", ReleaseCheck.checkNowSummary());
         assertEquals(NEWER, ReleaseCheck.statusLine());
     }
 
@@ -286,7 +286,7 @@ public class ReleaseCheckTest {
         github.then(Reply.release("v0.2.0", null).announcing(ReleaseCheck.MAX_BODY_BYTES + 1L));
         ReleaseCheck.run(NOW);
         assertEquals("TOO_LARGE", Stored.RESULT.get());
-        assertEquals("GitHub sent back something HushThreads couldn't read. Try again later.", ReleaseCheck.checkNowSummary());
+        assertEquals("GitHub sent back something Threads+ couldn't read. Try again later.", ReleaseCheck.checkNowSummary());
     }
 
     @Test
@@ -396,14 +396,14 @@ public class ReleaseCheckTest {
         Map<String, String> expected = new LinkedHashMap<>();
         expected.put("Accept", "application/vnd.github+json");
         expected.put("X-GitHub-Api-Version", "2022-11-28");
-        expected.put("User-Agent", "HushThreads/0.1.8");
+        expected.put("User-Agent", "Threads+/0.1.8");
         assertEquals("nothing but the request itself", expected, github.sent.get(0));
 
         // Only a version's own characters get into the User-Agent.
-        assertEquals("HushThreads", ReleaseCheck.userAgent(""));
-        assertEquals("HushThreads", ReleaseCheck.userAgent(null));
-        assertEquals("HushThreads/0.2.0-dev.1", ReleaseCheck.userAgent("0.2.0-dev.1"));
-        assertEquals("HushThreads/0.1.8Cookieab", ReleaseCheck.userAgent("0.1.8\r\nCookie: a=b"));
+        assertEquals("Threads+", ReleaseCheck.userAgent(""));
+        assertEquals("Threads+", ReleaseCheck.userAgent(null));
+        assertEquals("Threads+/0.2.0-dev.1", ReleaseCheck.userAgent("0.2.0-dev.1"));
+        assertEquals("Threads+/0.1.8Cookieab", ReleaseCheck.userAgent("0.1.8\r\nCookie: a=b"));
     }
 
     @Test
@@ -629,7 +629,7 @@ public class ReleaseCheckTest {
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             Preference card = rows(open(controller)).get(0);
-            assertEquals("HushThreads is paused", String.valueOf(card.getTitle()));
+            assertEquals("Threads+ is paused", String.valueOf(card.getTitle()));
             assertTrue(String.valueOf(card.getSummary()).endsWith("\n" + NEWER));
         }
         assertEquals(1, github.asked.size());
@@ -669,7 +669,7 @@ public class ReleaseCheckTest {
             checkNow.getOnPreferenceClickListener().onPreferenceClick(checkNow);
             ReleaseCheckForTests.settle();
             assertEquals(Result.HTTP_ERROR.name(), Stored.RESULT.get());
-            assertEquals("GitHub sent back something HushThreads couldn't read. Try again later.", String.valueOf(checkNow.getSummary()));
+            assertEquals("GitHub sent back something Threads+ couldn't read. Try again later.", String.valueOf(checkNow.getSummary()));
             assertTrue(checkNow.isEnabled());
             assertFalse(ReleaseCheck.isRunning());
 
@@ -773,7 +773,7 @@ public class ReleaseCheckTest {
     @Test
     public void targetsAreReadTheWaysReleaseNotesSayThem() {
         // The bundle index's description, the GitHub release's notes and the changelog.
-        assertEquals("449.0.0.54.82", ReleaseCheck.targetIn("HushThreads v0.1.8 targets Threads 449.0.0.54.82 "
+        assertEquals("449.0.0.54.82", ReleaseCheck.targetIn("Threads+ v0.1.8 targets Threads 449.0.0.54.82 "
                 + "(com.instagram.barcelona), and 447.0.0.50.72 still works.\n\nHide ads now covers the Following feed."));
         assertEquals("449.0.0.54.82", ReleaseCheck.targetIn(NOTES_0_1_8));
         assertEquals("449.0.0.54.82", ReleaseCheck.targetIn("* **Threads:** The 6 patches target Threads "

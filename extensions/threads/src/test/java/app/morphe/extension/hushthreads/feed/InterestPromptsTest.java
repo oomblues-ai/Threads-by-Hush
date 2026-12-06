@@ -63,7 +63,7 @@ public class InterestPromptsTest {
         assertTrue(InterestPrompts.show());
         assertTrue(Settings.HIDE_INTEREST_PROMPTS.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(InterestPrompts.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(InterestPrompts.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

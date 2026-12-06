@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Copyright 2026 Hushfeed contributors
@@ -53,7 +53,7 @@ class SourceNoticeTest {
         assertEquals(
             "these patch sources ship with no word of where they came from. A file derived from " +
                 "another project needs a Forked from: URL, and one written here needs the " +
-                "HushThreads notice. If you are moving a file, its old notice moves with it: $bare",
+                "Threads+ notice. If you are moving a file, its old notice moves with it: $bare",
             emptyList<String>(),
             bare,
         )

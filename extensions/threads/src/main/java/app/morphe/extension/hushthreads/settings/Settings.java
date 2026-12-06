@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -22,7 +22,7 @@ import app.morphe.extension.shared.settings.BooleanSetting;
  * in Morphe Manager's default selection from the start keep their switches on. The ones that joined
  * it later (Block background-return feed refresh, Disable video autoplay, Max image quality, Disable
  * screenshot detection and Pure black dark mode) start off, so a build patched with the defaults acts
- * like Threads until a switch is turned on. While HushThreads is paused, safe mode included
+ * like Threads until a switch is turned on. While Threads+ is paused, safe mode included
  * ({@link app.morphe.extension.shared.settings.HushThreadsPause}), a switch answers off unless
  * {@link app.morphe.extension.shared.settings.Setting#keepWhenPaused} marks it, and the hook behind
  * it takes Threads' own path.
@@ -140,7 +140,7 @@ public class Settings extends BaseSettings {
             new BooleanSetting("hushthreads_pure_black", FALSE, true);
 
     /**
-     * The HushThreads logo is drawn at the top of the feed in place of the Threads logo
+     * The Threads+ logo is drawn at the top of the feed in place of the Threads logo
      * ({@link app.morphe.extension.hushthreads.theme.HeaderLogo}). Threads draws that logo again
      * only when it changes, so a change waits for a restart.
      */
@@ -283,7 +283,7 @@ public class Settings extends BaseSettings {
             new BooleanSetting("hushthreads_exact_post_times", FALSE);
 
     /**
-     * Once a day, when Threads starts, ask api.github.com whether a newer HushThreads release is
+     * Once a day, when Threads starts, ask api.github.com whether a newer Threads+ release is
      * out, and say so on the settings screen ({@link ReleaseCheck}). It's the settings entry's own
      * switch rather than a patch's, so every build has it ({@link PatchFamily#ENTRY_SWITCHES}). Off
      * by default, and a settings file never carries it: a file shouldn't be able to put a phone

@@ -20,7 +20,7 @@ import androidx.annotation.Nullable;
  * back by an internal name the fragment gets when it's added. Threads drops framework fragment
  * state from every activity it rebuilds, so after a font size or theme change, or a low-memory
  * kill, while the picker was up, the settings came back under another name and the picked file
- * went nowhere. This activity is HushThreads' own and keeps nothing in fragments: if Android ends
+ * went nowhere. This activity is Threads+' own and keeps nothing in fragments: if Android ends
  * it, Android brings it back to take the answer, and the page takes the file the next time it's on
  * screen.
  *

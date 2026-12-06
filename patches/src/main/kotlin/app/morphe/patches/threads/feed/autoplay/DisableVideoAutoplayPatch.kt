@@ -106,7 +106,7 @@ internal val VIDEO_CALLERS = listOf(POST_SINGLE_MEDIA, POST_CAROUSEL, INLINE_IG_
 val disableVideoAutoplayPatch = bytecodePatch(
     name = PATCH,
     description = "Videos in your feed wait for a tap instead of playing as you scroll. Good for a calmer feed and " +
-        "less data use. Starts off. Turn it on in HushThreads settings > Feed.",
+        "less data use. Starts off. Turn it on in Threads+ settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

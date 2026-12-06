@@ -78,7 +78,7 @@ public class CreateGroupButtonTest {
         assertTrue(CreateGroupButton.show(true));
         assertTrue(Settings.HIDE_CREATE_GROUP_BUTTON.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(CreateGroupButton.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(CreateGroupButton.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

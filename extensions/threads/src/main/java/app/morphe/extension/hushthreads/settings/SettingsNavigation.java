@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40e (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -53,7 +53,7 @@ import app.morphe.extension.shared.settings.preference.ReopenSettingsAfterRestar
 /**
  * A view of the complete preference model. The main page shows the categories as rows on cards in
  * groups, or as a grid of tiles, then Report a problem, the long list and the grid on one small
- * card, Export and Import, what to do if your account gets suspended and Support HushThreads. A
+ * card, Export and Import, what to do if your account gets suspended and Support Threads+. A
  * tap on a category opens its page, with chips for the other categories under the search.
  * Filtering never removes preferences from their screen, so imports, dependencies, persistence and
  * restart notices still reach every page.
@@ -107,7 +107,7 @@ final class SettingsNavigation extends BaseAdapter {
     private final List<Preference> suspendedSteps = new ArrayList<>();
     private final Preference suspendedHelp;
     private boolean suspendedOpen;
-    /** The last row of the main page: HushThreads' Ko-fi page, in a browser. */
+    /** The last row of the main page: Threads+' Ko-fi page, in a browser. */
     private final Preference supportProject;
     private final HushThreadsPreferenceFragment.Row reset;
     /** The build this is, in small type under everything else. */
@@ -242,7 +242,7 @@ final class SettingsNavigation extends BaseAdapter {
             HushThreadsPreferenceFragment.openSuspendedHelp(row.getContext());
             return true;
         });
-        supportProject = link(context, L10n.t("Support HushThreads"), null, SettingsIcons.HEART, CategoryTiles.PINK);
+        supportProject = link(context, L10n.t("Support Threads+"), null, SettingsIcons.HEART, CategoryTiles.PINK);
         supportProject.setKey(HushThreadsPreferenceFragment.SUPPORT);
         supportProject.setOnPreferenceClickListener(row -> { HushThreadsPreferenceFragment.openSupport(row.getContext()); return true; });
         reset = new HushThreadsPreferenceFragment.Row(context);
@@ -402,7 +402,7 @@ final class SettingsNavigation extends BaseAdapter {
 
     private void showPage() {
         Section open = section(route);
-        host.showPage(open == null ? "HushThreads" : open.category.getTitle(), open == null, query);
+        host.showPage(open == null ? "Threads+" : open.category.getTitle(), open == null, query);
         host.showViewToggle(listMode);
     }
 
@@ -780,7 +780,7 @@ final class SettingsNavigation extends BaseAdapter {
             // Under the page's name, as the main page's card would say it.
             addPageStatus(1);
         } else {
-            // The card says why HushThreads is paused, or that a pause waits for a restart, and
+            // The card says why Threads+ is paused, or that a pause waits for a restart, and
             // shows a newer release the release check found. Otherwise the header says it all.
             if (HushThreadsPause.isPaused() || HushThreadsPause.pausesNextStart(screen.getContext())
                     || ReleaseCheck.statusLine() != null) visible.add(screen.getPreference(0));
@@ -893,7 +893,7 @@ final class SettingsNavigation extends BaseAdapter {
     }
 
     /**
-     * Puts a short line at [at] in search results or a category page while HushThreads is paused
+     * Puts a short line at [at] in search results or a category page while Threads+ is paused
      * or a pause or its end waits for a restart, when they show a switch Pause reaches. On a paused
      * start the switches keep showing what was saved, which read as active without it. Nothing here
      * changes a saved choice.
@@ -904,13 +904,13 @@ final class SettingsNavigation extends BaseAdapter {
         boolean nextPaused = HushThreadsPause.pausesNextStart(context);
         pageAction = (paused || nextPaused) && showsPausable();
         if (!pageAction) return;
-        pageStatus.setTitle(paused ? L10n.t("HushThreads is paused") : L10n.t("HushThreads is on"));
+        pageStatus.setTitle(paused ? L10n.t("Threads+ is paused") : L10n.t("Threads+ is on"));
         // Worded like the Pause switch: Debug logging and what was set when patching stay in.
         pageStatus.setSummary(paused == nextPaused
                 ? L10n.t("Until you resume, every switch but Debug logging acts as if it were off. "
                 + "Changes made when you patched stay in.")
-                : paused ? L10n.t("HushThreads turns back on when Threads restarts.")
-                : L10n.t("HushThreads pauses when Threads restarts."));
+                : paused ? L10n.t("Threads+ turns back on when Threads restarts.")
+                : L10n.t("Threads+ pauses when Threads restarts."));
         pageStatus.setIcon(SettingsIcons.icon(context, paused ? SettingsIcons.PAUSE : SettingsIcons.PATCHED,
                 paused ? palette().summary : palette().heading));
         visible.add(at, pageStatus);

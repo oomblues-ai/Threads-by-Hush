@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -62,7 +62,7 @@ public class SectionJumpTest {
         HushThreadsPreferenceFragment page = page(dialog);
         ListView list = laidOut(dialog);
 
-        // HushThreads is on, so no status card: the groups lead, each name over its categories.
+        // Threads+ is on, so no status card: the groups lead, each name over its categories.
         List<String> rows = new ArrayList<>();
         for (int i = 0; i < list.getCount(); i++) {
             Preference row = (Preference) list.getItemAtPosition(i);

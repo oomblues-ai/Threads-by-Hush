@@ -16,7 +16,7 @@ import android.content.pm.ApplicationInfo;
  * build, and SoLoader falls back to that folder once it isn't asked for the direct read.
  *
  * <p>This runs on SoLoader's own thread, before the extension has a context and before any
- * HushThreads setting can be read, so it reads no switch, logs nothing and Pause doesn't change it.
+ * Threads+ setting can be read, so it reads no switch, logs nothing and Pause doesn't change it.
  */
 public final class NativeLibraries {
     /** SoLoader's flag for loading libraries straight out of the APK. */

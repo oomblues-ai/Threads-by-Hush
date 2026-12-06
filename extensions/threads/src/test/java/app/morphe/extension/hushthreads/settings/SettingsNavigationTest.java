@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40e (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -103,7 +103,7 @@ public class SettingsNavigationTest {
     /**
      * The main page with nothing paused or waiting: five group names over the eleven categories,
      * then Report a problem, Show all settings as a list, Show categories as a grid, Export and
-     * Import, If your account gets suspended, Support HushThreads and the build line.
+     * Import, If your account gets suspended, Support Threads+ and the build line.
      */
     private static final int HOME_ROWS = 24;
 
@@ -124,7 +124,7 @@ public class SettingsNavigationTest {
         int total = page.getPreferenceScreen().getRootAdapter().getCount();
         Map<String, Object> before = savedValues();
         assertFalse(titles().contains("More settings"));
-        assertFalse("the card shows with nothing to say", titles().contains("HushThreads is on"));
+        assertFalse("the card shows with nothing to say", titles().contains("Threads+ is on"));
         for (Preference section : page.sections()) {
             // Links keep their route ids when a section's title is translated.
             String id = page.navigation.sectionId(section);
@@ -162,7 +162,7 @@ public class SettingsNavigationTest {
     /**
      * The categories sit under five names, each on a coloured 30 dp tile, and the main page's own
      * rows follow: Report a problem orange, the list and grid views grey, Export and Import green,
-     * If your account gets suspended red and Support HushThreads pink, over the build line.
+     * If your account gets suspended red and Support Threads+ pink, over the build line.
      */
     @Test public void theMainPageGroupsItsCategoriesAndEndsWithItsOwnRows() {
         Object[][] expected = {
@@ -214,7 +214,7 @@ public class SettingsNavigationTest {
     }
 
     /**
-     * Support HushThreads is the last row over the build line, a name with no line under it whose
+     * Support Threads+ is the last row over the build line, a name with no line under it whose
      * tap opens the Ko-fi page in a browser of its own. With no browser a tip names the address and
      * Threads keeps running.
      */
@@ -223,7 +223,7 @@ public class SettingsNavigationTest {
         int count = list().getCount();
         Preference row = (Preference) list().getItemAtPosition(count - 2);
         assertEquals(HushThreadsPreferenceFragment.SUPPORT, row.getKey());
-        assertEquals("Support HushThreads", String.valueOf(row.getTitle()));
+        assertEquals("Support Threads+", String.valueOf(row.getTitle()));
         assertNull("the Support row carries a line under its name", row.getSummary());
         assertTrue(list().getAdapter().isEnabled(count - 2));
 
@@ -260,7 +260,7 @@ public class SettingsNavigationTest {
         assertTrue(url, url.startsWith("https://github.com/SysAdminDoc/HushThreads/issues/new?template=bug_report.yml&"));
         assertTrue(url, url.length() <= app.morphe.extension.shared.settings.preference.ReportProblem.MAX_LENGTH);
         String decoded = java.net.URLDecoder.decode(url, "UTF-8");
-        assertTrue(decoded, decoded.contains("&versions=HushThreads "));
+        assertTrue(decoded, decoded.contains("&versions=Threads+ "));
         assertTrue(decoded, decoded.contains(" on Threads "));
         assertTrue(decoded, decoded.contains("&device="));
         assertTrue(decoded, decoded.contains("What happened:"));
@@ -489,14 +489,14 @@ public class SettingsNavigationTest {
         android.widget.Button action = statusAction();
         assertEquals("Pause", action.getText().toString());
         assertTrue(action.getMinimumWidth() <= Math.round(48 * action.getResources().getDisplayMetrics().density));
-        assertFalse(titles().contains("HushThreads is on"));
+        assertFalse(titles().contains("Threads+ is on"));
         action.performClick();
         ShadowLooper.idleMainLooper();
         layout(dialog.getView());
         assertTrue(BaseSettings.PAUSED.savedValue());
         Preference card = (Preference) list().getItemAtPosition(0);
-        assertEquals("HushThreads is on", String.valueOf(card.getTitle()));
-        assertEquals("HushThreads pauses when Threads restarts.", String.valueOf(card.getSummary()));
+        assertEquals("Threads+ is on", String.valueOf(card.getTitle()));
+        assertEquals("Threads+ pauses when Threads restarts.", String.valueOf(card.getSummary()));
         assertEquals(View.VISIBLE, restartBar().getVisibility());
         action = statusAction();
         assertEquals("Undo", action.getText().toString());
@@ -505,7 +505,7 @@ public class SettingsNavigationTest {
         layout(dialog.getView());
         assertFalse(BaseSettings.PAUSED.savedValue());
         assertEquals("Pause", statusAction().getText().toString());
-        assertFalse("the card stayed with nothing to say", titles().contains("HushThreads is on"));
+        assertFalse("the card stayed with nothing to say", titles().contains("Threads+ is on"));
         assertTrue(list().getItemAtPosition(0) instanceof SettingsNavigation.GroupLabel);
         assertEquals(View.GONE, restartBar().getVisibility());
         assertTrue(Settings.HIDE_ADS.savedValue());
@@ -523,7 +523,7 @@ public class SettingsNavigationTest {
             ShadowLooper.idleMainLooper();
         }
         layout(dialog.getView());
-        assertEquals("Couldn't turn HushThreads back on. Try again.", ShadowToast.getTextOfLatestToast());
+        assertEquals("Couldn't turn Threads+ back on. Try again.", ShadowToast.getTextOfLatestToast());
         assertTrue(BaseSettings.PAUSED.savedValue());
         assertTrue(Setting.preferences.preferences.getBoolean(BaseSettings.PAUSED.key, false));
         assertTrue(((SwitchPreference) page.findPreference(BaseSettings.PAUSED.key)).isChecked());
@@ -581,7 +581,7 @@ public class SettingsNavigationTest {
         layout(dialog.getView(), 1200);
         assertTrue(list().getItemAtPosition(0) instanceof SettingsNavigation.Hero);
         Preference line = (Preference) list().getItemAtPosition(1);
-        assertEquals("HushThreads is paused", String.valueOf(line.getTitle()));
+        assertEquals("Threads+ is paused", String.valueOf(line.getTitle()));
         assertEquals(PAUSED_LINE, String.valueOf(line.getSummary()));
         assertEquals("the top bar's Pause showed on a category page", View.GONE, statusAction().getVisibility());
         assertTrue("a saved choice was changed to look paused",
@@ -599,7 +599,7 @@ public class SettingsNavigationTest {
         ShadowLooper.idleMainLooper();
         layout(dialog.getView(), 1200);
         assertFalse(BaseSettings.PAUSED.savedValue());
-        assertEquals("HushThreads turns back on when Threads restarts.",
+        assertEquals("Threads+ turns back on when Threads restarts.",
                 String.valueOf(((Preference) list().getItemAtPosition(1)).getSummary()));
         assertEquals("Resume left the page", "Feed", page.navigation.route());
         assertTrue(anchor == list().getItemAtPosition(list().getFirstVisiblePosition()));
@@ -623,7 +623,7 @@ public class SettingsNavigationTest {
             Object item = list().getItemAtPosition(list().getFirstVisiblePosition() + i);
             Preference row = (Preference) item;
             String title = String.valueOf(row.getTitle());
-            if (!title.equals("HushThreads is paused") && !title.equals("HushThreads is on")) continue;
+            if (!title.equals("Threads+ is paused") && !title.equals("Threads+ is on")) continue;
             android.widget.Button action = firstButton(list().getChildAt(i));
             assertNotNull("no button on the paused line", action);
             return action;
@@ -647,10 +647,10 @@ public class SettingsNavigationTest {
         for (String quiet : new String[]{"About", "Set when you patched"}) {
             page.navigation.navigate(quiet);
             assertEquals(quiet, page.navigation.route());
-            assertFalse(quiet + " has a paused line", titles().contains("HushThreads is paused"));
+            assertFalse(quiet + " has a paused line", titles().contains("Threads+ is paused"));
             assertEquals(quiet, 1 + categoryCount(quiet) + (contains(SettingsNavigation.RESET) ? 1 : 0), list().getCount());
             assertTrue(page.navigation.back());
-            assertEquals(1, java.util.Collections.frequency(titles(), "HushThreads is paused"));
+            assertEquals(1, java.util.Collections.frequency(titles(), "Threads+ is paused"));
             assertEquals(HOME_ROWS + 1, list().getCount());
         }
     }
@@ -669,8 +669,8 @@ public class SettingsNavigationTest {
         tap(BaseSettings.PAUSED.key);
         layout(dialog.getView());
         Preference line = (Preference) list().getItemAtPosition(1);
-        assertEquals("HushThreads is on", String.valueOf(line.getTitle()));
-        assertEquals("HushThreads pauses when Threads restarts.", String.valueOf(line.getSummary()));
+        assertEquals("Threads+ is on", String.valueOf(line.getTitle()));
+        assertEquals("Threads+ pauses when Threads restarts.", String.valueOf(line.getSummary()));
         assertEquals(rows + 1, list().getCount());
         assertEquals(View.VISIBLE, restartBar().getVisibility());
         assertEquals("Tap to apply changes", restartBar().getText().toString());
@@ -898,7 +898,7 @@ public class SettingsNavigationTest {
             if (children > 0) rows += 1 + children;
             assertFalse("a category link in the list view", contains("section_" + page.navigation.sectionId(section)));
         }
-        // Report a problem, If your account gets suspended, Support HushThreads and the build line.
+        // Report a problem, If your account gets suspended, Support Threads+ and the build line.
         assertEquals(rows + 4, list().getCount());
         assertTrue(contains(Settings.HIDE_ADS.key));
         assertTrue(contains(Settings.PURE_BLACK.key));
@@ -1039,7 +1039,7 @@ public class SettingsNavigationTest {
 
     /**
      * At twice the text size the button beside the status text left the name too little room and
-     * "HushThreads" broke inside the word. The top bar stacks them, so the name keeps whole and
+     * "Threads+" broke inside the word. The top bar stacks them, so the name keeps whole and
      * Pause stays in full view.
      */
     @Test @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -1062,7 +1062,7 @@ public class SettingsNavigationTest {
             assertTrue(action.getGlobalVisibleRect(shown));
             assertEquals(action.getHeight(), shown.height());
             assertEquals(action.getWidth(), shown.width());
-            assertFalse(titles().contains("HushThreads is on"));
+            assertFalse(titles().contains("Threads+ is on"));
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f);
         }
@@ -1154,7 +1154,7 @@ public class SettingsNavigationTest {
         assertTrue(contains(SettingsNavigation.SUSPENDED));
         assertTrue(contains(SettingsNavigation.SUSPENDED_HELP));
         assertFalse("search opened it on the main page", page.navigation.suspendedOpen());
-        search.setText("Support HushThreads");
+        search.setText("Support Threads+");
         assertTrue(contains(HushThreadsPreferenceFragment.SUPPORT));
         assertTrue(page.navigation.back());
         assertFalse(contains(SettingsNavigation.SUSPENDED_HELP));
@@ -1409,7 +1409,7 @@ public class SettingsNavigationTest {
         list().setSelection(list().getCount() - 1);
         capture("00-overview-bottom", 1734);
         assertVisible(HushThreadsPreferenceFragment.SUPPORT);
-        assertEquals("Support HushThreads", String.valueOf(((Preference) list().getItemAtPosition(
+        assertEquals("Support Threads+", String.valueOf(((Preference) list().getItemAtPosition(
                 position(HushThreadsPreferenceFragment.SUPPORT))).getTitle()));
         page.navigation.setSuspendedOpen(true);
         list().setSelection(list().getCount() - 1);
@@ -1652,7 +1652,7 @@ public class SettingsNavigationTest {
     }
 
     private void assertMainToolbar() {
-        assertEquals("HushThreads", pageTitle().getText().toString());
+        assertEquals("Threads+", pageTitle().getText().toString());
         assertTrue(pageTitle().isAccessibilityHeading());
         assertEquals(View.VISIBLE, statusAction().getVisibility());
         assertEquals(View.VISIBLE, ((View) findSearch(dialog.getView()).getParent()).getVisibility());
@@ -1766,7 +1766,7 @@ public class SettingsNavigationTest {
         BaseSettings.PAUSED.save(true);
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         recreate();
-        assertEquals("HushThreads is paused", String.valueOf(((Preference) list().getItemAtPosition(0)).getTitle()));
+        assertEquals("Threads+ is paused", String.valueOf(((Preference) list().getItemAtPosition(0)).getTitle()));
         assertEquals(1, position(HushThreadsPreferenceFragment.MISSING_DEFAULTS));
         assertTrue(list().getItemAtPosition(2) instanceof SettingsNavigation.GroupLabel);
         BaseSettings.PAUSED.resetToDefault();

@@ -2,7 +2,7 @@
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
  *
- * Modified for HushThreads (Threads), 2026.
+ * Modified for Threads+ (Threads), 2026.
  */
 package app.morphe.extension.hushthreads.settings;
 
@@ -55,7 +55,7 @@ final class CategoryTiles {
     private CategoryTiles() {
     }
 
-    /** The name over group [group]. "App" rather than HushThreads, which the header already says. */
+    /** The name over group [group]. "App" rather than Threads+, which the header already says. */
     static String groupTitle(int group) {
         switch (group) {
             case PRIVACY: return L10n.t("Privacy");

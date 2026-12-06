@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Forked from MorpheApp/morphe-patches (GPL-3.0), by way of
@@ -54,7 +54,7 @@ public class BaseSettings {
     public static final StringSetting EXPERIMENTAL_APP_CONFIRMED = new StringSetting("morphe_experimental_app_target_confirmed", "", false, false);
 
     /**
-     * Pause HushThreads: from the next start every hook a setting controls takes Threads' own
+     * Pause Threads+: from the next start every hook a setting controls takes Threads' own
      * path, and every saved value stays as it is. Edits made at patch time have no setting to ask
      * and stay in. Left out of backups, so restoring one never pauses a phone by surprise.
      */
@@ -71,14 +71,14 @@ public class BaseSettings {
             new BooleanSetting("hushthreads_risk_notice_dismissed", FALSE, false, false, null, null);
 
     /**
-     * Whether the HushThreads settings shortcut is in the menu Threads' launcher icon shows on a
+     * Whether the Threads+ settings shortcut is in the menu Threads' launcher icon shows on a
      * long press (HushFacebook#146). It's one of the ways back into the settings, so a pause leaves
      * it as it's set, and it stays out of settings files and Reset to defaults.
      */
     public static final BooleanSetting SETTINGS_SHORTCUT =
             new BooleanSetting("hushthreads_settings_shortcut", TRUE, false, false, null, null);
 
-    /** Whether the HushThreads row is in Threads' own settings. Another way in, kept like {@link #SETTINGS_SHORTCUT}. */
+    /** Whether the Threads+ row is in Threads' own settings. Another way in, kept like {@link #SETTINGS_SHORTCUT}. */
     public static final BooleanSetting SETTINGS_ROW =
             new BooleanSetting("hushthreads_settings_row", TRUE, false, false, null, null);
 
@@ -87,7 +87,7 @@ public class BaseSettings {
             new BooleanSetting("hushthreads_settings_logo_press", TRUE, false, false, null, null);
 
     static {
-        // HushThreads's own state and its diagnostics, which keep working while it is paused.
+        // Threads+'s own state and its diagnostics, which keep working while it is paused.
         Setting.keepWhenPaused(DEBUG, DEBUG_LOG_FILTERS, CAPTURE_JAVA_CRASHES, DEBUG_STACKTRACE,
                 DEBUG_TOAST_ON_ERROR, CHECK_ENVIRONMENT_WARNINGS_ISSUED, MORPHE_LANGUAGE, SHOW_MENU_ICONS,
                 FIRST_TIME_APP_LAUNCHED, EXPERIMENTAL_APP_CONFIRMED, PAUSED, SAFE_MODE, RISK_NOTICE_DISMISSED,

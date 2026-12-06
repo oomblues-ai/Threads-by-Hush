@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -28,7 +28,7 @@ import app.morphe.extension.shared.diagnostics.DiagnosticCategory;
  * <p>A download takes seconds and happens away from the screen, so without a word from it a tap
  * looks like it did nothing and the user taps again.
  *
- * <p>The text is HushThreads's own, read from {@link app.morphe.extension.shared.L10n} in the
+ * <p>The text is Threads+'s own, read from {@link app.morphe.extension.shared.L10n} in the
  * phone's language, rather than taken from the app: Meta's apps keep the words for their own menus
  * in a pack they download, not in the resources of the APK, so there is nothing to borrow.
  */

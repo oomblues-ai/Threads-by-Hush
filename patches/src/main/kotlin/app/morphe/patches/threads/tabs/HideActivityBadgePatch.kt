@@ -94,7 +94,7 @@ internal class TabBadges(
 val hideActivityBadgePatch = bytecodePatch(
     name = PATCH,
     description = "Takes the red dot or number off the Activity (heart) tab, so new replies and likes don't show a " +
-        "badge every time you open Threads. Messages keep theirs. Starts off. Turn it on in HushThreads settings > " +
+        "badge every time you open Threads. Messages keep theirs. Starts off. Turn it on in Threads+ settings > " +
         "Appearance.",
 ) {
     category("Interface")

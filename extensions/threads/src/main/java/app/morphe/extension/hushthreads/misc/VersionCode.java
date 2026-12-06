@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at b0a3eca5 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -21,7 +21,7 @@ import app.morphe.extension.shared.diagnostics.HookStatus;
  * reports. The patch sends each of those reads, the ones it can prove ask about Threads' own
  * package, through here, so they see the code Meta built.
  *
- * <p>These reads start in the application's own start, before HushThreads' settings can be read, so
+ * <p>These reads start in the application's own start, before Threads+' settings can be read, so
  * nothing here reads a switch, and Pause doesn't change it: the manifest was changed when you
  * patched. A code other than the raised one passes through as it is.
  */

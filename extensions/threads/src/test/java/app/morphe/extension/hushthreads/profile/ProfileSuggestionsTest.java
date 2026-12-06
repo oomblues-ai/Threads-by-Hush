@@ -93,7 +93,7 @@ public class ProfileSuggestionsTest {
         assertTrue(ProfileSuggestions.showRow());
         assertTrue(Settings.HIDE_SUGGESTED_USERS.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(ProfileSuggestions.LEFT_TO_THREADS + "HushThreads paused 2"));
+        assertTrue(report, report.contains(ProfileSuggestions.LEFT_TO_THREADS + "Threads+ paused 2"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

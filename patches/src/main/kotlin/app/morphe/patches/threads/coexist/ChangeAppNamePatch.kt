@@ -19,7 +19,7 @@ import org.w3c.dom.Element
 internal const val CHANGE_APP_NAME = "Change app name"
 
 /** The name a renamed Threads shows unless you choose another. */
-internal const val DEFAULT_APP_NAME = "HushThreads"
+internal const val DEFAULT_APP_NAME = "Threads+"
 
 /** The longest name allowed: a launcher cuts a long one off under the icon anyway. */
 internal const val APP_NAME_LIMIT = 30

@@ -2,7 +2,7 @@
  * Copyright 2026 HushThreads contributors
  *
  * The cases follow HushGram's CategoryGridTest (https://github.com/SysAdminDoc/HushGram at
- * 28c5df9ec, GPL-3.0), for HushThreads' grid, whose tiles open the category pages.
+ * 28c5df9ec, GPL-3.0), for Threads+' grid, whose tiles open the category pages.
  */
 package app.morphe.extension.hushthreads.settings;
 

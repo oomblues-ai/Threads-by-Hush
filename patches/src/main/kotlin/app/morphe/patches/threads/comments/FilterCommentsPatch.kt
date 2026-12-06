@@ -107,7 +107,7 @@ val filterCommentsPatch = bytecodePatch(
     name = PATCH,
     description = "Leaves out the replies to a post that match words or domains you list, such as the shop link a " +
         "spam reply ends with, before Threads shows them. A second switch under it also hides any reply with a " +
-        "web link. The replies that stay keep their order. Starts off. Turn it on and add your list in HushThreads " +
+        "web link. The replies that stay keep their order. Starts off. Turn it on and add your list in Threads+ " +
         "settings > Comments.",
 ) {
     category("Feed")

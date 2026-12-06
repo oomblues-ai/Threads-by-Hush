@@ -77,7 +77,7 @@ val openLinksExternallyPatch = bytecodePatch(
     name = "Open links in browser",
     description = "Opens links you tap in your regular browser instead of inside Threads, and skips Threads' link " +
         "tracking. Threads, Instagram and other Meta pages still open in Threads. On by default. Turn it " +
-        "off in HushThreads settings > Privacy.",
+        "off in Threads+ settings > Privacy.",
     default = true,
 ) {
     category("Privacy")

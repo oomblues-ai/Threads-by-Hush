@@ -30,7 +30,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
-private const val PATCH = "HushThreads settings"
+private const val PATCH = "Threads+ settings"
 
 internal const val THREADS_LOGO = "$EXTENSION_PACKAGE/settings/ThreadsLogo;"
 internal const val THREADS_LOGO_LONG_PRESS = "$EXTENSION_PACKAGE/settings/ThreadsLogo\$LongPress;"
@@ -85,7 +85,7 @@ internal class LogoSemantics(
 )
 
 /**
- * Lets a long press on the Threads logo at the top of the home feed open the HushThreads screen.
+ * Lets a long press on the Threads logo at the top of the home feed open the Threads+ screen.
  * Threads makes the logo clickable with Compose's clickable(interaction source, indication,
  * modifier, role, label, onClick, enabled), and Compose's combined clickable takes the same plus a
  * long press label, a long press and a double tap. That one call now goes to the extension's

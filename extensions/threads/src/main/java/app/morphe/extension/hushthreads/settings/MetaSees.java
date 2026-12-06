@@ -2,7 +2,7 @@
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
  *
- * Modified for HushThreads (Threads), 2026.
+ * Modified for Threads+ (Threads), 2026.
  */
 package app.morphe.extension.hushthreads.settings;
 

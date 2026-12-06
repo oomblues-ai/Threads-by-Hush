@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at d12e61b4 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -197,7 +197,7 @@ public final class ReturnRefresh {
     /** Why the switch doesn't apply now, or null when it's on. Reads no setting before they're ready. */
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.BLOCK_RETURN_REFRESH.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.BLOCK_RETURN_REFRESH.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 }

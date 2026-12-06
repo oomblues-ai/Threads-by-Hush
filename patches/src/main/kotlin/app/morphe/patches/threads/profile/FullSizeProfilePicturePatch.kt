@@ -90,7 +90,7 @@ internal class FocusedPicture(
 val fullSizeProfilePicturePatch = bytecodePatch(
     name = PATCH,
     description = "Opens a profile picture full size when you tap it on a profile, so you can zoom in and save it, " +
-        "instead of Threads' small circle. Starts off. Turn it on in HushThreads settings > Appearance.",
+        "instead of Threads' small circle. Starts off. Turn it on in Threads+ settings > Appearance.",
 ) {
     category("Interface")
     dependsOn(settingsPatch)

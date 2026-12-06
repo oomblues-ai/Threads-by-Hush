@@ -130,7 +130,7 @@ val spoofSimRegionPatch = bytecodePatch(
     name = PATCH,
     description = "Threads sees a SIM and network from a country you pick, with one of that country's real " +
         "carriers, instead of your own. Meta can still go by your connection and your account. Starts off. " +
-        "Turn it on in HushThreads settings > Privacy.",
+        "Turn it on in Threads+ settings > Privacy.",
 ) {
     category("Privacy")
     dependsOn(settingsPatch)

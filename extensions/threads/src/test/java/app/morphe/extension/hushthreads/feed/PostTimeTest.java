@@ -142,7 +142,7 @@ public class PostTimeTest {
         assertNull(PostTime.exact(context, afternoon(2020)));
         assertTrue(Settings.EXACT_POST_TIMES.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(PostTime.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report, report.contains(PostTime.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         PauseForTests.pause(HushThreadsPause.Reason.CRASH_LOOP);

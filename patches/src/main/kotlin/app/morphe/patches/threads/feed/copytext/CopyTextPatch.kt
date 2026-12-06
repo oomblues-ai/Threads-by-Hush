@@ -117,7 +117,7 @@ internal class SelectionFlag(val method: MutableMethod, val parameter: Int, val 
  * the lambda's own press. PostText takes a boolean that turns on Threads' text selection, which
  * some accounts get on opened posts, and the extension is asked for it first thing.
  *
- * Part of every build, with no name to deselect it by: the settings patch, which every HushThreads
+ * Part of every build, with no name to deselect it by: the settings patch, which every Threads+
  * patch depends on, depends on this one, and its switch is the settings entry's own. It refuses
  * rather than guess, which stops the run, when no lambda reads an override, the lambdas read
  * different ones, a check is reached other than from its read, or PostText's selection check

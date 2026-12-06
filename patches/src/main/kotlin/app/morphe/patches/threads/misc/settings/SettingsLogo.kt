@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40e (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -23,13 +23,13 @@ internal const val SETTINGS_LOGO = "hushthreads_settings_logo"
 internal class SettingsPicture(val png: String, val name: String)
 
 /**
- * HushThreads' logo, 256 px across, so the header's 64 dp frame only ever scales it down, even at
+ * Threads+' logo, 256 px across, so the header's 64 dp frame only ever scales it down, even at
  * 4x screens. It's drawn into the app with the patch, so the header shows it whichever other patches
  * were picked.
  */
 internal val SETTINGS_PICTURES = listOf(SettingsPicture("settings_logo.png", SETTINGS_LOGO))
 
-private fun refuseLogo(why: String): Nothing = throw PatchException("HushThreads settings: $why")
+private fun refuseLogo(why: String): Nothing = throw PatchException("Threads+ settings: $why")
 
 /**
  * The pictures the patch carries, by their path in the decoded res folder. They go in drawable-nodpi,
@@ -55,7 +55,7 @@ internal fun addSettingsPictures(res: File) {
 /** Puts the settings header's logo into Threads' resources. */
 internal val settingsLogoPatch = resourcePatch {
     execute {
-        // Patcher 2.0 decodes only what a patch asks for. HushThreads' names are asked for so one
+        // Patcher 2.0 decodes only what a patch asks for. Threads+' names are asked for so one
         // already in the APK shows up and is refused.
         decode("res/drawable*/hushthreads_settings_*.png")
         addSettingsPictures(get("res"))

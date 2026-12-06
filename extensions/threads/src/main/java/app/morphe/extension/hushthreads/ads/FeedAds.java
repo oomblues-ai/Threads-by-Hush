@@ -88,7 +88,7 @@ public final class FeedAds {
     /**
      * Injected at the start of the feed cache's merge, with the page it was given. Answers the page
      * after its selected rules, or the same list when no rule removes an item, all switches are off,
-     * HushThreads is paused or anything goes wrong. Never throws.
+     * Threads+ is paused or anything goes wrong. Never throws.
      */
     public static List<?> filter(List<?> items) {
         return filter(items, PAGES, "feed page");
@@ -107,7 +107,7 @@ public final class FeedAds {
      * Injected at the start of For You's writes of one feed item into the feed cache: an item it
      * adds, puts after a post or swaps in for one it holds. Answers true when a selected rule takes
      * the item out, and the patch then answers the write's own "done" without writing it. False
-     * when every rule keeps it, all switches are off, HushThreads is paused or anything goes wrong.
+     * when every rule keeps it, all switches are off, Threads+ is paused or anything goes wrong.
      * A resumed write passes no item, and that isn't a check. Never throws.
      */
     public static boolean forYouItem(Object item) {
@@ -192,7 +192,7 @@ public final class FeedAds {
     /**
      * Injected where Threads' fetcher for the ads under an opened post's replies hands them on, with
      * the ads it read. Every item there is an ad, so with Hide ads on this answers an empty list and
-     * the post opens without them. Answers the same list when the switch is off, HushThreads is
+     * the post opens without them. Answers the same list when the switch is off, Threads+ is
      * paused or anything goes wrong. Never throws.
      */
     public static List<?> permalinkAds(List<?> ads) {
@@ -215,7 +215,7 @@ public final class FeedAds {
      * Injected in For You's insert of one item into a page the cache already holds, the way Threads
      * places an ad it got apart from a page fetch. Answers true for an ad with Hide ads on, and the
      * insert then goes the way it goes when there's no page, so nothing goes in. False when
-     * the switch is off, HushThreads is paused, the item isn't an ad or anything goes wrong. Never
+     * the switch is off, Threads+ is paused, the item isn't an ad or anything goes wrong. Never
      * throws.
      */
     public static boolean insertedAd(Object item) {

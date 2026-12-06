@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -97,7 +97,7 @@ public class SettingsDialogTest {
         Map<String, String> german = SettingsL10nTest.TranslationsForTests.of("de");
         View failure = attachFailure(dialog);
         TextView title = failure.findViewById(android.R.id.title);
-        assertEquals(german.get("HushThreads settings couldn't open"), String.valueOf(title.getText()));
+        assertEquals(german.get("Threads+ settings couldn't open"), String.valueOf(title.getText()));
         for (String[] action : new String[][]{{SettingsDialog.ATTACH_RETRY, "Retry"}, {SettingsDialog.ATTACH_BACK, "Back"}}) {
             TextView row = failure.findViewWithTag(action[0]);
             assertNotNull(action[1] + " is missing", row);

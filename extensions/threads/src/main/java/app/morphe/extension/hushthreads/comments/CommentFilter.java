@@ -47,7 +47,7 @@ public final class CommentFilter {
     /**
      * Injected where Threads hands the reply list it parsed from a post's answer. Answers the list
      * without the replies a listed pattern matches, or that carry a link while links are hidden, or
-     * the same list when none does, Filter comments is off, HushThreads is paused or anything goes
+     * the same list when none does, Filter comments is off, Threads+ is paused or anything goes
      * wrong. Never throws.
      */
     public static List<?> filter(List<?> replies) {

@@ -18,12 +18,12 @@ import app.morphe.extension.shared.diagnostics.HookStatus;
 import app.morphe.extension.shared.settings.Setting;
 
 /**
- * The HushThreads logo in place of the Threads logo at the top of the feed (#26).
+ * The Threads+ logo in place of the Threads logo at the top of the feed (#26).
  *
  * <p>Threads draws that logo, which is also its refresh spinner, in a Compose canvas: a lambda
  * handed the canvas's draw scope each time it draws. The patch asks {@link #draw} first thing in
  * that lambda, and in the one that draws Threads' wordmark where a build shows it instead. While
- * the switch is on, this class draws HushThreads' logo, the one the settings screen shows,
+ * the switch is on, this class draws Threads+' logo, the one the settings screen shows,
  * centered in the canvas at the largest size that fits, and the lambda returns before Threads
  * draws its own. The logo doesn't spin while the feed refreshes.
  *
@@ -33,7 +33,7 @@ import app.morphe.extension.shared.settings.Setting;
  */
 public final class HeaderLogo {
     /** Count label for a logo drawn. */
-    static final String DRAWN = "drew the HushThreads logo";
+    static final String DRAWN = "drew the Threads+ logo";
     /** Prefix for a refusal's count label; one label per fixed reason from offBecause(). */
     static final String LEFT_TO_THREADS = "left the logo to Threads: ";
     /** The drawable the settings patch writes into res/drawable-nodpi, as the settings header names it. */
@@ -70,7 +70,7 @@ public final class HeaderLogo {
 
     /**
      * First thing in the lambda that draws Threads' logo, handed its draw scope. True when this
-     * drew HushThreads' logo instead, so the lambda returns. Never throws.
+     * drew Threads+' logo instead, so the lambda returns. Never throws.
      */
     public static boolean draw(Object scope) {
         try {
@@ -107,7 +107,7 @@ public final class HeaderLogo {
     @Nullable
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.HEADER_LOGO.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.HEADER_LOGO.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 

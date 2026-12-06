@@ -33,7 +33,7 @@ import app.morphe.extension.shared.diagnostics.HookStatus;
  * its own saves the post it shows in its body: a linked Instagram post, or an attached, reposted
  * or quoted one.
  *
- * <p>Every entry point fails closed: until the settings are ready, while HushThreads is paused,
+ * <p>Every entry point fails closed: until the settings are ready, while Threads+ is paused,
  * with the switch off, or when something throws, the menu has no row and a tap saves nothing.
  */
 public final class PostSave {
@@ -361,7 +361,7 @@ public final class PostSave {
         return value == null ? 0 : value;
     }
 
-    /** Whether the switch is on: false before the settings are ready and while HushThreads is paused. */
+    /** Whether the switch is on: false before the settings are ready and while Threads+ is paused. */
     private static boolean on() {
         try {
             return Utils.settingsReady() && Settings.SAVE_MEDIA.get();

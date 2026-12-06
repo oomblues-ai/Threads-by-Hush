@@ -74,7 +74,7 @@ val hideCreateGroupButtonPatch = bytecodePatch(
     name = PATCH,
     description = "Takes the Create group button off the share sheet, so picking two people or more only " +
         "offers Send separately. You can still start a group from your messages. Starts off. Turn it on in " +
-        "HushThreads settings > Appearance.",
+        "Threads+ settings > Appearance.",
 ) {
     category("Interface")
     dependsOn(settingsPatch)

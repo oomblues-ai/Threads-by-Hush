@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Forked from MorpheApp/morphe-patches (GPL-3.0), by way of
@@ -78,7 +78,7 @@ public class BooleanSetting extends Setting<Boolean> {
         preferences.saveBoolean(key, value);
     }
 
-    /** A switch answers off while HushThreads is paused: every one of them changes Threads when on. */
+    /** A switch answers off while Threads+ is paused: every one of them changes Threads when on. */
     @NonNull
     @Override
     protected Boolean pausedValue() {

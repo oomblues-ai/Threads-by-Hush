@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -585,7 +585,7 @@ public class DashJoinTest {
     }
 
     /**
-     * HushThreads's settings cancel a save the way its notification does: SaveControl.cancel on a
+     * Threads+'s settings cancel a save the way its notification does: SaveControl.cancel on a
      * save they list, here while it's listed as joining. The join stops at its next sample.
      */
     @Test

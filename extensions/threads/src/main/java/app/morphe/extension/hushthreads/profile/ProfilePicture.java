@@ -182,7 +182,7 @@ public final class ProfilePicture {
     private static String offBecause() {
         if (handBack) return "Threads' callback failed earlier";
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.FULL_SIZE_PROFILE_PICTURES.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.FULL_SIZE_PROFILE_PICTURES.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 }

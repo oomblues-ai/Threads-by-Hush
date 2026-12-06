@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -40,9 +40,9 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * Threads' shortcut calls go through SettingsEntry, which puts the HushThreads shortcut back in
+ * Threads' shortcut calls go through SettingsEntry, which puts the Threads+ shortcut back in
  * front after each one. Threads pushes its own at rank 0, the newest push goes first, and the
- * HushThreads shortcut would end up last, where a launcher showing a few cuts it off.
+ * Threads+ shortcut would end up last, where a launcher showing a few cuts it off.
  */
 class ShortcutCallsTest {
     private fun call(name: String): ImmutableMethodReference {

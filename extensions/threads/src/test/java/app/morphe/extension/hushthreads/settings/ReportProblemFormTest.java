@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushPinterest at 44fb9338 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushPinterest contributors
  * https://github.com/SysAdminDoc/HushPinterest

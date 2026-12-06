@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -181,7 +181,7 @@ final class SaveSettingsRows {
 
     /**
      * "Videos are named TH_VID_{date}. Photos are always named TH_IMG_ followed by the date and
-     * time." for [template]. The photo prefix is HushThreads', not Threads', so it isn't called
+     * time." for [template]. The photo prefix is Threads+', not Threads', so it isn't called
      * Threads' own naming.
      */
     static String fileNameSummary(String template) {

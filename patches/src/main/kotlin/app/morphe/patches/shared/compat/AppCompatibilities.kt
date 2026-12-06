@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Forked from:
  * https://github.com/RookieEnough/De-Vanced/blob/9ac979883a6b6eeab5cefb4fc5d955073f2f2bc2/patches/src/main/kotlin/app/morphe/patches/shared/compat/AppCompatibilities.kt
@@ -12,7 +12,7 @@
  *
  * Modified for Hushfacebook (Facebook), 2026. The Facebook target followed
  * https://github.com/andrewliang25/morphe-patches/blob/5db2e57e133aede5297c48b419168cf30fd89953/patches/src/main/kotlin/app/andrewliang/patches/shared/Constants.kt
- * (GPL-3.0, Andrew Liang). HushThreads replaced it with the Threads target.
+ * (GPL-3.0, Andrew Liang). Threads+ replaced it with the Threads target.
  *
  * Central Morphe `Compatibility` metadata so Morphe Manager shows human-readable app names.
  */
@@ -81,7 +81,7 @@ internal object AppCompatibilities {
     )
 
     /**
-     * The floor HushThreads asks for, Android 9, the extension's own minSdk. Threads' arm64-v8a
+     * The floor Threads+ asks for, Android 9, the extension's own minSdk. Threads' arm64-v8a
      * and x86_64 builds of 457 ask the same, and its armeabi-v7a and x86 builds go down to 8.0.
      */
     const val THREADS_TARGET_MIN_SDK = 28

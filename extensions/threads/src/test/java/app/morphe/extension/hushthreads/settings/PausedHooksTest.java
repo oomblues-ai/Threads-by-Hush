@@ -71,7 +71,7 @@ import app.morphe.extension.shared.settings.PauseForTests;
  * What Pause and safe mode promise: every hook a switch runs takes Threads' own path, and every
  * saved value stays as it is.
  *
- * <p>Each probe is one hook with its switch on. It must change what Threads does while HushThreads
+ * <p>Each probe is one hook with its switch on. It must change what Threads does while Threads+
  * runs, which is the control, and leave it alone while paused. A family that gains a switch
  * without a probe here fails the first test.
  */
@@ -193,7 +193,7 @@ public class PausedHooksTest {
         // Threads' dark gray background comes back black.
         probes.put(PatchFamily.PURE_BLACK, Collections.singletonList(
                 () -> PureBlack.color(0xff101010L << 32) == 0xff00000000000000L));
-        // The HushThreads logo is drawn over Threads' own at the top of the feed.
+        // The Threads+ logo is drawn over Threads' own at the top of the feed.
         probes.put(PatchFamily.HEADER_LOGO, Collections.singletonList(HeaderLogoForTests::drawsOver));
         // A kept font takes the place of Threads' own text font.
         probes.put(PatchFamily.CUSTOM_FONT, Collections.singletonList(CustomFontForTests::swaps));
@@ -320,7 +320,7 @@ public class PausedHooksTest {
     }
 
     /**
-     * Threads can call a hook before its application's onCreate hands HushThreads the context,
+     * Threads can call a hook before its application's onCreate hands Threads+ the context,
      * from a thread it starts early, and again while setContext is still deciding whether this
      * start runs paused. Until both are done, every hook takes Threads' own path whatever is
      * saved (see Utils.settingsReady). This JVM's Setting class loaded with a context, so a hook

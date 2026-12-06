@@ -84,7 +84,7 @@ public class PostButtonsTest {
         for (BooleanSupplier show : SHOWS) assertTrue(show.getAsBoolean());
         for (BooleanSetting setting : SWITCHES) assertTrue(setting.key, setting.savedValue());
         String report = String.join("\n", HookStatus.report());
-        assertTrue(report, report.contains(PostButtons.LEFT_TO_THREADS + "HushThreads paused 5"));
+        assertTrue(report, report.contains(PostButtons.LEFT_TO_THREADS + "Threads+ paused 5"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -111,7 +111,7 @@ public class PatchFamilyTest {
                 StandardCharsets.UTF_8)).getJSONArray("patches");
         Set<String> listed = new TreeSet<>();
         for (int i = 0; i < patches.length(); i++) listed.add(patches.getJSONObject(i).getString("name"));
-        assertTrue("the settings entry left the patch list", listed.remove("HushThreads settings"));
+        assertTrue("the settings entry left the patch list", listed.remove("Threads+ settings"));
 
         Set<String> families = new TreeSet<>();
         for (PatchFamily family : PatchFamily.values()) families.add(family.patchName);
@@ -132,7 +132,7 @@ public class PatchFamilyTest {
             JSONObject patch = patches.getJSONObject(i);
             if (patch.getBoolean("use")) selected.add(patch.getString("name"));
         }
-        assertTrue("the settings entry left the default selection", selected.remove("HushThreads settings"));
+        assertTrue("the settings entry left the default selection", selected.remove("Threads+ settings"));
 
         Set<String> listed = new TreeSet<>();
         for (PatchFamily family : PatchFamily.DEFAULT_SELECTION) listed.add(family.patchName);
@@ -147,7 +147,7 @@ public class PatchFamilyTest {
     /**
      * The patches that joined the default selection from the opt-in list start with every switch
      * off, so a build patched with the defaults acts as Threads does until a switch is turned on.
-     * Spoof SIM region, HushThreads header logo and Custom font were never opt-in, and start off for the same
+     * Spoof SIM region, Threads+ header logo and Custom font were never opt-in, and start off for the same
      * reason.
      */
     @Test
@@ -257,11 +257,11 @@ public class PatchFamilyTest {
                 "Sanitize sharing links: disabled by its switch (hushthreads_sanitize_sharing_links=off)",
                 "Remove the advertising ID: no switch, stays in while paused: the removed advertising ID permission",
                 "not in this build: Hide suggested users, Hide interest prompts, Block background-return feed refresh, Disable video autoplay, Max image quality, Disable swipe to Search, Open links in browser, "
-                        + "Disable analytics, Disable screenshot detection, Spoof SIM region, Save photos and videos, Pure black dark mode, HushThreads header logo, Custom font, Hide the Instagram button, Hide the Create group button, Hide the Activity badge, Floating tab bar, Hide ghost post bubbles, Hide post buttons, Full size profile pictures, Show exact post times, Filter comments, Restore screens on re-signed builds, Change version code, Remove share targets, Trust user-added certificates, "
+                        + "Disable analytics, Disable screenshot detection, Spoof SIM region, Save photos and videos, Pure black dark mode, Threads+ header logo, Custom font, Hide the Instagram button, Hide the Create group button, Hide the Activity badge, Floating tab bar, Hide ghost post bubbles, Hide post buttons, Full size profile pictures, Show exact post times, Filter comments, Restore screens on re-signed builds, Change version code, Remove share targets, Trust user-added certificates, "
                         + "Change package name, Change app name, Custom launcher icon",
                 "left out of Manager's default selection: Hide suggested users, Hide interest prompts, Block background-return feed refresh, "
                         + "Disable video autoplay, Max image quality, Disable swipe to Search, Open links in browser, Disable analytics, Disable "
-                        + "screenshot detection, Spoof SIM region, Save photos and videos, Pure black dark mode, HushThreads header logo, Custom font, Hide the Instagram button, "
+                        + "screenshot detection, Spoof SIM region, Save photos and videos, Pure black dark mode, Threads+ header logo, Custom font, Hide the Instagram button, "
                         + "Hide the Create group button, Hide the Activity badge, Floating tab bar, Hide ghost post bubbles, Hide post buttons, Full size profile pictures, Show exact post times, Filter comments, Restore screens on re-signed builds"),
                 running);
         assertEquals("Restore screens on re-signed builds: no switch, stays in while paused: the re-signed build fix",

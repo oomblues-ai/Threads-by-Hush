@@ -115,7 +115,7 @@ public final class PostTime {
     @Nullable
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.EXACT_POST_TIMES.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.EXACT_POST_TIMES.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 

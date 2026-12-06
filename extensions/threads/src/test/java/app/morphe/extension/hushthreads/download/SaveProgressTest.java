@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/HushGram at 539b646 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 HushGram contributors
  * https://github.com/SysAdminDoc/HushGram
@@ -510,14 +510,14 @@ public class SaveProgressTest {
      */
     @Test
     public void aSaveWithNoNotificationSaysWhereToCancelIt() throws Exception {
-        String elsewhere = "Saving... To cancel, open Downloads in HushThreads settings.";
+        String elsewhere = "Saving... To cancel, open Downloads in Threads+ settings.";
         assertEquals("Saving...", startMessage());
 
         Shadows.shadowOf(notifications()).setNotificationsEnabled(false);
         assertEquals(elsewhere, startMessage());
 
         Shadows.shadowOf(notifications()).setNotificationsEnabled(true);
-        notifications().createNotificationChannel(new NotificationChannel(SaveControl.CHANNEL, "HushThreads saves",
+        notifications().createNotificationChannel(new NotificationChannel(SaveControl.CHANNEL, "Threads+ saves",
                 NotificationManager.IMPORTANCE_NONE));
         assertEquals(elsewhere, startMessage());
     }

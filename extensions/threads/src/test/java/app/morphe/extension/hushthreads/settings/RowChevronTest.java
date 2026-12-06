@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -120,7 +120,7 @@ public class RowChevronTest {
     }
 
     /**
-     * Three rows act the moment they're tapped: the paused card turns HushThreads back on for the
+     * Three rows act the moment they're tapped: the paused card turns Threads+ back on for the
      * next start, Clear diagnostic data clears it, and Check now asks GitHub and says how that went
      * in its own summary. A chevron there would promise something opens.
      */

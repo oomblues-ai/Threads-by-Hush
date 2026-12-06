@@ -51,7 +51,7 @@ internal const val SEE_MORE_SEE_LESS_ROW = "com.instagram.barcelona.feed.post.ui
 val hideInterestPromptsPatch = bytecodePatch(
     name = PATCH,
     description = "Takes away the \"Interested in this post?\" card under posts, and \"Is this relevant to your " +
-        "search?\" in search. Nothing is answered for you. On by default. Turn it off in HushThreads settings > Feed.",
+        "search?\" in search. Nothing is answered for you. On by default. Turn it off in Threads+ settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch)

@@ -82,7 +82,7 @@ public final class VideoAutoplay {
     /** Why the switch doesn't apply now, or null when it's on. Reads no setting before they're ready. */
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.DISABLE_VIDEO_AUTOPLAY.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.DISABLE_VIDEO_AUTOPLAY.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 }

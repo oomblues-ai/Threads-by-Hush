@@ -30,7 +30,7 @@ import org.junit.Test
  * Safe mode has to act before Threads' own crash-loop remedy (Facebook's CatchMeIfYouCan). At each
  * start that remedy counts the crashes of the last four hours that came soon after a process
  * start, and at its second level it deletes Threads' data folder: the account is signed out and
- * the HushThreads settings are gone. HushThreads pauses after CRASHES_TO_SAFE_MODE young crashes in
+ * the Threads+ settings are gone. Threads+ pauses after CRASHES_TO_SAFE_MODE young crashes in
  * a row, so that count has to stay below the wipe level on every declared build, and its own
  * window has to cover the remedy's, or a crash the remedy counts could slip past safe mode.
  *

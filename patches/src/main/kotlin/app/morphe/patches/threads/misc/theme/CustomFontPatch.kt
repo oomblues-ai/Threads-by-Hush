@@ -83,7 +83,7 @@ internal class FontLoad(val call: Int, val result: Int, val name: Int, val hook:
 val customFontPatch = bytecodePatch(
     name = CUSTOM_FONT_PATCH,
     description = "Shows Threads' text in a font file you pick, a .ttf or .otf. Icons keep their own font. " +
-        "Starts off. Turn it on and pick the file in HushThreads settings > Appearance, then restart Threads.",
+        "Starts off. Turn it on and pick the file in Threads+ settings > Appearance, then restart Threads.",
 ) {
     category("Interface")
     dependsOn(settingsPatch)

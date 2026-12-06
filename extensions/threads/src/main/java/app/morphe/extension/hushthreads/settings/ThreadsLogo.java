@@ -7,10 +7,10 @@ package app.morphe.extension.hushthreads.settings;
 import app.morphe.extension.shared.L10n;
 
 /**
- * A long press on the Threads logo at the top of the home feed opens the HushThreads screen.
+ * A long press on the Threads logo at the top of the home feed opens the Threads+ screen.
  * Threads makes its logo clickable with Compose's clickable, and the settings patch sends that one
  * call here instead, to Compose's combined clickable with the same arguments: Threads' own tap stays
- * the tap, and {@link #LONG_PRESS} becomes the long press. Nothing here asks whether HushThreads is
+ * the tap, and {@link #LONG_PRESS} becomes the long press. Nothing here asks whether Threads+ is
  * paused, since its screen is where it's resumed.
  *
  * <p>The logo doubles as Threads' refresh spinner, so TalkBack used to land on the spinner inside
@@ -51,7 +51,7 @@ public final class ThreadsLogo {
 
     /** TalkBack names the action in the current app language each time the header is drawn. */
     public static String longClickLabel() {
-        return L10n.t("Open HushThreads settings");
+        return L10n.t("Open Threads+ settings");
     }
 
     /**

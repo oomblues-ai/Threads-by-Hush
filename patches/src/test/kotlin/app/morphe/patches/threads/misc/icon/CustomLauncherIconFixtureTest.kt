@@ -50,7 +50,7 @@ class CustomLauncherIconFixtureTest {
             .map { it.groupValues[1].toDouble() to it.groupValues[2].toDouble() }.toList()
     }
 
-    /** HushThreads' logo in every layer, all of it inside the 66 unit circle no launcher shape cuts. */
+    /** Threads+' logo in every layer, all of it inside the 66 unit circle no launcher shape cuts. */
     private fun assertHushThreads(icon: Document, where: String = "") {
         val background = icon.layer("background")
         assertEquals("$where background names a drawable", "", background.getAttribute("android:drawable"))
@@ -92,7 +92,7 @@ class CustomLauncherIconFixtureTest {
     }
 
     @Test
-    fun `the icon is drawn as the HushThreads H on HushThreads blue and themes too`() {
+    fun `the icon is drawn as the Threads+ H on Threads+ blue and themes too`() {
         val icon = icon()
         drawHushThreadsIcon(icon)
         assertHushThreads(icon)

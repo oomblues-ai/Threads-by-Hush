@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -51,7 +51,7 @@ import java.util.Map;
 import app.morphe.extension.shared.SettingsContextRule;
 
 /**
- * WCAG 2.2 AA for what HushThreads draws itself: the settings screen, its dialogs and its
+ * WCAG 2.2 AA for what Threads+ draws itself: the settings screen, its dialogs and its
  * switches, on the black page. Text needs 4.5:1 against what it sits on, a switch 3:1 against the
  * page (success criteria 1.4.3 and 1.4.11).
  */

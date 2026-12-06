@@ -355,7 +355,7 @@ public class SettingsUpgradeTest {
         assertEquals("another process wrote to the settings store", before, store().getAll());
     }
 
-    /** The receipt is HushThreads' own: a settings file never carries it, and can't write it. */
+    /** The receipt is Threads+' own: a settings file never carries it, and can't write it. */
     @Test
     public void settingsFilesNeitherCarryNorWriteTheReceipt() throws Exception {
         start(EVERY_FAMILY);

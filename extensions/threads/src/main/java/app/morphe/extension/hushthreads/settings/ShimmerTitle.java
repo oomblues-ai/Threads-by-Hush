@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at 837bac40e (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -26,7 +26,7 @@ import java.util.Map;
 import java.util.WeakHashMap;
 
 /**
- * Every HushThreads title in the logo's blues: the settings bar, its dialogs and the recovery
+ * Every Threads+ title in the logo's blues: the settings bar, its dialogs and the recovery
  * page. The colours drift along the words all the time the title is on screen, and
  * as it opens, and every {@link #PERIOD_MS} after, a white sheen sweeps over them. It moves
  * whatever Android's animation scale says (Matt, 2026-10-26: the S22 runs with animations off and
@@ -50,7 +50,7 @@ public final class ShimmerTitle implements Runnable, View.OnAttachStateChangeLis
     /** The contrast every stop keeps on the surface behind the title. */
     static final double CONTRAST = 7.0;
     /**
-     * The HushThreads logo's colours: its blue, the lighter blue toward its edge, the pale blue
+     * The Threads+ logo's colours: its blue, the lighter blue toward its edge, the pale blue
      * shading, the white thread and the dark blue at its rim. {@link #colorsOn} moves each one
      * toward white or black until it reads on the surface it's drawn over, keeping its hue.
      */

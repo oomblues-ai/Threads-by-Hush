@@ -60,7 +60,7 @@ public final class ImageQuality {
     /** Why the switch doesn't apply now, or null when it's on. Reads no setting before they're ready. */
     private static String offBecause() {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!Settings.MAX_IMAGE_QUALITY.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!Settings.MAX_IMAGE_QUALITY.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 }

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -14,7 +14,7 @@ package app.morphe.extension.hushthreads.settings;
  * under in Hook status.
  *
  * <p>Compile-time constants, so a hook that names its family inlines the text and loads no
- * class. That matters for the hooks that can run before HushThreads has a context, such as the
+ * class. That matters for the hooks that can run before Threads+ has a context, such as the
  * signature check Threads makes while its content providers start: touching {@link PatchFamily}
  * there would load the settings with no context to read them from.
  */
@@ -32,7 +32,7 @@ public final class FamilyNames {
     public static final String SCREENSHOT_DETECTION = "Disable screenshot detection";
     public static final String SPOOF_SIM_REGION = "Spoof SIM region";
     public static final String PURE_BLACK = "Pure black dark mode";
-    public static final String HEADER_LOGO = "HushThreads header logo";
+    public static final String HEADER_LOGO = "Threads+ header logo";
     public static final String CUSTOM_FONT = "Custom font";
     public static final String HIDE_INSTAGRAM_BUTTON = "Hide the Instagram button";
     public static final String HIDE_CREATE_GROUP_BUTTON = "Hide the Create group button";

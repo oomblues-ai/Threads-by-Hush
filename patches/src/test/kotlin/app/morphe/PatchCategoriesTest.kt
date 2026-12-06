@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Modified for Hushfacebook (Facebook), 2026.
  * Copyright 2026 Hushfeed contributors
@@ -25,7 +25,7 @@ import org.junit.Test
 class PatchCategoriesTest {
     /**
      * One name per group, the Hush family's names where one fits. Save photos and videos sits in
-     * Downloads, the page its switch is on in HushThreads settings, rather than in Feed. Updates
+     * Downloads, the page its switch is on in Threads+ settings, rather than in Feed. Updates
      * holds what changes how Threads is updated, as in HushGram.
      */
     private val taxonomy = setOf(

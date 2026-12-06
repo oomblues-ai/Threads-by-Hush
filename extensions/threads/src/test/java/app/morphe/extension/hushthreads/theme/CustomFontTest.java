@@ -135,7 +135,7 @@ public class CustomFontTest {
         assertTrue(loader.asked.isEmpty());
         assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "no font file picked 1"));
         assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "switch off 1"));
-        assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "Threads+ paused 1"));
     }
 
     /** A kept file Android won't load leaves Android's fonts as they were. */
@@ -253,7 +253,7 @@ public class CustomFontTest {
         CustomFontForTests.keep(context, CustomFontForTests.FONT + " picked");
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         assertSame(threads, CustomFont.assetFont(threads, "Optimistic_VF_App_Lite.ttf"));
-        assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(CustomFont.LEFT_TO_THREADS + "Threads+ paused 1"));
     }
 
     @Test public void withNoFilePickedThreadsKeepsItsOwn() {

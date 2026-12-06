@@ -87,7 +87,7 @@ public final class PostButtons {
     /** Why {@code hide} doesn't apply now, or null when it's on. Reads no setting before they're ready. */
     private static String offBecause(BooleanSetting hide) {
         if (!Utils.settingsReady()) return "settings not ready";
-        if (!hide.get()) return Setting.isPaused() ? "HushThreads paused" : "switch off";
+        if (!hide.get()) return Setting.isPaused() ? "Threads+ paused" : "switch off";
         return null;
     }
 }

@@ -27,7 +27,7 @@ import app.morphe.extension.shared.SettingsContextRule;
 import app.morphe.extension.shared.settings.Setting;
 
 /**
- * Threads' start can end before anything has read a HushThreads switch, so {@link Settings} hasn't
+ * Threads' start can end before anything has read a Threads+ switch, so {@link Settings} hasn't
  * loaded and nothing has been compared with the receipt. That start still keeps the earlier
  * default and replaces the receipt. Its own SDK gives this class a Robolectric sandbox no other
  * class shares, so {@link Settings} first loads here, as in a fresh process. Nothing before the

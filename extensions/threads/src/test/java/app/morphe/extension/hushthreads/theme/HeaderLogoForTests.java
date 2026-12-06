@@ -74,7 +74,7 @@ public final class HeaderLogoForTests {
         HeaderLogo.forgetLogo();
     }
 
-    /** Whether the hook draws HushThreads' logo over Threads' own on a measured canvas. */
+    /** Whether the hook draws Threads+' logo over Threads' own on a measured canvas. */
     public static boolean drawsOver() {
         Logo logo = new Logo();
         install(logo, 120, 48);

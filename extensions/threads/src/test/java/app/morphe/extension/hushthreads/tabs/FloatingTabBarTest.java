@@ -79,7 +79,7 @@ public class FloatingTabBarTest {
         assertFalse(FloatingTabBar.overlay(0));
         assertEquals(DARK, FloatingTabBar.barColor(DARK));
         assertTrue(Settings.FLOATING_TAB_BAR.savedValue());
-        assertTrue(report(), report().contains(FloatingTabBar.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(FloatingTabBar.LEFT_TO_THREADS + "Threads+ paused 1"));
         PauseForTests.resume();
 
         // Safe mode is the pause a crash loop starts.

@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
@@ -43,7 +43,7 @@ import app.morphe.extension.shared.settings.BooleanSetting;
 import app.morphe.extension.shared.settings.preference.ReopenSettingsAfterRestart;
 
 /**
- * How the HushThreads screen is reached.
+ * How the Threads+ screen is reached.
  *
  * <p>From the home screen, a long-press shortcut on Threads' launcher icon opens Threads' launcher
  * activity with {@link #EXTRA_OPEN_SETTINGS}. From Android's App info page for Threads, "Additional
@@ -52,7 +52,7 @@ import app.morphe.extension.shared.settings.preference.ReopenSettingsAfterRestar
  * Threads activity reports its intent here from {@code onCreate} and {@code onNewIntent}, and the
  * next Threads activity to resume shows the screen as a full screen dialog. The shortcut is kept
  * first among Threads' own, because a launcher shows only the first few, and some launchers have no
- * shortcut menu at all. Inside Threads, a HushThreads row above More settings in Threads' own
+ * shortcut menu at all. Inside Threads, a Threads+ row above More settings in Threads' own
  * settings opens it over the screen in front ({@link ThreadsSettingsRow}), and so does a long press
  * on the Threads logo at the top of the home feed ({@link ThreadsLogo}). Each of those three has a
  * switch on the Pause, backup and diagnostics page, and one of them always stays on ({@link #wayOn}).
@@ -157,7 +157,7 @@ public final class SettingsEntry {
      */
     static void relabelIfStale(Context context) {
         try {
-            if (!L10n.t(context, "HushThreads settings").equals(publishedLabel)) publishShortcut(context);
+            if (!L10n.t(context, "Threads+ settings").equals(publishedLabel)) publishShortcut(context);
         } catch (Exception ex) {
             Logger.printException(() -> "Settings entry: could not check the shortcut's label", ex);
         }
@@ -174,7 +174,7 @@ public final class SettingsEntry {
             if (!Utils.settingsReady()) return;
             ShortcutManager manager = app.getSystemService(ShortcutManager.class);
             if (manager == null) return;
-            String longLabel = L10n.t(app, "HushThreads settings");
+            String longLabel = L10n.t(app, "Threads+ settings");
             // Set before the attempt, so a shortcut that can't be pushed isn't tried on every screen.
             publishedLabel = longLabel;
             if (!shortcutOn()) {
@@ -216,7 +216,7 @@ public final class SettingsEntry {
             final int rank = existing.getRank();
             if (rank == 0) return;
             CharSequence label = existing.getLongLabel();
-            push(manager, shortcut(app, label != null ? label : L10n.t(app, "HushThreads settings")), true);
+            push(manager, shortcut(app, label != null ? label : L10n.t(app, "Threads+ settings")), true);
             Logger.printInfo(() -> "Settings entry: launcher shortcut moved back in front from rank " + rank);
         } catch (Exception ex) {
             Logger.printException(() -> "Settings entry: could not put the shortcut back in front", ex);
@@ -256,14 +256,14 @@ public final class SettingsEntry {
         Utils.runOnBackgroundThread(() -> publishShortcutNow(app));
     }
 
-    /** Takes the HushThreads shortcut out of the launcher's menu, if it's there. */
+    /** Takes the Threads+ shortcut out of the launcher's menu, if it's there. */
     private static void removeShortcut(ShortcutManager manager) {
         if (ours(manager) == null) return;
         manager.removeDynamicShortcuts(Collections.singletonList(SHORTCUT_ID));
         Logger.printInfo(() -> "Settings entry: launcher shortcut removed, its switch is off");
     }
 
-    /** The HushThreads shortcut among the dynamic ones, or null. */
+    /** The Threads+ shortcut among the dynamic ones, or null. */
     private static ShortcutInfo ours(ShortcutManager manager) {
         for (ShortcutInfo existing : manager.getDynamicShortcuts()) {
             if (SHORTCUT_ID.equals(existing.getId())) return existing;
@@ -277,7 +277,7 @@ public final class SettingsEntry {
                 .putExtra(EXTRA_OPEN_SETTINGS, true)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return new ShortcutInfo.Builder(app, SHORTCUT_ID)
-                .setShortLabel("HushThreads")
+                .setShortLabel("Threads+")
                 .setLongLabel(longLabel)
                 .setIcon(Icon.createWithAdaptiveBitmap(shortcutIcon()))
                 .setIntent(intent)
@@ -289,9 +289,9 @@ public final class SettingsEntry {
     // Threads' own calls that change its dynamic shortcuts come here instead: the patch sends each
     // ShortcutManager call of these names to the method of the same name here, the manager first.
     // Threads pushes its own shortcuts at rank 0, and the platform puts the newest push first, so
-    // the HushThreads shortcut sank to the end of the list, where a launcher showing three or four
+    // the Threads+ shortcut sank to the end of the list, where a launcher showing three or four
     // cut it off. Threads' call runs as it did, with the same answer and the same exceptions, and
-    // then the HushThreads shortcut goes back in front.
+    // then the Threads+ shortcut goes back in front.
 
     /**
      * ShortcutManager's push exists from Android 11 only, so Threads' own call, which this stands
@@ -309,7 +309,7 @@ public final class SettingsEntry {
         return added;
     }
 
-    /** Replaces every dynamic shortcut, the HushThreads one too, which is published again after. */
+    /** Replaces every dynamic shortcut, the Threads+ one too, which is published again after. */
     public static boolean setDynamicShortcuts(ShortcutManager manager, List<ShortcutInfo> shortcuts) {
         boolean set = manager.setDynamicShortcuts(shortcuts);
         keepFirst();
@@ -371,7 +371,7 @@ public final class SettingsEntry {
 
         @Override
         public void onActivityResumed(Activity activity) {
-            // HushThreads' own see-through screen for the file picker, gone again at once: the
+            // Threads+' own see-through screen for the file picker, gone again at once: the
             // settings never open over it, and it isn't the Threads screen in front.
             if (activity instanceof SettingsFilePicker) return;
             resumed = new WeakReference<>(activity);
@@ -493,7 +493,7 @@ public final class SettingsEntry {
             Logger.printInfo(() -> "Settings opened over " + name);
             return true;
         } catch (Exception ex) {
-            Logger.printException(() -> "Could not open the HushThreads settings over " + name, ex);
+            Logger.printException(() -> "Could not open the Threads+ settings over " + name, ex);
             return false;
         }
     }
@@ -566,14 +566,14 @@ public final class SettingsEntry {
         return way.get() && waysOn() <= 1;
     }
 
-    /** The HushThreads row in Threads' own settings was tapped, over the screen in front. */
+    /** The Threads+ row in Threads' own settings was tapped, over the screen in front. */
     static void openFromThreadsSettings() {
         openOverFront("the row in Threads' settings");
     }
 
     /**
      * The Threads logo at the top of the home feed was long-pressed. Like the row, it opens the
-     * screen while HushThreads is paused, since the screen is where it's resumed.
+     * screen while Threads+ is paused, since the screen is where it's resumed.
      */
     static void openFromLogo() {
         openOverFront("a long press on the Threads logo");

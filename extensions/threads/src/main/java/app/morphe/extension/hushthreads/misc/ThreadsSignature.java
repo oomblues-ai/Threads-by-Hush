@@ -1,6 +1,6 @@
 /*
  * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
- * modified for HushThreads (Threads), 2026.
+ * modified for Threads+ (Threads), 2026.
  *
  * Forked from:
  * https://github.com/andrewliang25/morphe-patches/blob/5db2e57e133aede5297c48b419168cf30fd89953/extensions/extension/src/main/java/app/andrewliang/extension/FacebookSignature.java
@@ -105,7 +105,7 @@ public final class ThreadsSignature {
     public static List<Signature> originalSigners(PackageInfo info) {
         if (isThisApp(info)) {
             // Counted when it answers for this app. The name is a compile-time constant: this can run
-            // while content providers start, before HushThreads has a context, and Hook status reads
+            // while content providers start, before Threads+ has a context, and Hook status reads
             // no setting.
             HookStatus.invoked(FamilyNames.RESTORE_TRUST);
             return meta();

@@ -81,7 +81,7 @@ public class HeaderLogoTest {
         PauseForTests.pause(HushThreadsPause.Reason.SWITCH);
         assertFalse(HeaderLogo.draw(new Object()));
         assertTrue(logo.drawn.isEmpty());
-        assertTrue(report(), report().contains(HeaderLogo.LEFT_TO_THREADS + "HushThreads paused 1"));
+        assertTrue(report(), report().contains(HeaderLogo.LEFT_TO_THREADS + "Threads+ paused 1"));
     }
 
     /** A canvas Compose hasn't measured yet, or measured at nothing, gets Threads' own drawing. */
