@@ -51,7 +51,7 @@ public final class ThreadsLogo {
 
     /** TalkBack names the action in the current app language each time the header is drawn. */
     public static String longClickLabel() {
-        return L10n.t("Open HushThreads settings");
+        return L10n.t("Open Threads+ Menu");
     }
 
     /**

@@ -17,7 +17,7 @@ import app.morphe.extension.shared.Utils;
  */
 @SuppressWarnings("unused")
 public final class ThreadsSettingsRow {
-    static final String TITLE = "HushThreads";
+    static final String TITLE = "Threads+ Menu";
 
     /**
      * Threads' own icons for the row, first choice first. Drawable names survive Threads' build,

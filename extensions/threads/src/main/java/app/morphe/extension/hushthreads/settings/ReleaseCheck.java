@@ -397,7 +397,7 @@ public final class ReleaseCheck {
     static String userAgent(@Nullable String version) {
         String clean = version == null ? "" : version.replaceAll("[^0-9A-Za-z.-]", "");
         if (clean.length() > 32) clean = clean.substring(0, 32);
-        return clean.isEmpty() ? "HushThreads" : "HushThreads/" + clean;
+        return clean.isEmpty() ? "Threads+" : "Threads+/" + clean;
     }
 
     /**
@@ -569,11 +569,11 @@ public final class ReleaseCheck {
         boolean otherTarget = againstThreads != null && againstThreads != 0;
         Integer againstRunning = compare(newest, running);
         if (againstRunning != null && againstRunning > 0) {
-            String out = L10n.f("HushThreads %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
+            String out = L10n.f("Threads+ %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
             return otherTarget ? out + " " + L10n.f("It targets Threads %1$s.", L10n.isolate(target)) : out;
         }
         if (!otherTarget) return null;
-        return L10n.f("HushThreads %1$s targets Threads %2$s.", L10n.isolate(newest), L10n.isolate(target));
+        return L10n.f("Threads+ %1$s targets Threads %2$s.", L10n.isolate(newest), L10n.isolate(target));
     }
 
     /** What the Check now row says: a try on its way, the last one's answer, or what a tap does. */
@@ -601,18 +601,18 @@ public final class ReleaseCheck {
             case OK:
                 if (newest == null || newest.isEmpty()) return idleSummary();
                 Integer order = compare(newest, running);
-                if (order == null) return L10n.f("The newest HushThreads release is %1$s.", L10n.isolate(newest));
+                if (order == null) return L10n.f("The newest Threads+ release is %1$s.", L10n.isolate(newest));
                 if (order > 0) {
-                    return L10n.f("HushThreads %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
+                    return L10n.f("Threads+ %1$s is out. Update it in Morphe Manager.", L10n.isolate(newest));
                 }
-                return L10n.t("You have the newest HushThreads release.");
+                return L10n.t("You have the newest Threads+ release.");
             case TIMEOUT:
             case OFFLINE:
                 return L10n.t("Couldn't reach GitHub. Try again later.");
             case RATE_LIMITED:
                 return L10n.t("GitHub is turning away checks from this network for now. Try again later.");
             default:
-                return L10n.t("GitHub sent back something HushThreads couldn't read. Try again later.");
+                return L10n.t("GitHub sent back something Threads+ couldn't read. Try again later.");
         }
     }
 

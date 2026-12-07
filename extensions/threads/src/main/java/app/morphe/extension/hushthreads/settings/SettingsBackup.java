@@ -297,7 +297,7 @@ public final class SettingsBackup {
             throw new Rejected(Reason.DAMAGED, "Not one JSON object");
         }
         if (!FORMAT.equals(root.opt(FORMAT_NAME))) {
-            throw new Rejected(Reason.FORMAT, "Not a HushThreads settings file");
+            throw new Rejected(Reason.FORMAT, "Not a Threads+ settings file");
         }
         // A version is a whole number this build wrote or a later one. A later one is refused
         // rather than read field by field, which could land half of a file this build doesn't

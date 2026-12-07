@@ -79,7 +79,7 @@ final class SettingsHeader {
 
         TextView name = new TextView(context);
         name.setTag(NAME);
-        name.setText("HushThreads");
+        name.setText("Threads+ Menu");
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
         name.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         name.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);

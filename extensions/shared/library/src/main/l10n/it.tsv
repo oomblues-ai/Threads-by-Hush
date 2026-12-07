@@ -1,15 +1,15 @@
-# Italian for HushThreads: the English key, a tab, the translation. One row per string.
+# Italian for Threads+: the English key, a tab, the translation. One row per string.
 # Rows shared with https://github.com/SysAdminDoc/HushGram are taken from its Italian table.
 # After editing, run python scripts/gen-l10n.py from the repository root.
 Build %1$s	Build %1$s
-%1$d item in that file isn't a setting this version of HushThreads knows, so it'll be left out.	%1$d elemento in quel file non è un'impostazione che questa versione di HushThreads conosce, quindi verrà escluso.
-%1$d items in that file aren't settings this version of HushThreads knows, so they'll be left out.	%1$d elementi in quel file non sono impostazioni che questa versione di HushThreads conosce, quindi verranno esclusi.
+%1$d item in that file isn't a setting this version of Threads+ knows, so it'll be left out.	%1$d elemento in quel file non è un'impostazione che questa versione di Threads+ conosce, quindi verrà escluso.
+%1$d items in that file aren't settings this version of Threads+ knows, so they'll be left out.	%1$d elementi in quel file non sono impostazioni che questa versione di Threads+ conosce, quindi verranno esclusi.
 %1$d switch will change.	Cambierà %1$d interruttore.
 %1$d switches will change.	Cambieranno %1$d interruttori.
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s. È stato impostato durante la patch, quindi Pausa non può disattivarlo. Per escluderlo, applica di nuovo la patch senza quella patch.
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s. Sono stati impostati durante la patch, quindi Pausa non può disattivarli. Per escluderne uno, applica di nuovo la patch senza la patch indicata tra parentesi dopo di esso.
 A diagnostic report is already being saved.	Un report diagnostico è già in fase di salvataggio.
-A file named %1$s in %2$s paused HushThreads.	Un file chiamato %1$s in %2$s ha messo in pausa HushThreads.
+A file named %1$s in %2$s paused Threads+.	Un file chiamato %1$s in %2$s ha messo in pausa Threads+.
 About	Informazioni
 Advertising ID removed	ID pubblicitario rimosso
 Android 11 and older don't say which links open here. Tap to open this app's settings, then Open by default.	Android 11 e versioni precedenti non indicano quali link si aprono qui. Tocca per aprire le impostazioni di questa app, poi Apri per impostazione predefinita.
@@ -31,7 +31,7 @@ Couldn't put back the diagnostic data. Try again.	Impossibile ripristinare i dat
 Couldn't save the settings file. Try again.	Impossibile salvare il file di impostazioni. Riprova.
 Couldn't start that. Try again in a moment.	Impossibile avviarlo. Riprova tra un momento.
 Couldn't start the report export. Try again shortly.	Impossibile avviare l'esportazione del report. Riprova tra poco.
-Couldn't turn HushThreads back on. Try again.	Impossibile riattivare HushThreads. Riprova.
+Couldn't turn Threads+ back on. Try again.	Impossibile riattivare Threads+. Riprova.
 Debug logging	Log di debug
 Diagnostic data cleared. Tap again to put it back.	Dati diagnostici cancellati. Tocca di nuovo per ripristinarli.
 Diagnostic data put back.	Dati diagnostici ripristinati.
@@ -41,12 +41,12 @@ Every switch but Debug logging acts as if it were off, and what was set when you
 Export diagnostic report	Esporta report diagnostico
 Export settings	Esporta impostazioni
 Feed	Feed
-Turns off every HushThreads switch except Debug logging the next time Threads starts. What you chose when you patched stays, and your choices are saved.	Disattiva tutti gli interruttori di HushThreads tranne Log di debug al prossimo avvio di Threads. Ciò che hai scelto durante la patch resta e le tue scelte vengono salvate.
+Turns off every Threads+ switch except Debug logging the next time Threads starts. What you chose when you patched stays, and your choices are saved.	Disattiva tutti gli interruttori di Threads+ tranne Log di debug al prossimo avvio di Threads. Ciò che hai scelto durante la patch resta e le tue scelte vengono salvate.
 Hide ads	Nascondi gli annunci
-HushThreads %1$s on Threads %2$s	HushThreads %1$s su Threads %2$s
-HushThreads %1$s targets Threads %2$s.	HushThreads %1$s è pensato per Threads %2$s.
-HushThreads pauses when Threads restarts.	HushThreads va in pausa quando Threads si riavvia.
-HushThreads turns back on when Threads restarts.	HushThreads si riattiva quando Threads si riavvia.
+Threads+ %1$s on Threads %2$s	Threads+ %1$s su Threads %2$s
+Threads+ %1$s targets Threads %2$s.	Threads+ %1$s è pensato per Threads %2$s.
+Threads+ pauses when Threads restarts.	Threads+ va in pausa quando Threads si riavvia.
+Threads+ turns back on when Threads restarts.	Threads+ si riattiva quando Threads si riavvia.
 It targets Threads %1$s.	È pensato per Threads %1$s.
 None of Threads' web addresses are selected for this app, so their links open elsewhere. Tap to select them in Android's settings.	Nessuno degli indirizzi web di Threads è selezionato per questa app, quindi i loro link si aprono altrove. Tocca per selezionarli nelle impostazioni di Android.
 Only some of Threads' web addresses are selected for this app, and links to the rest open elsewhere. Tap to select them in Android's settings.	Solo alcuni indirizzi web di Threads sono selezionati per questa app e i link agli altri si aprono altrove. Tocca per selezionarli nelle impostazioni di Android.
@@ -54,7 +54,7 @@ Privacy	Privacy
 Save your switches to a file. Pause and Debug logging aren't included, and neither is the release check.	Salva i tuoi interruttori in un file. Pausa e Log di debug non sono inclusi, e nemmeno il controllo delle nuove versioni.
 Saved. Restart Threads to apply this change.	Salvato. Riavvia Threads per applicare la modifica.
 Some Threads screens check who signed the app and fail on a patched one. This fix makes them open again.	Alcune schermate di Threads controllano chi ha firmato l'app e non funzionano su un'app con patch. Questa correzione le fa aprire di nuovo.
-Settings exported. The app holding the file wouldn't let HushThreads read it back, so it wasn't checked.	Impostazioni esportate. L'app che contiene il file non ha permesso a HushThreads di rileggerlo, quindi non è stato controllato.
+Settings exported. The app holding the file wouldn't let Threads+ read it back, so it wasn't checked.	Impostazioni esportate. L'app che contiene il file non ha permesso a Threads+ di rileggerlo, quindi non è stato controllato.
 # context: summary of the Hide ads switch; For you and Following are the names of Threads' two feeds, written as the app shows them in this language
 Sponsored posts come out of For you, Following and the posts you open before Threads shows them, so no gap is left.	I post sponsorizzati vengono tolti da Per te, Seguiti e dai post che apri prima che Threads li mostri, quindi non resta nessuno spazio vuoto.
 # context: summary of the Feed section link on the overview; the same two feed names as the Hide ads switch
@@ -65,9 +65,9 @@ Ads and suggested accounts in your feed	Annunci e account suggeriti nel tuo feed
 Stop analytics uploads	Blocca l'invio dei dati di analisi
 # context: xmt and slof are the tags' own names in the link and stay as they are
 Takes tracking tags such as xmt and slof off the post links you copy or share. A short share link becomes the post's own link.	Toglie i tag di tracciamento come xmt e slof dai link dei post che copi o condividi. Un link breve di condivisione diventa il link diretto del post.
-The app holding that file is taking too long, so HushThreads stopped waiting. Nothing was changed.	L'app che contiene quel file ci sta mettendo troppo, quindi HushThreads ha smesso di aspettare. Non è cambiato nulla.
+The app holding that file is taking too long, so Threads+ stopped waiting. Nothing was changed.	L'app che contiene quel file ci sta mettendo troppo, quindi Threads+ ha smesso di aspettare. Non è cambiato nulla.
 The app holding the last settings file still hasn't answered. Try again later.	L'app che contiene l'ultimo file di impostazioni non ha ancora risposto. Riprova più tardi.
-The app holding the settings file is taking too long, so HushThreads stopped waiting. That app may still finish saving it, so check the file before you rely on it.	L'app che contiene il file di impostazioni ci sta mettendo troppo, quindi HushThreads ha smesso di aspettare. Quell'app potrebbe comunque finire di salvarlo, quindi controlla il file prima di farci affidamento.
+The app holding the settings file is taking too long, so Threads+ stopped waiting. That app may still finish saving it, so check the file before you rely on it.	L'app che contiene il file di impostazioni ci sta mettendo troppo, quindi Threads+ ha smesso di aspettare. Quell'app potrebbe comunque finire di salvarlo, quindi controlla il file prima di farci affidamento.
 The file %1$s couldn't be removed. Delete it from %2$s, then tap Resume again.	Impossibile rimuovere il file %1$s. Eliminalo da %2$s, poi tocca di nuovo Riprendi.
 The settings file was saved, but it doesn't read back as what was written. Save it again as a new file.	Il file di impostazioni è stato salvato, ma rileggendolo non corrisponde a quanto scritto. Salvalo di nuovo come nuovo file.
 Stops most usage reports from reaching Meta. Some may still get through. Turn this off to send them as before.	Impedisce alla maggior parte dei report di utilizzo di raggiungere Meta. Alcuni potrebbero comunque passare. Disattivalo per inviarli come prima.
@@ -76,42 +76,42 @@ Blocked: %1$s. Not found in this build: %2$s.	Bloccati: %1$s. Non trovati in que
 This build didn't record which report types it covers. Patch again to see them.	Questa build non ha registrato quali tipi di report copre. Applica di nuovo la patch per vederli.
 none	nessuno
 Threads can't read your phone's advertising ID. The permission for it is gone from this build.	Threads non può leggere l'ID pubblicitario del telefono. Il relativo permesso è stato rimosso da questa build.
-Threads crashed or froze within a minute of starting three times in a row, so HushThreads paused itself.	Threads si è chiuso o bloccato entro un minuto dall'avvio tre volte di fila, quindi HushThreads si è messo in pausa da solo.
+Threads crashed or froze within a minute of starting three times in a row, so Threads+ paused itself.	Threads si è chiuso o bloccato entro un minuto dall'avvio tre volte di fila, quindi Threads+ si è messo in pausa da solo.
 Threads' web addresses are selected for this app in Android's settings, so their links open here.	Gli indirizzi web di Threads sono selezionati per questa app nelle impostazioni di Android, quindi i loro link si aprono qui.
 Tracking in links and analytics uploads	Tracciamento nei link e invio delle analisi
 Try again, or go back to Threads.	Riprova, oppure torna a Threads.
 Until you resume, every switch but Debug logging acts as if it were off. Changes made when you patched stay in.	Finché non riprendi, ogni interruttore tranne Log di debug agisce come se fosse disattivato. Le modifiche fatte durante la patch restano attive.
 Full report saved to %1$s	Report completo salvato in %1$s
 GPL-3.0, with the notices of the projects this is built on	GPL-3.0, con le note dei progetti su cui si basa
-HushThreads is on	HushThreads è attivo
-HushThreads is paused	HushThreads è in pausa
-HushThreads settings	Impostazioni di HushThreads
-HushThreads settings couldn't open	Impossibile aprire le impostazioni di HushThreads
+Threads+ is on	Threads+ è attivo
+Threads+ is paused	Threads+ è in pausa
+Threads+ Menu	Impostazioni di Threads+
+Threads+ Menu couldn't open	Impossibile aprire le impostazioni di Threads+
 Import	Importa
 Import settings	Importa impostazioni
 Importing settings	Importazione delle impostazioni
 Licenses	Licenze
 Links	Link
 OK	OK
-Pause HushThreads	Metti in pausa HushThreads
+Pause Threads+	Metti in pausa Threads+
 Re-signed build fix	Correzione per build rifirmate
 Reading the settings file	Lettura del file di impostazioni
 Remove tracking from shared links	Rimuovi il tracciamento dai link condivisi
 Retry	Riprova
 Save full report	Salva il report completo
 # The release check: its switch and Check now row under Updates, the status card's line about a newer release, and what a failed try says.
-Check for new HushThreads releases	Cerca nuove versioni di HushThreads
-Once a day, when Threads starts, checks GitHub for a newer HushThreads and tells you here. Nothing is downloaded.	Una volta al giorno, all'avvio di Threads, controlla su GitHub se c'è un HushThreads più recente e te lo dice qui. Non viene scaricato nulla.
+Check for new Threads+ releases	Cerca nuove versioni di Threads+
+Once a day, when Threads starts, checks GitHub for a newer Threads+ and tells you here. Nothing is downloaded.	Una volta al giorno, all'avvio di Threads, controlla su GitHub se c'è un Threads+ più recente e te lo dice qui. Non viene scaricato nulla.
 Check now	Controlla ora
 Asks GitHub for the newest release right now, even with the switch above off.	Chiede subito a GitHub la versione più recente, anche con l'interruttore qui sopra disattivato.
 Checking GitHub now.	Controllo su GitHub in corso.
-HushThreads %1$s is out. Update it in Morphe Manager.	È uscito HushThreads %1$s. Aggiornalo in Morphe Manager.
+Threads+ %1$s is out. Update it in Morphe Manager.	È uscito Threads+ %1$s. Aggiornalo in Morphe Manager.
 Version %1$s for Threads %2$s	Versione %1$s per Threads %2$s
-You have the newest HushThreads release.	Hai la versione più recente di HushThreads.
-The newest HushThreads release is %1$s.	La versione più recente di HushThreads è la %1$s.
+You have the newest Threads+ release.	Hai la versione più recente di Threads+.
+The newest Threads+ release is %1$s.	La versione più recente di Threads+ è la %1$s.
 Couldn't reach GitHub. Try again later.	Impossibile raggiungere GitHub. Riprova più tardi.
 GitHub is turning away checks from this network for now. Try again later.	Per ora GitHub rifiuta i controlli da questa rete. Riprova più tardi.
-GitHub sent back something HushThreads couldn't read. Try again later.	GitHub ha risposto con qualcosa che HushThreads non riesce a leggere. Riprova più tardi.
+GitHub sent back something Threads+ couldn't read. Try again later.	GitHub ha risposto con qualcosa che Threads+ non riesce a leggere. Riprova più tardi.
 Saving the settings file	Salvataggio del file di impostazioni
 Set when you patched	Impostato durante la patch
 Settings couldn't open	Impossibile aprire le impostazioni
@@ -125,13 +125,13 @@ Tap to turn it back on.	Tocca per riattivarlo.
 That file is too large to be a settings file. Nothing was changed.	Quel file è troppo grande per essere un file di impostazioni. Non è cambiato nulla.
 That file isn't readable text, so it may have been damaged on the way. Nothing was changed.	Quel file non è testo leggibile, quindi potrebbe essersi danneggiato durante il trasferimento. Non è cambiato nulla.
 That file lists a setting twice, so there's no telling which value to use. Nothing was changed.	Quel file elenca un'impostazione due volte, quindi non si sa quale valore usare. Non è cambiato nulla.
-That isn't a HushThreads settings file. Nothing was changed.	Non è un file di impostazioni di HushThreads. Non è cambiato nulla.
-That settings file holds a value HushThreads can't read. Nothing was changed.	Quel file di impostazioni contiene un valore che HushThreads non riesce a leggere. Non è cambiato nulla.
+That isn't a Threads+ Menu file. Nothing was changed.	Non è un file di impostazioni di Threads+. Non è cambiato nulla.
+That settings file holds a value Threads+ can't read. Nothing was changed.	Quel file di impostazioni contiene un valore che Threads+ non riesce a leggere. Non è cambiato nulla.
 That settings file is damaged or only partly downloaded. Nothing was changed.	Quel file di impostazioni è danneggiato o scaricato solo in parte. Non è cambiato nulla.
-That settings file was written by a newer HushThreads than this one. Nothing was changed.	Quel file di impostazioni è stato scritto da un HushThreads più recente di questo. Non è cambiato nulla.
+That settings file was written by a newer Threads+ than this one. Nothing was changed.	Quel file di impostazioni è stato scritto da un Threads+ più recente di questo. Non è cambiato nulla.
 The diagnostic report couldn't be saved yet. Try again in a moment.	Impossibile salvare ancora il report diagnostico. Riprova tra un attimo.
 The diagnostic report couldn't be saved. Try again.	Impossibile salvare il report diagnostico. Riprova.
-The file %1$s couldn't be removed. Delete it from %2$s to turn HushThreads back on.	Impossibile rimuovere il file %1$s. Eliminalo da %2$s per riattivare HushThreads.
+The file %1$s couldn't be removed. Delete it from %2$s to turn Threads+ back on.	Impossibile rimuovere il file %1$s. Eliminalo da %2$s per riattivare Threads+.
 Your choices are saved. Tap Resume, then restart Threads.	Le tue scelte sono salvate. Tocca Riprendi, poi riavvia Threads.
 the re-signed build fix	la correzione per le build rifirmate
 The setting couldn't finish updating. Its saved value is shown.	Non è stato possibile completare l'aggiornamento dell'impostazione. Viene mostrato il valore salvato.
@@ -141,7 +141,7 @@ They're chosen in Morphe Manager when you patch, and Pause doesn't turn them off
 This phone has no file picker, so there's no way to choose a file here.	Questo telefono non ha un selettore di file, quindi qui non è possibile scegliere un file.
 Version	Versione
 Record patch activity and show errors for a bug report. Leave off during normal use.	Registra l'attività delle patch e mostra gli errori per una segnalazione di bug. Lascia disattivato durante l'uso normale.
-You paused HushThreads.	Hai messo in pausa HushThreads.
+You paused Threads+.	Hai messo in pausa Threads+.
 Your switches already match that file, so nothing will change.	I tuoi interruttori corrispondono già a quel file, quindi non cambierà nulla.
 Copy a short report to the clipboard.	Copia un report breve negli appunti.
 Save the full report in Download/Morphe.	Salva il report completo in Download/Morphe.
@@ -236,7 +236,7 @@ Folder name	Nome della cartella
 Folder set to %1$s.	Cartella impostata su %1$s.
 Helps if WhatsApp, an editor like CapCut or InShot, or a gallery plays your saved video without sound. May lower quality.	Utile se WhatsApp, un editor come CapCut o InShot, o una galleria riproduce il video salvato senza audio. Può ridurre la qualità.
 How far a photo or video you're saving has got, with a button to cancel it	A che punto è il salvataggio di una foto o di un video, con un pulsante per annullarlo
-HushThreads saves	Salvataggi di HushThreads
+Threads+ saves	Salvataggi di Threads+
 Joining the picture and sound	Unione di immagine e audio
 Last carousel save	Ultimo salvataggio di un carosello
 Link expired. Reopen the post and try again	Link scaduto. Riapri il post e riprova
@@ -263,13 +263,13 @@ Saving a carousel	Salvataggio di un carosello
 Saving a photo	Salvataggio di una foto
 Saving a video	Salvataggio di un video
 Saving...	Salvataggio...
-Saving... To cancel, open Downloads in HushThreads settings.	Salvataggio... Per annullare, apri Download in HushThreads.
+Saving... To cancel, open Downloads in Threads+ Menu.	Salvataggio... Per annullare, apri Download in Threads+.
 Smallest	Minima
 Video file name	Nome del file video
 Videos are named %1$s. Photos are always named %2$s followed by the date and time.	I video si chiamano %1$s. Le foto si chiamano sempre %2$s seguito da data e ora.
 Videos go to %1$s and photos to %2$s.	I video vanno in %1$s e le foto in %2$s.
 Version code raised	Codice di versione aumentato
-The version number is set as high as Android allows, so Google Play won't offer Meta's updates over this build. Threads still sees its real version. To go back to stock Threads, uninstall this one first, which deletes Threads' data on this phone. Later HushThreads builds need Change version code too, or they won't install over this one.	Il numero di versione è impostato al massimo consentito da Android, quindi Google Play non proporrà gli aggiornamenti di Meta sopra questa build. Threads vede comunque la sua versione reale. Per tornare a Threads originale, disinstalla prima questa, cosa che elimina i dati di Threads su questo telefono. Anche le build successive di HushThreads hanno bisogno di Change version code, altrimenti non si installano sopra questa.
+The version number is set as high as Android allows, so Google Play won't offer Meta's updates over this build. Threads still sees its real version. To go back to stock Threads, uninstall this one first, which deletes Threads' data on this phone. Later Threads+ builds need Change version code too, or they won't install over this one.	Il numero di versione è impostato al massimo consentito da Android, quindi Google Play non proporrà gli aggiornamenti di Meta sopra questa build. Threads vede comunque la sua versione reale. Per tornare a Threads originale, disinstalla prima questa, cosa che elimina i dati di Threads su questo telefono. Anche le build successive di Threads+ hanno bisogno di Change version code, altrimenti non si installano sopra questa.
 the raised version code	il codice versione aumentato
 Share sheet entry removed	Voce del menu di condivisione rimossa
 Threads doesn't show up when you share from other apps. Sharing from Threads to other apps still works.	Threads non compare quando condividi da altre app. La condivisione da Threads verso altre app funziona ancora.
@@ -293,7 +293,7 @@ Photos load at the largest size Threads has, not one picked for your screen. The
 No swipe into Search	Niente scorrimento verso Cerca
 A sideways swipe on your feed no longer slides into Search. The Search button still opens it. Restart Threads to see the change.	Uno scorrimento laterale sul feed non porta più in Cerca. Il pulsante Cerca la apre ancora. Riavvia Threads per vedere la modifica.
 # context: title of the last row on the settings home page; a tap opens the maintainer's Ko-fi page in a browser
-Support HushThreads	Supporta HushThreads
+Support Threads+	Supporta Threads+
 # context: reports use the app's own Downloads folder on Android 9, where the shared Downloads collection isn't available
 Copy a quick report or save the full one in Threads' own Downloads folder. Links, IDs, cookies and sign-in tokens are left out. Check it for other private text before you share it.	Copia un report rapido o salva quello completo nella cartella Download di Threads. Link, ID, cookie e token di accesso vengono esclusi. Controlla che non contenga altro testo privato prima di condividerlo.
 Save the full report in Threads' own Downloads folder.	Salva il report completo nella cartella Download di Threads.
@@ -303,7 +303,7 @@ Restore diagnostic data	Ripristina i dati diagnostici
 %1$s. This action will be available when it finishes.	%1$s. Questa azione sarà disponibile quando termina.
 
 # context: TalkBack action for a long press on the Threads logo in the feed header
-Open HushThreads settings	Apri le impostazioni di HushThreads
+Open Threads+ Menu	Apri le impostazioni di Threads+
 
 # context: what a screen reader announces while one change waits for a restart; the Tap to apply changes button under the settings restarts Threads
 Restart Threads to apply this change	Riavvia Threads per applicare questa modifica
@@ -323,7 +323,7 @@ Report a problem	Segnala un problema
 Opens a GitHub report with your versions and settings filled in. Add what happened.	Apre una segnalazione su GitHub con le tue versioni e impostazioni già compilate. Aggiungi cos'è successo.
 # The Links page's line beside a Meta-signed Instagram (#8): Instagram's own launcher won't hand a post or profile to a patched Threads, and the error is Instagram's.
 Instagram won't open posts here	Instagram non apre i post qui
-Your Instagram is signed by Meta, and it only opens Threads posts and profiles in a Threads signed by Meta. Tapping one in Instagram shows an error saying it couldn't load the website. Posts you open in Threads itself work as usual. Patch Instagram with HushGram, signed with the same key as HushThreads, and it opens them here.	Il tuo Instagram è firmato da Meta e apre post e profili di Threads solo in un Threads firmato da Meta. Toccandone uno in Instagram compare un errore che dice che non è stato possibile caricare il sito web. I post che apri direttamente in Threads funzionano come al solito. Se applichi HushGram a Instagram e lo firmi con la stessa chiave di HushThreads, li apre qui.
+Your Instagram is signed by Meta, and it only opens Threads posts and profiles in a Threads signed by Meta. Tapping one in Instagram shows an error saying it couldn't load the website. Posts you open in Threads itself work as usual. Patch Instagram with HushGram, signed with the same key as Threads+, and it opens them here.	Il tuo Instagram è firmato da Meta e apre post e profili di Threads solo in un Threads firmato da Meta. Toccandone uno in Instagram compare un errore che dice che non è stato possibile caricare il sito web. I post che apri direttamente in Threads funzionano come al solito. Se applichi HushGram a Instagram e lo firmi con la stessa chiave di Threads+, li apre qui.
 # Android 9 only, a save without Threads' Storage permission: the toast, then the same advice as the line under a carousel's counts. Storage and Permissions are the names Android's app info screen shows in this language.
 Not saved: Threads needs the Storage permission to save on Android 9. Turn it on in Threads' app info under Permissions, then save again.	Non salvato: su Android 9 Threads ha bisogno del permesso Archiviazione per salvare. Attivalo nelle informazioni dell'app Threads, in Autorizzazioni, poi salva di nuovo.
 Threads needs the Storage permission to save on Android 9. Turn it on in Threads' app info under Permissions, then save again.	Su Android 9 Threads ha bisogno del permesso Archiviazione per salvare. Attivalo nelle informazioni dell'app Threads, in Autorizzazioni, poi salva di nuovo.
@@ -333,16 +333,16 @@ Hide follow suggestions in Search	Nascondi i suggerimenti da seguire in Cerca
 Takes the Follow suggestions row off the Search screen. Your searches and topics stay.	Toglie la riga dei suggerimenti da seguire dalla schermata Cerca. Le tue ricerche e gli argomenti restano.
 Hide suggested threads	Nascondi i thread suggeriti
 Takes the suggested threads off the bottom of a post you open. The post and its replies stay.	Toglie i thread suggeriti dal fondo di un post che apri. Il post e le sue risposte restano.
-# A save stopped because a proxy server on the phone's network (Wi-Fi or global proxy setting) asked for a user name and password: the toast. HushThreads never sends one for a download. Android 12 and later cut a toast after two lines, so it stays short.
+# A save stopped because a proxy server on the phone's network (Wi-Fi or global proxy setting) asked for a user name and password: the toast. Threads+ never sends one for a download. Android 12 and later cut a toast after two lines, so it stays short.
 Not saved: the proxy wants a password. Try another network.	Non salvato: il proxy chiede una password. Prova un'altra rete.
 # The same, as an extra line under a carousel's 'Saved %1$d. Failed %2$d. Skipped %3$d.' summary. Android 12 and later cut a toast after two lines, so it stays short.
 The proxy wants a password. Try another network.	Il proxy chiede una password. Prova un'altra rete.
-# The switch on the Pause, backup and diagnostics page that adds or takes away the HushThreads settings shortcut in the menu a long press on Threads' launcher icon shows.
+# The switch on the Pause, backup and diagnostics page that adds or takes away the Threads+ Menu shortcut in the menu a long press on Threads' launcher icon shows.
 Settings shortcut on the app icon	Scorciatoia alle impostazioni sull'icona dell'app
-Puts HushThreads settings in the menu you get by holding Threads' icon. Off, it leaves that menu.	Mette le impostazioni di HushThreads nel menu che compare tenendo premuta l'icona di Threads. Se disattivato, esce da quel menu.
-# The switches on the same page for the HushThreads row in Threads' own settings and for the long press on the Threads logo, then what a switch says while it's the last way in that's on, which can't be turned off
+Puts Threads+ Menu in the menu you get by holding Threads' icon. Off, it leaves that menu.	Mette le impostazioni di Threads+ nel menu che compare tenendo premuta l'icona di Threads. Se disattivato, esce da quel menu.
+# The switches on the same page for the Threads+ row in Threads' own settings and for the long press on the Threads logo, then what a switch says while it's the last way in that's on, which can't be turned off
 Settings row in Threads' settings	Riga nelle impostazioni di Threads
-Adds a HushThreads row just above More settings in Threads' settings. Off, the row is gone the next time you open Threads' settings.	Aggiunge una riga HushThreads subito sopra Altre impostazioni nelle impostazioni di Threads. Se disattivato, la riga sparisce la prossima volta che apri le impostazioni di Threads.
+Adds a Threads+ row just above More settings in Threads' settings. Off, the row is gone the next time you open Threads' settings.	Aggiunge una riga Threads+ subito sopra Altre impostazioni nelle impostazioni di Threads. Se disattivato, la riga sparisce la prossima volta che apri le impostazioni di Threads.
 Open settings from the logo	Apri le impostazioni dal logo
 A long press on the Threads logo at the top of the feed opens these settings. Off, the long press does nothing.	Una pressione prolungata sul logo di Threads in cima al feed apre queste impostazioni. Se disattivato, la pressione prolungata non fa nulla.
 Stays on, since it's the only way left into these settings.	Resta attivo, perché è l'unico modo rimasto per entrare in queste impostazioni.
@@ -382,12 +382,12 @@ Hide the share button	Nascondi il pulsante Condividi
 Takes the share button off posts and replies. Restart Threads to see the change.	Toglie il pulsante Condividi dai post e dalle risposte. Riavvia Threads per vedere la modifica.
 Hide the save button	Nascondi il pulsante Salva
 Takes the save button off posts and replies, so you can't tap it by mistake. Restart Threads to see the change.	Toglie il pulsante Salva dai post e dalle risposte, così non lo tocchi per sbaglio. Riavvia Threads per vedere la modifica.
-# The header logo switch under Appearance, then the row under Set when you patched for the launcher icon, and the launcher icon as one item of the list of what stays while HushThreads is paused
-Use the HushThreads logo	Usa il logo di HushThreads
-Shows the HushThreads logo at the top of your feed in place of the Threads logo. It doesn't spin while the feed refreshes. Restart Threads to see the change.	Mostra il logo di HushThreads in cima al feed al posto del logo di Threads. Non gira mentre il feed si aggiorna. Riavvia Threads per vedere la modifica.
-HushThreads icon	Icona di HushThreads
-The app's icon on your home screen is the HushThreads logo.	L'icona dell'app nella schermata Home è il logo di HushThreads.
-the HushThreads icon	l'icona di HushThreads
+# The header logo switch under Appearance, then the row under Set when you patched for the launcher icon, and the launcher icon as one item of the list of what stays while Threads+ is paused
+Use the Threads+ logo	Usa il logo di Threads+
+Shows the Threads+ logo at the top of your feed in place of the Threads logo. It doesn't spin while the feed refreshes. Restart Threads to see the change.	Mostra il logo di Threads+ in cima al feed al posto del logo di Threads. Non gira mentre il feed si aggiorna. Riavvia Threads per vedere la modifica.
+Threads+ icon	Icona di Threads+
+The app's icon on your home screen is the Threads+ logo.	L'icona dell'app nella schermata Home è il logo di Threads+.
+the Threads+ icon	l'icona di Threads+
 # Custom font's switch and its Font file row under Appearance, and what picking a font file says
 Custom font	Carattere personalizzato
 Shows Threads' text in the font file you pick below. Icons keep their own font. Restart Threads to see the change.	Mostra il testo di Threads con il file di carattere che scegli qui sotto. Le icone mantengono il loro carattere. Riavvia Threads per vedere la modifica.
@@ -406,7 +406,7 @@ Hide the Activity badge	Nascondi il badge di Attività
 Takes the red dot or number off the Activity tab, so new replies and likes don't show a badge. Messages keep theirs. Restart Threads to see the change.	Toglie il punto rosso o il numero dalla scheda Attività, così le nuove risposte e i Mi piace non mostrano un badge. I messaggi tengono il loro. Riavvia Threads per vedere la modifica.
 Floating tab bar	Barra delle schede fluttuante
 The tab bar floats over your feed as a rounded, see-through bar, with the tab you're on highlighted. It slides away as you scroll down and comes back when you scroll up. Restart Threads to see the change.	La barra delle schede fluttua sopra il tuo feed come una barra arrotondata e semitrasparente, con la scheda in cui sei evidenziata. Scompare quando scorri verso il basso e torna quando scorri verso l'alto. Riavvia Threads per vedere la modifica.
-# The settings main page, laid out like HushGram's: the notice at the top (A red ! is the mark beside some switches. Meta is the company behind Threads), its Got it button, and the group names over the category cards. App is HushThreads' own settings.
+# The settings main page, laid out like HushGram's: the notice at the top (A red ! is the mark beside some switches. Meta is the company behind Threads), its Got it button, and the group names over the category cards. App is Threads+' own settings.
 About your account	Sul tuo account
 Threads doesn't allow changed versions of its app. So far we haven't seen any reports of Threads accounts being banned for using these patches. Switches with a red ! change what the app tells Meta, so Meta can see when they're on. Leave those off if you'd rather keep that private.	Threads non consente versioni modificate della sua app. Finora non abbiamo visto segnalazioni di account Threads bannati per l'uso di queste patch. Gli interruttori con un ! rosso cambiano ciò che l'app comunica a Meta, quindi Meta può vedere quando sono attivi. Lasciali disattivati se preferisci mantenerlo privato.
 Got it	Ho capito

@@ -74,7 +74,7 @@ public final class SettingsDialog extends DialogFragment {
 
     private TextView pageTitle;
     /** What the bar calls the page once the header's name has scrolled away. */
-    private CharSequence pageName = "HushThreads";
+    private CharSequence pageName = "Threads+";
     private HeaderColumn column;
     /** The header over the search: the logo, with the name and the version line beside it. */
     private View header;
@@ -247,7 +247,7 @@ public final class SettingsDialog extends DialogFragment {
         TextView title = new TextView(getContext());
         pageTitle = title;
         title.setTag(PAGE_TITLE);
-        title.setText("HushThreads");
+        title.setText("Threads+");
         title.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
         // The bar, every page opened from it and search all show their name here, in the logo's blues.
         ShimmerTitle.wear(title, palette.background);
@@ -907,7 +907,7 @@ public final class SettingsDialog extends DialogFragment {
         message.setOrientation(LinearLayout.VERTICAL);
         TextView title = new TextView(context);
         title.setId(android.R.id.title);
-        title.setText(L10n.t(context, "HushThreads settings couldn't open"));
+        title.setText(L10n.t(context, "Threads+ Menu couldn't open"));
         title.setAccessibilityHeading(true);
         message.addView(title, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT));

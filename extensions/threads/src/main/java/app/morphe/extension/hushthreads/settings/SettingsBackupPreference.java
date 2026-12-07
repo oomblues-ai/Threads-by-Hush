@@ -345,7 +345,7 @@ public class SettingsBackupPreference extends Preference {
         if (!accepted) {
             letGo(context, uri, grant);
             notStarted(run);
-        } else watch(run, L10n.t("The app holding the settings file is taking too long, so HushThreads stopped waiting. "
+        } else watch(run, L10n.t("The app holding the settings file is taking too long, so Threads+ stopped waiting. "
                 + "That app may still finish saving it, so check the file before you rely on it."));
     }
 
@@ -370,7 +370,7 @@ public class SettingsBackupPreference extends Preference {
             back = read(resolver, uri, run);
         } catch (SettingsBackup.Rejected refused) {
             if (refused.reason == SettingsBackup.Reason.UNREADABLE) {
-                return L10n.t("Settings exported. The app holding the file wouldn't let HushThreads read it back, "
+                return L10n.t("Settings exported. The app holding the file wouldn't let Threads+ read it back, "
                         + "so it wasn't checked.");
             }
             back = null;
@@ -406,7 +406,7 @@ public class SettingsBackupPreference extends Preference {
         if (!accepted) {
             letGo(context, uri, grant);
             notStarted(run);
-        } else watch(run, L10n.t("The app holding that file is taking too long, so HushThreads stopped waiting. "
+        } else watch(run, L10n.t("The app holding that file is taking too long, so Threads+ stopped waiting. "
                 + "Nothing was changed."));
     }
 
@@ -450,7 +450,7 @@ public class SettingsBackupPreference extends Preference {
         if (!accepted) {
             letGo(context, uri, grant);
             notStarted(run);
-        } else watch(run, L10n.t("The app holding that file is taking too long, so HushThreads stopped waiting. "
+        } else watch(run, L10n.t("The app holding that file is taking too long, so Threads+ stopped waiting. "
                 + "Nothing was changed."));
     }
 
@@ -513,11 +513,11 @@ public class SettingsBackupPreference extends Preference {
             case DUPLICATE:
                 return L10n.t("That file lists a setting twice, so there's no telling which value to use. Nothing was changed.");
             case FORMAT:
-                return L10n.t("That isn't a HushThreads settings file. Nothing was changed.");
+                return L10n.t("That isn't a Threads+ settings file. Nothing was changed.");
             case SCHEMA:
-                return L10n.t("That settings file was written by a newer HushThreads than this one. Nothing was changed.");
+                return L10n.t("That settings file was written by a newer Threads+ than this one. Nothing was changed.");
             case VALUE:
-                return L10n.t("That settings file holds a value HushThreads can't read. Nothing was changed.");
+                return L10n.t("That settings file holds a value Threads+ can't read. Nothing was changed.");
             default:
                 return L10n.t("Couldn't open that file. Nothing was changed.");
         }
@@ -572,8 +572,8 @@ public class SettingsBackupPreference extends Preference {
                 : L10n.quantity(switches, "%1$d switch will change.", "%1$d switches will change.", switches);
         if (snapshot.unknown > 0) {
             message += "\n\n" + L10n.quantity(snapshot.unknown,
-                    "%1$d item in that file isn't a setting this version of HushThreads knows, so it'll be left out.",
-                    "%1$d items in that file aren't settings this version of HushThreads knows, so they'll be left out.",
+                    "%1$d item in that file isn't a setting this version of Threads+ knows, so it'll be left out.",
+                    "%1$d items in that file aren't settings this version of Threads+ knows, so they'll be left out.",
                     snapshot.unknown);
         }
         AlertDialog.Builder builder = new AlertDialog.Builder(HushThreadsPreferenceFragment.themed(activity))

@@ -242,7 +242,7 @@ final class SettingsNavigation extends BaseAdapter {
             HushThreadsPreferenceFragment.openSuspendedHelp(row.getContext());
             return true;
         });
-        supportProject = link(context, L10n.t("Support HushThreads"), null, SettingsIcons.HEART, CategoryTiles.PINK);
+        supportProject = link(context, L10n.t("Support Threads+"), null, SettingsIcons.HEART, CategoryTiles.PINK);
         supportProject.setKey(HushThreadsPreferenceFragment.SUPPORT);
         supportProject.setOnPreferenceClickListener(row -> { HushThreadsPreferenceFragment.openSupport(row.getContext()); return true; });
         reset = new HushThreadsPreferenceFragment.Row(context);
@@ -402,7 +402,7 @@ final class SettingsNavigation extends BaseAdapter {
 
     private void showPage() {
         Section open = section(route);
-        host.showPage(open == null ? "HushThreads" : open.category.getTitle(), open == null, query);
+        host.showPage(open == null ? "Threads+" : open.category.getTitle(), open == null, query);
         host.showViewToggle(listMode);
     }
 
@@ -904,13 +904,13 @@ final class SettingsNavigation extends BaseAdapter {
         boolean nextPaused = HushThreadsPause.pausesNextStart(context);
         pageAction = (paused || nextPaused) && showsPausable();
         if (!pageAction) return;
-        pageStatus.setTitle(paused ? L10n.t("HushThreads is paused") : L10n.t("HushThreads is on"));
+        pageStatus.setTitle(paused ? L10n.t("Threads+ is paused") : L10n.t("Threads+ is on"));
         // Worded like the Pause switch: Debug logging and what was set when patching stay in.
         pageStatus.setSummary(paused == nextPaused
                 ? L10n.t("Until you resume, every switch but Debug logging acts as if it were off. "
                 + "Changes made when you patched stay in.")
-                : paused ? L10n.t("HushThreads turns back on when Threads restarts.")
-                : L10n.t("HushThreads pauses when Threads restarts."));
+                : paused ? L10n.t("Threads+ turns back on when Threads restarts.")
+                : L10n.t("Threads+ pauses when Threads restarts."));
         pageStatus.setIcon(SettingsIcons.icon(context, paused ? SettingsIcons.PAUSE : SettingsIcons.PATCHED,
                 paused ? palette().summary : palette().heading));
         visible.add(at, pageStatus);
