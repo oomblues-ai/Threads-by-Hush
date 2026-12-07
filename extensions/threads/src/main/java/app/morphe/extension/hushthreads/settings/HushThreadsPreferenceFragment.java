@@ -84,10 +84,10 @@ import app.morphe.extension.shared.settings.preference.LogBufferManager;
 public final class HushThreadsPreferenceFragment extends AbstractPreferenceFragment
         implements ReleaseCheck.Listener {
     /** The repository as a link, and as a person reads it. ExtensionHostsTest reads the link. */
-    static final String SOURCE_URL = "https://github.com/SysAdminDoc/HushThreads";
+    static final String SOURCE_URL = "https://github.com/oomblues-ai/Threads-by-Hush";
     static final String SOURCE_ADDRESS = SOURCE_URL.substring(SOURCE_URL.indexOf("://") + 3);
     /** Where Support HushThreads goes: the maintainer's Ko-fi page. */
-    static final String SUPPORT_URL = "https://ko-fi.com/X8K126YVER";
+    static final String SUPPORT_URL = "https://linktr.ee/fakeoomblues";
     static final String SUPPORT_ADDRESS = SUPPORT_URL.substring(SUPPORT_URL.indexOf("://") + 3);
     /** The key of Support HushThreads, the settings home page's last row. It stores nothing. */
     static final String SUPPORT = "action_support_hushthreads";

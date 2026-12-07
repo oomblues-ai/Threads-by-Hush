@@ -231,7 +231,7 @@ public class SettingsNavigationTest {
         Intent started = org.robolectric.Shadows.shadowOf(controller.get()).getNextStartedActivity();
         assertNotNull("nothing opened", started);
         assertEquals(Intent.ACTION_VIEW, started.getAction());
-        assertEquals("https://ko-fi.com/X8K126YVER", started.getDataString());
+        assertEquals("https://linktr.ee/fakeoomblues", started.getDataString());
         assertTrue(started.hasCategory(Intent.CATEGORY_BROWSABLE));
         assertTrue("the page would open inside Threads' task", (started.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK) != 0);
         assertNull(started.getComponent());
@@ -239,7 +239,7 @@ public class SettingsNavigationTest {
 
         org.robolectric.Shadows.shadowOf(org.robolectric.RuntimeEnvironment.getApplication()).checkActivities(true);
         tap(HushThreadsPreferenceFragment.SUPPORT);
-        assertEquals("No app on this phone can open the link. The address is " + L10n.isolate("ko-fi.com/X8K126YVER") + ".",
+        assertEquals("No app on this phone can open the link. The address is " + L10n.isolate("linktr.ee/fakeoomblues") + ".",
                 ShadowToast.getTextOfLatestToast());
         assertFalse(controller.get().isFinishing());
         assertEquals(before, savedValues());
